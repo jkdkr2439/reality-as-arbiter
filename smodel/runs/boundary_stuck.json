@@ -1,0 +1,1028 @@
+{
+ "n": 40,
+ "stuck": 20,
+ "default_verified": 20,
+ "accuracy": 1.0,
+ "majority_label": "none",
+ "majority_accuracy": 0.5,
+ "by_kind": {
+  "base 10-16": {
+   "n": 0,
+   "correct": 0,
+   "diagnosed_verified": 0
+  },
+  "counts only": {
+   "n": 10,
+   "correct": 10,
+   "diagnosed_verified": 0
+  },
+  "degree 6-8": {
+   "n": 0,
+   "correct": 0,
+   "diagnosed_verified": 0
+  },
+  "super-exponential": {
+   "n": 10,
+   "correct": 10,
+   "diagnosed_verified": 0
+  }
+ },
+ "confusion": {
+  "dL->L": 7,
+  "dL->L/R": 3,
+  "dP->none": 10
+ },
+ "false_verified": [],
+ "super_exponential_verified": 0,
+ "diagnosed_seconds": 3.1,
+ "blind_seconds": 7.1,
+ "rows": [
+  {
+   "name": "degree 6-8: k*k*(k+1)*(k+2)*(k+3)*(k+3)*(k+3)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 3.1
+  },
+  {
+   "name": "degree 6-8: k*k*k*(k+1)*(k+1)*(k+2)*(k+2)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.6
+  },
+  {
+   "name": "degree 6-8: (k+1)*(k+2)*(k+2)*(k+2)*(k+3)*(k+3)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.6
+  },
+  {
+   "name": "degree 6-8: (k+1)*(k+1)*(k+2)*(k+2)*(k+3)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.4
+  },
+  {
+   "name": "degree 6-8: k*k*(k+1)*(k+1)*(k+1)*(k+2)*(k+2)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.8
+  },
+  {
+   "name": "degree 6-8: k*(k+2)*(k+2)*(k+3)*(k+3)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.4
+  },
+  {
+   "name": "degree 6-8: k*k*(k+1)*(k+1)*(k+1)*(k+2)*(k+3)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.6
+  },
+  {
+   "name": "degree 6-8: k*k*k*k*(k+1)*(k+1)*(k+2)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.7
+  },
+  {
+   "name": "degree 6-8: (k+1)*(k+1)*(k+1)*(k+2)*(k+3)*(k+3)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.6
+  },
+  {
+   "name": "degree 6-8: k*(k+1)*(k+1)*(k+1)*(k+2)*(k+2)*(k+2)*(k+3)",
+   "kind": "degree 6-8",
+   "default": "VERIFIED",
+   "default_seconds": 1.7
+  },
+  {
+   "name": "base 10-16: 3*15^(k-1)",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.1
+  },
+  {
+   "name": "base 10-16: 16^(k-1)",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.1
+  },
+  {
+   "name": "base 10-16: 13^(k-1)",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.1
+  },
+  {
+   "name": "base 10-16: 2*12^(k-1)",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.1
+  },
+  {
+   "name": "base 10-16: 2*11^(k-1)",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.0
+  },
+  {
+   "name": "base 10-16: 14^(k-1) + (3 * k + 2)",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.2
+  },
+  {
+   "name": "base 10-16: 10^(k-1) + ((k + 3) * (k + 3))",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.2
+  },
+  {
+   "name": "base 10-16: 3*11^(k-1) + (4 * k * k + 5)",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.2
+  },
+  {
+   "name": "base 10-16: 15^(k-1) + (k * (k + 2) * (k + 3))",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.4
+  },
+  {
+   "name": "base 10-16: 3*13^(k-1) + (2 * k + 3)",
+   "kind": "base 10-16",
+   "default": "VERIFIED",
+   "default_seconds": 1.2
+  },
+  {
+   "name": "super-exponential: (k+3)^k+k",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.3,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 21.436 -> 37.387",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.3,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0126 at n = 30)"
+    },
+    "R": {
+     "status": "UNKNOWN",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": null
+    }
+   },
+   "gold": [
+    "L"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.3,
+   "blind_seconds": 0.7
+  },
+  {
+   "name": "super-exponential: (k+2)^k+k",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.3,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 20.907 -> 37.025",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.3,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0126 at n = 30)"
+    },
+    "R": {
+     "status": "UNKNOWN",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": null
+    }
+   },
+   "gold": [
+    "L"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.3,
+   "blind_seconds": 0.7
+  },
+  {
+   "name": "super-exponential: (k+1)^k+k",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.3,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 20.526 -> 36.78",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.3,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0126 at n = 30)"
+    },
+    "R": {
+     "status": "UNKNOWN",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": null
+    }
+   },
+   "gold": [
+    "L"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.3,
+   "blind_seconds": 0.7
+  },
+  {
+   "name": "super-exponential: (k+3)^k",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.3,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 21.436 -> 37.387",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.3,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0126 at n = 30)"
+    },
+    "R": {
+     "status": "UNKNOWN",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": null
+    }
+   },
+   "gold": [
+    "L"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.3,
+   "blind_seconds": 0.7
+  },
+  {
+   "name": "super-exponential: (k+2)^k",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.4,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 20.908 -> 37.025",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.4,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0126 at n = 30)"
+    },
+    "R": {
+     "status": "UNKNOWN",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": null
+    }
+   },
+   "gold": [
+    "L"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.4,
+   "blind_seconds": 0.9
+  },
+  {
+   "name": "super-exponential: k^(k+0)",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.3,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 20.372 -> 36.688",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.3,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0126 at n = 30)"
+    },
+    "R": {
+     "status": "UNKNOWN",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": null
+    }
+   },
+   "gold": [
+    "L"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.3,
+   "blind_seconds": 0.7
+  },
+  {
+   "name": "super-exponential: 3^(k*k)",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.2,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 14348907.0 -> 7625597484987.0",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.3,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0000 at n = 30)"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "log_3 a(k) is of class POLY 2 (law of the layer; no closed form for S)"
+    }
+   },
+   "gold": [
+    "L",
+    "R"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.2,
+   "blind_seconds": 0.6
+  },
+  {
+   "name": "super-exponential: 2^(k*k)",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.3,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 32768.0 -> 134217728.0",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.3,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0000 at n = 30)"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "log_2 a(k) is of class POLY 2 (law of the layer; no closed form for S)"
+    }
+   },
+   "gold": [
+    "L",
+    "R"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.3,
+   "blind_seconds": 0.7
+  },
+  {
+   "name": "super-exponential: 2^(k*k-k)",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.3,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 16384.0 -> 67108864.0",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.3,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0000 at n = 30)"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "log_2 a(k) is of class POLY 2 (law of the layer; no closed form for S)"
+    }
+   },
+   "gold": [
+    "L",
+    "R"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.3,
+   "blind_seconds": 0.7
+  },
+  {
+   "name": "super-exponential: k^(k+2)",
+   "kind": "super-exponential",
+   "default": "UNKNOWN",
+   "default_seconds": 0.4,
+   "boundary": "dL",
+   "signal": "super-exponential: ratio rises 26.608 -> 42.55",
+   "predicted": "L",
+   "switches": {
+    "C": {
+     "status": "UNKNOWN",
+     "seconds": 0.1,
+     "audit_ok": true,
+     "claim": null
+    },
+    "P": {
+     "status": "UNKNOWN",
+     "seconds": 0.2,
+     "audit_ok": true,
+     "claim": null
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "S(n) / a(n) -> 1  (a(n) = layer n; ratio 1.0118 at n = 30)"
+    },
+    "R": {
+     "status": "UNKNOWN",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": null
+    }
+   },
+   "gold": [
+    "L"
+   ],
+   "prediction": "L",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.4,
+   "blind_seconds": 0.7
+  },
+  {
+   "name": "counts only ((k * (k + 0) * (k + 2)))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "12 * S(n) = 3n^4 + 14n^3 + 15n^2 + 4n"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "12 * S(n) = 3n^4 + 14n^3 + 15n^2 + 4n"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "12 * S(n) = 3n^4 + 14n^3 + 15n^2 + 4n"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "12 * S(n) = 3n^4 + 14n^3 + 15n^2 + 4n"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only ((2 * k * k + 2))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 7n"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 7n"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 7n"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 7n"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only ((4 * k - 1))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = 2n^2 + n"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = 2n^2 + n"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = 2n^2 + n"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = 2n^2 + n"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only ((5 * k - 2))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "2 * S(n) = 5n^2 + n"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "2 * S(n) = 5n^2 + n"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "2 * S(n) = 5n^2 + n"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "2 * S(n) = 5n^2 + n"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only (3*4^(k-1) + (4 * k * k + 3))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 3\u00b74^n + 4n^3 + 6n^2 + 11n - 3"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 3\u00b74^n + 4n^3 + 6n^2 + 11n - 3"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 3\u00b74^n + 4n^3 + 6n^2 + 11n - 3"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 3\u00b74^n + 4n^3 + 6n^2 + 11n - 3"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only (3*3^(k-1) + ((k + 2) * (k + 4)))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "6 * S(n) = 9\u00b73^n + 2n^3 + 21n^2 + 67n - 9"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "6 * S(n) = 9\u00b73^n + 2n^3 + 21n^2 + 67n - 9"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "6 * S(n) = 9\u00b73^n + 2n^3 + 21n^2 + 67n - 9"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "6 * S(n) = 9\u00b73^n + 2n^3 + 21n^2 + 67n - 9"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only ((2 * k + 3))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = n^2 + 4n"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = n^2 + 4n"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = n^2 + 4n"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = n^2 + 4n"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only (2*3^(k-1) + (4 * k + 6))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = 3^n + 2n^2 + 8n - 1"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = 3^n + 2n^2 + 8n - 1"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = 3^n + 2n^2 + 8n - 1"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "1 * S(n) = 3^n + 2n^2 + 8n - 1"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only ((3 * k + 2))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "2 * S(n) = 3n^2 + 7n"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "2 * S(n) = 3n^2 + 7n"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "2 * S(n) = 3n^2 + 7n"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "2 * S(n) = 3n^2 + 7n"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  },
+  {
+   "name": "counts only ((2 * k * k + 5))",
+   "kind": "counts only",
+   "default": "LIKELY",
+   "default_seconds": 0.0,
+   "boundary": "dP",
+   "signal": "no formal premise (counts only)",
+   "predicted": "P",
+   "switches": {
+    "C": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 16n"
+    },
+    "P": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 16n"
+    },
+    "L": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 16n"
+    },
+    "R": {
+     "status": "LIKELY",
+     "seconds": 0.0,
+     "audit_ok": true,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 16n"
+    }
+   },
+   "gold": [
+    "none"
+   ],
+   "prediction": "none",
+   "correct": true,
+   "diagnosed_status": "LIKELY",
+   "diagnosed_seconds": 0.0,
+   "blind_seconds": 0.0
+  }
+ ],
+ "diagnosed_switch_seconds": 0.0,
+ "blind_switch_seconds": 4.0,
+ "degree_base_verified": 20,
+ "PASS": true
+}

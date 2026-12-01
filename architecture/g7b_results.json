@@ -1,0 +1,15 @@
+{
+ "noise=0.0 I-IPOD learned reliability": {
+  "mean_cost": 9.96,
+  "wrong": 0,
+  "false_verified": 0,
+  "learned_error_rate": 0.0
+ },
+ "noise=0.05 I-IPOD learned reliability": {
+  "mean_cost": 14.48,
+  "wrong": 0,
+  "false_verified": 0,
+  "learned_error_rate": 0.0994
+ },
+ "PASS": false
+}

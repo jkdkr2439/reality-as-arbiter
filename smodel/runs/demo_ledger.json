@@ -1,0 +1,200 @@
+[
+ {
+  "name": "odd gnomons (sum of odd numbers)",
+  "input": {
+   "name": "odd gnomons (sum of odd numbers)",
+   "blocks": [
+    "2*k-1"
+   ]
+  },
+  "status": "VERIFIED",
+  "cost": {
+   "model_samples": 33,
+   "enumeration": 0
+  },
+  "claim": "1 * S(n) = n^2",
+  "c": 1,
+  "formula": "SQUARE(n)",
+  "block_paths": [
+   "model"
+  ],
+  "evidence": "Lean 4 kernel accepted (axiom check, no sorry); negative control (+1) rejected",
+  "lean_file": "D:\\Work\\Substrate-Math-Lab\\architecture\\p5_run\\smodel_0_1796014318.lean",
+  "lean_sha256": "bcfa2138f326da85fefaa7a82a92eb91be7777bee2e0dacdb54592667063d5b0",
+  "seconds": 3.7
+ },
+ {
+  "name": "sum of cubes",
+  "input": {
+   "name": "sum of cubes",
+   "blocks": [
+    "k^3"
+   ]
+  },
+  "status": "VERIFIED",
+  "cost": {
+   "model_samples": 63,
+   "enumeration": 0
+  },
+  "claim": "4 * S(n) = n^4 + 2n^3 + n^2",
+  "c": 4,
+  "formula": "SQUARE(+(n, SQUARE(n)))",
+  "block_paths": [
+   "model"
+  ],
+  "evidence": "Lean 4 kernel accepted (axiom check, no sorry); negative control (+1) rejected",
+  "lean_file": "D:\\Work\\Substrate-Math-Lab\\architecture\\p5_run\\smodel_1_1796014319.lean",
+  "lean_sha256": "f9c3485bc343d91729d7e0539bddaad8016dedc6e16a4f31b0ee94aa472bab31",
+  "seconds": 1.5
+ },
+ {
+  "name": "two blocks: oblong + line",
+  "input": {
+   "name": "two blocks: oblong + line",
+   "blocks": [
+    "k*(k+1)",
+    "3*k+2"
+   ]
+  },
+  "status": "VERIFIED",
+  "cost": {
+   "model_samples": 105,
+   "enumeration": 60
+  },
+  "claim": "6 * S(n) = 2n^3 + 15n^2 + 25n",
+  "c": 6,
+  "formula": "+(*(2, *(+(n, 2), +(n, SQUARE(n)))), *(3, *(n, +(7, *(n, 3)))))",
+  "block_paths": [
+   "enumeration",
+   "model"
+  ],
+  "evidence": "Lean 4 kernel accepted (axiom check, no sorry); negative control (+1) rejected",
+  "lean_file": "D:\\Work\\Substrate-Math-Lab\\architecture\\p5_run\\smodel_2_1796014321.lean",
+  "lean_sha256": "3e5bfe8d070cba281e3db0974fb67f2e8b0fc79953a71322f4792959caa6d8d7",
+  "seconds": 1.3
+ },
+ {
+  "name": "two blocks with a cubic",
+  "input": {
+   "name": "two blocks with a cubic",
+   "blocks": [
+    "k*(k+1)*(k+3)",
+    "4*k*k+1"
+   ]
+  },
+  "status": "VERIFIED",
+  "cost": {
+   "model_samples": 161,
+   "enumeration": 0
+  },
+  "claim": "36 * S(n) = 9n^4 + 114n^3 + 207n^2 + 138n",
+  "c": 36,
+  "formula": "+(*(*(n, +(n, 2)), INV_ADD(SQUARE(+(8, *(n, 3))), SQUARE(5))), *(+(9, 3), *(n, +(5, *(n, +(6, *(n, 4)))))))",
+  "block_paths": [
+   "model",
+   "model"
+  ],
+  "evidence": "Lean 4 kernel accepted (axiom check, no sorry); negative control (+1) rejected",
+  "lean_file": "D:\\Work\\Substrate-Math-Lab\\architecture\\p5_run\\smodel_3_1796014323.lean",
+  "lean_sha256": "ec852109431696a11a461141889e3b83a2fb31b7f37d7b43bf656dbeaa458211",
+  "seconds": 1.9
+ },
+ {
+  "name": "unseen family: (k+2)(k^2+3)",
+  "input": {
+   "name": "unseen family: (k+2)(k^2+3)",
+   "blocks": [
+    "(k+2)*(k*k+3)"
+   ]
+  },
+  "status": "UNKNOWN",
+  "cost": {
+   "model_samples": 85,
+   "enumeration": 25557060
+  },
+  "reason": "no form found for block (k+2)*(k*k+3)",
+  "block_paths": [
+   "none"
+  ],
+  "seconds": 18.2
+ },
+ {
+  "name": "three blocks",
+  "input": {
+   "name": "three blocks",
+   "blocks": [
+    "k",
+    "k*k",
+    "5"
+   ]
+  },
+  "status": "VERIFIED",
+  "cost": {
+   "model_samples": 203,
+   "enumeration": 0
+  },
+  "claim": "6 * S(n) = 2n^3 + 6n^2 + 34n",
+  "c": 6,
+  "formula": "+(+(*(3, +(n, SQUARE(n))), +(n, *(SQUARE(n), +(n, +(n, 3))))), *(6, *(n, 5)))",
+  "block_paths": [
+   "model",
+   "model",
+   "model"
+  ],
+  "evidence": "Lean 4 kernel accepted (axiom check, no sorry); negative control (+1) rejected",
+  "lean_file": "D:\\Work\\Substrate-Math-Lab\\architecture\\p5_run\\smodel_5_1796014342.lean",
+  "lean_sha256": "3b2da2cf6c84569a8ad73b175cd55b1308ee8554be4944434fae1aad0090a11b",
+  "seconds": 1.3
+ },
+ {
+  "name": "doubling (outside the grammar)",
+  "input": {
+   "name": "doubling (outside the grammar)",
+   "blocks": [
+    "2^(k-1)"
+   ]
+  },
+  "status": "UNKNOWN",
+  "cost": {
+   "model_samples": 80,
+   "enumeration": 25557060
+  },
+  "reason": "no form found for block 2^(k-1)",
+  "block_paths": [
+   "none"
+  ],
+  "seconds": 17.5
+ },
+ {
+  "name": "totals only, no formal premise",
+  "input": {
+   "name": "totals only, no formal premise",
+   "counts": [
+    3,
+    11,
+    26,
+    50,
+    85,
+    133,
+    196,
+    276,
+    375,
+    495,
+    638,
+    806,
+    1001,
+    1225
+   ]
+  },
+  "status": "LIKELY",
+  "cost": {
+   "model_samples": 60,
+   "enumeration": 0
+  },
+  "claim": "6 * S(n) = 2n^3 + 9n^2 + 7n",
+  "formula": "*(+(n, SQUARE(n)), +(n, +(n, 7)))",
+  "c": 6,
+  "evidence": "substrate only: fit n=1..7, held-out n=8..14 (no formal premise was given, so no proof)",
+  "seconds": 0.3
+ }
+]

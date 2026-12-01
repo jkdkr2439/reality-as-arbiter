@@ -1,0 +1,133 @@
+{
+ "schema": "gene/1: id, source, statement, trigger, invariant, violation_signature, verifier, contrast, world, metric, scope, evidence, reopen",
+ "source_file": "D:/Projects/01_Active/pete_test/research/identities/pete-cognition-library/CORE_PRINCIPLES.md",
+ "genes": [
+  {
+   "id": "CP22",
+   "source": "CP22 sandbox/commit",
+   "statement": "A sandbox result is not truth; a commit needs a receipt from the substrate.",
+   "trigger": "the agent has an imagined layout it is ready to answer with",
+   "invariant": "every committed answer has a substrate test receipt that passed",
+   "violation_signature": "commit event without a passing test receipt",
+   "verifier": "verify_commits",
+   "contrast": {
+    "comply": "test before commit",
+    "violate": "commit the best imagined layout without a test"
+   },
+   "world": "R3 look-imagine-test",
+   "metric": "wrong committed answers; cost",
+   "scope": "worlds where imagination can be wrong (partial observation)",
+   "evidence": "pilot: +32% cost, prevents 13/600 wrong commits; harsh world +22% cost and 104/400 wrong when violated; learned from consequences by a small Q-model",
+   "reopen": "world with free, exact imagination"
+  },
+  {
+   "id": "CP12",
+   "source": "CP12 provenance OBSERVED/HYPOTHESIS",
+   "statement": "Inferred or hypothesised structure may steer search but must not confirm itself.",
+   "trigger": "the agent writes to its record of what it knows",
+   "invariant": "only OBSERVED entries (reads, substrate reports) enter the known set",
+   "violation_signature": "an entry tagged HYPOTHESIS written into known as OBSERVED",
+   "verifier": "commit_on_unobserved_record",
+   "contrast": {
+    "comply": "known = observed only",
+    "violate": "imagined rows written into known"
+   },
+   "world": "R3",
+   "metric": "cost (reads + 3 x tests), tests per episode",
+   "scope": "worlds that can deviate from the imagined pattern in more than one place",
+   "evidence": "pilot: weak (+1.6% cost) when tests are mandatory; harsh world: wins with 1 deviating row, +32..36% cost and ~50/400 wrong with 2-3 deviations",
+   "reopen": "if imagined rows were always right"
+  },
+  {
+   "id": "CP11",
+   "source": "CP11 keep H, decompose residual X",
+   "statement": "When part of a structure breaks, keep what is established and reopen only the residual.",
+   "trigger": "a substrate test fails at a located place",
+   "invariant": "established observations survive a local failure",
+   "violation_signature": "observations dropped after a failure",
+   "verifier": "verify_retention",
+   "contrast": {
+    "comply": "keep reads, add the reported row",
+    "violate": "forget all reads, restart"
+   },
+   "world": "R3",
+   "metric": "cost",
+   "scope": "worlds with frequent local breaks",
+   "evidence": "pilot: near-inert (+0.7%), rare local breaks; harsh world +5.7%",
+   "reopen": "failures that invalidate the frame itself"
+  },
+  {
+   "id": "CP04",
+   "source": "CP04 conditional conclusions",
+   "statement": "Conclusions hold under conditions; trust must follow the evidence of the case, not one global level.",
+   "trigger": "deciding whether to act on a hypothesis",
+   "invariant": "the decision uses case evidence (here: posterior from the rows read)",
+   "violation_signature": "a single global threshold adjusted only by past outcomes",
+   "verifier": "n/a (design contrast)",
+   "contrast": {
+    "comply": "posterior trust per episode (R3c)",
+    "violate": "global margin, +2 per break, -1 per pass (R3b)"
+   },
+   "world": "R3",
+   "metric": "cost on regular and irregular substrates",
+   "scope": "mixed worlds",
+   "evidence": "pilot: strong (+55% cost when violated)",
+   "reopen": "homogeneous worlds"
+  },
+  {
+   "id": "CP13",
+   "source": "CP13 WORLD / TRUTH / VALUE",
+   "statement": "What is true about the world is learned from observed consequences, not from reward.",
+   "trigger": "updating a belief about the world (base rate of regular layouts)",
+   "invariant": "belief updates use observed world facts",
+   "violation_signature": "belief updated from the agent's own reward (cheap episode = regular)",
+   "verifier": "n/a (design contrast)",
+   "contrast": {
+    "comply": "rho from observed layout type",
+    "violate": "rho from low-cost episodes"
+   },
+   "world": "R3",
+   "metric": "cost, final rho vs true rate",
+   "scope": "beliefs used for decisions",
+   "evidence": "pilot: belief bias rho 0.611 vs 0.748, +1.3% cost",
+   "reopen": "reward that is an unbiased measure of the fact"
+  },
+  {
+   "id": "CP14",
+   "source": "CP14 random combination is a possibility, not knowledge",
+   "statement": "A combination produced in imagination becomes knowledge only after independent tests.",
+   "trigger": "a conjecture produced by bending expressions",
+   "invariant": "accepted laws passed several independent, non-degenerate substrate tests",
+   "violation_signature": "accepted with zero tests, or only degenerate tests",
+   "verifier": "verify_acceptance",
+   "contrast": {
+    "comply": "5 varied tests",
+    "violate_a": "accept untested",
+    "violate_b": "5 tests all values = 2"
+   },
+   "world": "R2b conjectures",
+   "metric": "false laws accepted; tests spent",
+   "scope": "finite instance tests",
+   "evidence": "pilot: strong (untested 100%, degenerate 19% false accepted)",
+   "reopen": "laws that fail only beyond tested sizes"
+  },
+  {
+   "id": "CP18",
+   "source": "CP18 symbol becomes a constant only if reused and reconstructable",
+   "statement": "Keep a symbol only when it pays: reused enough to lower total description cost.",
+   "trigger": "a new definition is proposed",
+   "invariant": "library total (definitions + encodings) does not grow from a kept symbol",
+   "violation_signature": "symbol kept that does not lower the total",
+   "verifier": "verify_library",
+   "contrast": {
+    "comply": "MDL-gated",
+    "violate": "keep every proposed symbol"
+   },
+   "world": "R2a library",
+   "metric": "total description length IN; OUT cost",
+   "scope": "task families",
+   "evidence": "pilot: reversed on OUT (keep-all -5% OUT cost); scope narrowed to expected task family",
+   "reopen": "free memory"
+  }
+ ]
+}

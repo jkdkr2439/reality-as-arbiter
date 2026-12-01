@@ -1,0 +1,31 @@
+{
+ "verified": 211,
+ "total": 211,
+ "likely": 0,
+ "false_verified": [],
+ "block_paths": {
+  "library": 0,
+  "model": 196,
+  "fit(class)": 0,
+  "enumeration": 46,
+  "monomials": 15,
+  "extended(ITER_MUL)": 0,
+  "none": 0
+ },
+ "unknown": [],
+ "not_verified": [],
+ "controls": [],
+ "cost": {
+  "model_samples": 26588,
+  "enumeration": 414392068,
+  "fits": 0,
+  "seconds": 618.7
+ },
+ "classes": {
+  "POLY 1": 146,
+  "POLY 3": 80,
+  "POLY 2": 181
+ },
+ "iter_mul_used": 0,
+ "PASS": true
+}

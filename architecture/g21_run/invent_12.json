@@ -1,0 +1,363 @@
+{
+ "seed": 12,
+ "invent": true,
+ "verified": 10,
+ "verified_list": [
+  "odd",
+  "tri",
+  "sq",
+  "oblong",
+  "cube",
+  "tet",
+  "box3",
+  "simp4",
+  "pent",
+  "oddcube"
+ ],
+ "invention": [
+  {
+   "round": 2,
+   "meta_moves": [
+    {
+     "move": "INV",
+     "of": "+",
+     "kernel": "a-b",
+     "duplicate": false,
+     "defined": 91
+    },
+    {
+     "move": "ITER",
+     "of": "+",
+     "kernel": "a*b",
+     "duplicate": true,
+     "defined": 91
+    },
+    {
+     "move": "INV",
+     "of": "*",
+     "kernel": "a/b",
+     "duplicate": false,
+     "defined": 47
+    },
+    {
+     "move": "ITER",
+     "of": "*",
+     "kernel": "a^b",
+     "duplicate": false,
+     "defined": 91
+    }
+   ],
+   "trials": {
+    "INV_ADD": {
+     "kernel": "a-b",
+     "used_in_passing_formulas": [
+      "oddcube"
+     ]
+    },
+    "INV_MUL": {
+     "kernel": "a/b",
+     "used_in_passing_formulas": [
+      "oddcube"
+     ]
+    },
+    "ITER_MUL": {
+     "kernel": "a^b",
+     "used_in_passing_formulas": [
+      "oddcube"
+     ]
+    }
+   },
+   "admitted": {
+    "INV_ADD": "a-b",
+    "INV_MUL": "a/b",
+    "ITER_MUL": "a^b"
+   }
+  }
+ ],
+ "unlocked": [
+  "pent",
+  "oddcube"
+ ],
+ "lean_calls": 48,
+ "negatives_all_rejected": true,
+ "status": {
+  "odd": {
+   "status": "VERIFIED",
+   "formula": "SQUARE(n)",
+   "closed_form": "SQUARE(n)",
+   "c": 1,
+   "round": 0,
+   "variant": "direct_none",
+   "statement": "1 * S_odd n = (n * n)",
+   "own_form_proved": "plain",
+   "uses_invented": [],
+   "lean_sha256": "762067d4650e8c879a5ca9696eaccdc66b5e328c1c555f05f43873dd3eb32246",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": true,
+     "sec": 0.6,
+     "err": null
+    }
+   ]
+  },
+  "tri": {
+   "status": "VERIFIED",
+   "formula": "+(n, OP_odd(n))",
+   "closed_form": "+(n, SQUARE(n))",
+   "c": 2,
+   "round": 0,
+   "variant": "direct_none",
+   "statement": "2 * S_tri n = (n + (n * n))",
+   "own_form_proved": "plain",
+   "uses_invented": [],
+   "lean_sha256": "3cf3bddf098a06aa77337283c402488fa77104d84ef389dcee29b47c8ee41559",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": true,
+     "sec": 0.6,
+     "err": null
+    }
+   ]
+  },
+  "sq": {
+   "status": "VERIFIED",
+   "formula": "*(OP_tri(+(+(n, 1), n)), n)",
+   "closed_form": "*(+(+(+(n, 1), n), SQUARE(+(+(n, 1), n))), n)",
+   "c": 12,
+   "round": 0,
+   "variant": "direct_none",
+   "statement": "12 * S_sq n = ((((n + 1) + n) + (((n + 1) + n) * ((n + 1) + n))) * n)",
+   "own_form_proved": "plain",
+   "uses_invented": [],
+   "lean_sha256": "70c340c29be79b0810da55962c53c4a60536834699da1a87824be14ac7a3387a",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "oblong": {
+   "status": "VERIFIED",
+   "formula": "*(n, OP_tri(+(n, 1)))",
+   "closed_form": "*(n, +(+(n, 1), SQUARE(+(n, 1))))",
+   "c": 3,
+   "round": 0,
+   "variant": "direct_none",
+   "statement": "3 * S_oblong n = (n * ((n + 1) + ((n + 1) * (n + 1))))",
+   "own_form_proved": "plain",
+   "uses_invented": [],
+   "lean_sha256": "388d203584392986310539bfb75b521740633a5e8c55adf0e48747c9706ea5aa",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "cube": {
+   "status": "VERIFIED",
+   "formula": "OP_odd(OP_tri(n))",
+   "closed_form": "SQUARE(+(n, SQUARE(n)))",
+   "c": 4,
+   "round": 0,
+   "variant": "direct_none",
+   "statement": "4 * S_cube n = ((n + (n * n)) * (n + (n * n)))",
+   "own_form_proved": "plain",
+   "uses_invented": [],
+   "lean_sha256": "dfd994d524e8c261d76e156efcf4b4394967a8e8d4359def5d0479cd937db32f",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "tet": {
+   "status": "VERIFIED",
+   "formula": "OP_oblong(n)",
+   "closed_form": "*(n, +(+(n, 1), SQUARE(+(n, 1))))",
+   "c": 6,
+   "round": 0,
+   "variant": "direct_lib",
+   "statement": "6 * S_tet n = (n * ((n + 1) + ((n + 1) * (n + 1))))",
+   "own_form_proved": "plain",
+   "uses_invented": [],
+   "lean_sha256": "79e365b82bbb76c6f6691c8b4da059a8f2352f4ed8a2002f7e5a5f05b62a423b",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": false,
+     "sec": 0.7,
+     "err": " 6 * S_tet k = k * (k + (k + 1) * (k + 1) + 1)\n    [prop] \u00ac6 * S_tet k + 6 * S_tri (k + 1) = (k + 1) * (k + (k + 2) * (k + 2) + 2)\n    [prop] S_tet k = S_tri (k + 1)\n    [prop] k + 2 = k + (k + 1) * (k + 1) + 1\n  [eqc] True propositions\n    [prop] \u2191k + 2 = \u2191k + (\u2191k + 1) * (\u2191k + 1) + 1\n    [prop] S_tet k = S_tri (k + 1)\n    [prop] k + 2 = k + (k + 1) * (k + 1) + 1\n  [eqc] False propositions\n    [pr"
+    },
+    {
+     "variant": "direct_lib",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "box3": {
+   "status": "VERIFIED",
+   "formula": "OP_simp4(n)",
+   "closed_form": "*(n, *(+(1, n), +(+(+(1, n), 1), SQUARE(+(+(1, n), 1)))))",
+   "c": 4,
+   "round": 1,
+   "variant": "direct_none",
+   "statement": "4 * S_box3 n = (n * ((1 + n) * (((1 + n) + 1) + (((1 + n) + 1) * ((1 + n) + 1)))))",
+   "own_form_proved": "plain",
+   "uses_invented": [],
+   "lean_sha256": "c7ba06b6c0e1268e36aa2e8173c1c136ad7a10addb9e9f8aeda803e88118aa7c",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": true,
+     "sec": 1.1,
+     "err": null
+    }
+   ]
+  },
+  "simp4": {
+   "status": "VERIFIED",
+   "formula": "*(n, OP_oblong(+(1, n)))",
+   "closed_form": "*(n, *(+(1, n), +(+(+(1, n), 1), SQUARE(+(+(1, n), 1)))))",
+   "c": 24,
+   "round": 0,
+   "variant": "direct_lib",
+   "statement": "24 * S_simp4 n = (n * ((1 + n) * (((1 + n) + 1) + (((1 + n) + 1) * ((1 + n) + 1)))))",
+   "own_form_proved": "plain",
+   "uses_invented": [],
+   "lean_sha256": "e19b0a6f46d2e91fcdc55d27a6bb34aca6a69ffa4364f2cb40828753df467f68",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": false,
+     "sec": 0.8,
+     "err": "prop] 24 * S_simp4 k = k * ((k + 1) * (k + (k + 2) * (k + 2) + 2))\n    [prop] \u00ac24 * S_simp4 k + 24 * S_tet (k + 1) = (k + 1) * ((k + 2) * (k + (k + 3) * (k + 3) + 3))\n    [prop] S_simp4 k = S_tet (k + 1)\n  [eqc] True propositions\n    [prop] S_simp4 k = S_tet (k + 1)\n  [eqc] False propositions\n    [prop] 24 * S_simp4 k + 24 * S_tet (k + 1) = (k + 1) * ((k + 2) * (k + (k + 3) * (k + 3) + 3))\n  [eqc]"
+    },
+    {
+     "variant": "direct_lib",
+     "ok": true,
+     "sec": 0.8,
+     "err": null
+    }
+   ]
+  },
+  "pent": {
+   "status": "VERIFIED",
+   "formula": "OP_tri(+(INV_ADD(n, 1), +(n, n)))",
+   "closed_form": "+(+(INV_ADD(n, 1), +(n, n)), SQUARE(+(INV_ADD(n, 1), +(n, n))))",
+   "c": 6,
+   "round": 3,
+   "variant": "additive_none",
+   "statement": "6 * S_pent n + (3 * n) = (9 * n * n)",
+   "own_form_proved": "split",
+   "uses_invented": [
+    "INV_ADD"
+   ],
+   "lean_sha256": "4bec3d086c8f3496381d674fffd1052d4ef0cdae0616d3ae004e2b270a80bb2c",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": false,
+     "sec": 0.9,
+     "err": " + (2 * k + (k - 1)) * (2 * k + (k - 1)) + (k - 1)\n    [prop] \u2191(k - 1) = if -1 * \u2191k + 1 \u2264 0 then \u2191k + -1 else 0\n    [prop] \u00ac15 * k + 6 * S_pent k + 4 = (3 * k + 2) * (3 * k + 2)\n    [prop] -1 * \u2191k + 1 \u2264 0\n    [prop] k = S_pent k\n  [eqc] True propositions\n    [prop] k = S_pent k\n    [prop] -1 * \u2191k + 1 \u2264 0\n  [eqc] False propositions\n    [prop] 15 * k + 6 * S_pent k + 4 = (3 * k + 2) * (3 * k + 2)\n  "
+    },
+    {
+     "variant": "direct_lib",
+     "ok": false,
+     "sec": 1.0,
+     "err": "sq0 : 12 * S_sq k = (k + 1 + k + (k + 1 + k) * (k + 1 + k)) * k\ne_sq1 : 12 * S_sq (k + 1) = (k + 1 + 1 + (k + 1) + (k + 1 + 1 + (k + 1)) * (k + 1 + 1 + (k + 1))) * (k + 1)\ne_oblong0 : 3 * S_oblong k = k * (k + 1 + (k + 1) * (k + 1))\ne_oblong1 : 3 * S_oblong (k + 1) = (k + 1) * (k + 1 + 1 + (k + 1 + 1) * (k + 1 + 1))\ne_cube0 : 4 * S_cube k = (k + k * k) * (k + k * k)\ne_cube1 : 4 * S_cube (k + 1) = "
+    },
+    {
+     "variant": "additive_none",
+     "ok": true,
+     "sec": 0.9,
+     "err": null
+    }
+   ]
+  },
+  "quart": {
+   "status": "UNKNOWN"
+  },
+  "geom": {
+   "status": "LIKELY",
+   "formula": "+(SQUARE(1), INV_ADD(+(ITER_MUL(OP_tri(1), +(n, 1)), INV_ADD(+(ITER_MUL(OP_tri(1), +(n, 1)), OP_cube(OP_oblong(INV_ADD(1, 1)))), INV_MUL(1, 1))), OP_cube(1)))",
+   "c": 4,
+   "round": 3,
+   "lean_tried": [
+    {
+     "variant": "direct_none",
+     "ok": false,
+     "sec": 1.2,
+     "err": "    (1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1)))) *\n              ((1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1)))))) *\n          ((1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1)))) +\n            (1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1)))) *\n              ((1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k +"
+    },
+    {
+     "variant": "direct_lib",
+     "ok": false,
+     "sec": 1.6,
+     "err": "(1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1)))) *\n              ((1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1)))))) *\n          ((1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1)))) +\n            (1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1)))) *\n              ((1 - 1) / (k * ((1 + k) * (1 + k + 1 + (1 + k + 1) * (1 + k + 1))"
+    }
+   ]
+  },
+  "oddcube": {
+   "status": "VERIFIED",
+   "formula": "+(*(INV_ADD(OP_odd(n), 1), OP_odd(n)), SQUARE(OP_odd(n)))",
+   "closed_form": "+(*(INV_ADD(SQUARE(n), 1), SQUARE(n)), SQUARE(SQUARE(n)))",
+   "c": 1,
+   "round": 3,
+   "variant": "additive_none",
+   "statement": "1 * S_oddcube n + (1 * n * n) = (2 * n * n * n * n)",
+   "own_form_proved": null,
+   "uses_invented": [
+    "INV_ADD"
+   ],
+   "lean_sha256": "2f6ffa3b083691f059114679c536831b2f9598cbe63abe52c40f4ae1af95de50",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "direct_none",
+     "ok": false,
+     "sec": 1.0,
+     "err": " * (\u2191k + 1)) + 1 \u2264 0\nh_2 : -1 * (\u2191k * \u2191k) + 1 \u2264 0\nh_3 : k + 1 = k * k\nh_4 : \u00ac\u2191k * \u2191k = (\u2191k + 1) * (\u2191k + 1)\nh_5 : \u00ac(if -1 * (\u2191k * \u2191k) + 1 \u2264 0 then \u2191k * \u2191k + -1 else 0) = \u2191k * \u2191k\nh_6 : \u00ac\u2191k = (\u2191k + 1) * (\u2191k + 1)\nh_7 : \u00ac\u2191k = \u2191k * \u2191k\nh_8 : \u00ack * k = (k + 1) * (k + 1) - 1\nh_9 : \u00ack + 1 = 2 * k + 1\nh_10 : k = k * k - 1\nh_11 : \u00ac(if -1 * ((\u2191k + 1) * (\u2191k + 1)) + 1 \u2264 0 then (\u2191k + 1) * (\u2191k + 1) + -1 else 0) = \u2191"
+    },
+    {
+     "variant": "direct_lib",
+     "ok": false,
+     "sec": 1.1,
+     "err": "q k = (k + 1 + k + (k + 1 + k) * (k + 1 + k)) * k\ne_sq1 : 12 * S_sq (k + 1) = (k + 1 + 1 + (k + 1) + (k + 1 + 1 + (k + 1)) * (k + 1 + 1 + (k + 1))) * (k + 1)\ne_oblong0 : 3 * S_oblong k = k * (k + 1 + (k + 1) * (k + 1))\ne_oblong1 : 3 * S_oblong (k + 1) = (k + 1) * (k + 1 + 1 + (k + 1 + 1) * (k + 1 + 1))\ne_cube0 : 4 * S_cube k = (k + k * k) * (k + k * k)\ne_cube1 : 4 * S_cube (k + 1) = (k + 1 + (k + "
+    },
+    {
+     "variant": "additive_none",
+     "ok": true,
+     "sec": 1.0,
+     "err": null
+    }
+   ]
+  }
+ },
+ "budget": {
+  "rounds": 8,
+  "pop": 200,
+  "gens": 120
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "M8_B2": {
+  "total": 2074,
+  "library_cost": 140,
+  "n_num": 7,
+  "n_tables": 7,
+  "rep": [],
+  "tasks_using_rep": 0,
+  "out_cost": 1851,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "num 3",
+   "f ('stack', 2)",
+   "num 4",
+   "f ('stack', 5)",
+   "f ('stack', 7)",
+   "num 2",
+   "num 5",
+   "num 6",
+   "num 8",
+   "num 7",
+   "f ('stack', 6)",
+   "f ('stack', 4)"
+  ]
+ },
+ "M8_B3": {
+  "total": 2074,
+  "library_cost": 140,
+  "n_num": 7,
+  "n_tables": 7,
+  "rep": [],
+  "tasks_using_rep": 0,
+  "out_cost": 1851,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "num 3",
+   "f ('stack', 2)",
+   "num 4",
+   "f ('stack', 5)",
+   "f ('stack', 7)",
+   "num 2",
+   "num 5",
+   "num 6",
+   "num 8",
+   "num 7",
+   "f ('stack', 6)",
+   "f ('stack', 4)"
+  ]
+ },
+ "M8_B3s": {
+  "total": 2075,
+  "library_cost": 141,
+  "n_num": 7,
+  "n_tables": 6,
+  "rep": [
+   "stack"
+  ],
+  "tasks_using_rep": 0,
+  "out_cost": 1854,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "num 3",
+   "rep stack",
+   "num 4",
+   "num 5",
+   "f ('stack', 6)",
+   "num 2",
+   "num 8",
+   "num 6",
+   "num 7",
+   "f ('stack', 5)",
+   "f ('stack', 7)",
+   "f ('stack', 4)"
+  ]
+ },
+ "M16_B2": {
+  "total": 2672,
+  "library_cost": 540,
+  "n_num": 15,
+  "n_tables": 15,
+  "rep": [],
+  "tasks_using_rep": 0,
+  "out_cost": 1859,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "f ('stack', 2)",
+   "num 4",
+   "num 6",
+   "f ('stack', 3)",
+   "f ('stack', 5)",
+   "num 3",
+   "num 10",
+   "f ('stack', 7)",
+   "f ('stack', 4)",
+   "num 2",
+   "num 5",
+   "f ('stack', 11)"
+  ]
+ },
+ "M16_B3": {
+  "total": 2677,
+  "library_cost": 545,
+  "n_num": 15,
+  "n_tables": 15,
+  "rep": [
+   "stack"
+  ],
+  "tasks_using_rep": 0,
+  "out_cost": 1814,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "f ('stack', 2)",
+   "num 4",
+   "num 6",
+   "f ('stack', 3)",
+   "rep stack",
+   "num 7",
+   "num 8",
+   "num 2",
+   "f ('stack', 5)",
+   "num 3",
+   "num 12",
+   "f ('stack', 8)"
+  ]
+ },
+ "M16_B3s": {
+  "total": 2673,
+  "library_cost": 541,
+  "n_num": 15,
+  "n_tables": 14,
+  "rep": [
+   "stack"
+  ],
+  "tasks_using_rep": 0,
+  "out_cost": 1823,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "rep stack",
+   "num 4",
+   "num 6",
+   "num 8",
+   "num 7",
+   "num 3",
+   "num 2",
+   "num 5",
+   "num 9",
+   "f ('stack', 15)",
+   "num 10",
+   "num 12"
+  ]
+ },
+ "M24_B2": {
+  "total": 3329,
+  "library_cost": 794,
+  "n_num": 19,
+  "n_tables": 17,
+  "rep": [],
+  "tasks_using_rep": 0,
+  "out_cost": 1932,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "f ('stack', 2)",
+   "num 6",
+   "num 4",
+   "f ('stack', 3)",
+   "num 9",
+   "f ('stack', 10)",
+   "f ('stack', 4)",
+   "num 10",
+   "f ('stack', 6)",
+   "num 2",
+   "num 11",
+   "f ('stack', 13)"
+  ]
+ },
+ "M24_B3": {
+  "total": 3330,
+  "library_cost": 755,
+  "n_num": 20,
+  "n_tables": 14,
+  "rep": [
+   "stack"
+  ],
+  "tasks_using_rep": 62,
+  "out_cost": 1876,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "f ('stack', 2)",
+   "num 6",
+   "num 4",
+   "f ('stack', 3)",
+   "rep stack",
+   "num 15",
+   "num 9",
+   "num 11",
+   "num 3",
+   "num 8",
+   "num 5",
+   "f ('stack', 10)"
+  ]
+ },
+ "M24_B3s": {
+  "total": 3328,
+  "library_cost": 751,
+  "n_num": 20,
+  "n_tables": 13,
+  "rep": [
+   "stack"
+  ],
+  "tasks_using_rep": 62,
+  "out_cost": 1888,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "rep stack",
+   "num 4",
+   "num 9",
+   "num 11",
+   "num 3",
+   "num 12",
+   "num 8",
+   "num 5",
+   "num 6",
+   "num 2",
+   "f ('stack', 10)",
+   "num 7"
+  ]
+ },
+ "M32_B2": {
+  "total": 3738,
+  "library_cost": 658,
+  "n_num": 15,
+  "n_tables": 17,
+  "rep": [],
+  "tasks_using_rep": 0,
+  "out_cost": 2472,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "f ('stack', 2)",
+   "num 6",
+   "num 8",
+   "f ('stack', 3)",
+   "f ('stack', 5)",
+   "num 3",
+   "num 12",
+   "f ('stack', 6)",
+   "num 16",
+   "f ('stack', 4)",
+   "f ('stack', 7)",
+   "num 2"
+  ]
+ },
+ "M32_B3": {
+  "total": 3705,
+  "library_cost": 723,
+  "n_num": 19,
+  "n_tables": 14,
+  "rep": [
+   "stack"
+  ],
+  "tasks_using_rep": 68,
+  "out_cost": 2090,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "f ('stack', 2)",
+   "num 6",
+   "num 8",
+   "f ('stack', 3)",
+   "rep stack",
+   "num 5",
+   "num 15",
+   "num 2",
+   "num 14",
+   "num 12",
+   "num 17",
+   "num 3"
+  ]
+ },
+ "M32_B3s": {
+  "total": 3705,
+  "library_cost": 719,
+  "n_num": 19,
+  "n_tables": 13,
+  "rep": [
+   "stack"
+  ],
+  "tasks_using_rep": 69,
+  "out_cost": 2108,
+  "out_substrate_pass": 1.0,
+  "order": [
+   "rep stack",
+   "num 6",
+   "num 8",
+   "num 5",
+   "num 15",
+   "num 2",
+   "num 14",
+   "num 12",
+   "num 17",
+   "num 3",
+   "num 4",
+   "f ('stack', 13)"
+  ]
+ }
+}

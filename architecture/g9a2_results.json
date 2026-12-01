@@ -1,0 +1,41 @@
+{
+ "learned_K_distribution": {
+  "0": 0.47,
+  "1": 0.028,
+  "2": 0.502
+ },
+ "G1": {
+  "mean_cost": 7.35,
+  "wrong": 0,
+  "read_everything": 7.36
+ },
+ "G2": {
+  "false_verified": 0,
+  "likely": 696,
+  "calibration": {
+   "0-0.5": {
+    "n": 155,
+    "stated": 0.092,
+    "actual": 0.052
+   },
+   "0.5-0.75": {
+    "n": 156,
+    "stated": 0.657,
+    "actual": 0.686
+   },
+   "0.75-0.9": {
+    "n": 144,
+    "stated": 0.817,
+    "actual": 0.819
+   },
+   "0.9-1.01": {
+    "n": 241,
+    "stated": 0.97,
+    "actual": 0.983
+   }
+  },
+  "worst_gap": 0.04,
+  "naive_false_facts": 226
+ },
+ "PASS": true
+}

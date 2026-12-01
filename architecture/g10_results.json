@@ -1,0 +1,12 @@
+{
+ "population_exact_survivors": 41,
+ "filtered_survivor": "SQUARE(n)",
+ "heldout_substrate_ok_9_30": true,
+ "sandbox_step_relation_holds_0_30": true,
+ "base_case": true,
+ "lean_accepted": true,
+ "lean_log": "",
+ "lean_source_sha256": "880d484d8865887fe416baab1c8719c6f506f6c31740df5f710d9abf02232a06",
+ "log_lines": 1200,
+ "PASS": true
+}

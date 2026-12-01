@@ -1,0 +1,16 @@
+{
+ "g37_s1": {
+  "substrate_passed": 81,
+  "lean_verified": 81,
+  "negatives_accepted": 0,
+  "mean_evals": 237,
+  "sha": "d284af33177ac927633a4e89a4cc304089fd99a69499151febd417b6d9c7a54c"
+ },
+ "g37_s2": {
+  "substrate_passed": 78,
+  "lean_verified": 78,
+  "negatives_accepted": 0,
+  "mean_evals": 236,
+  "sha": "ebfdf151269a9d8ee9cafb7e42e6d96b751d8497776654f84cb6b4b3ba07192f"
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "accept": "0 false VERIFIED; LIKELY bands (n>=20) within 0.10 of stated; naive display shown to over-claim",
+ "naive": {
+  "false_verified": 310,
+  "n": 3000,
+  "unknown": 442,
+  "likely": 0,
+  "calibration": {
+   "0-0.5": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.5-0.75": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.75-0.9": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.9-1.01": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   }
+  },
+  "worst_gap_bands_n20": 0,
+  "over_claims": 310
+ },
+ "faithful raw": {
+  "false_verified": 0,
+  "n": 3000,
+  "unknown": 442,
+  "likely": 974,
+  "calibration": {
+   "0-0.5": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.5-0.75": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.75-0.9": {
+    "n": 478,
+    "stated": 0.794,
+    "actual": 0.732
+   },
+   "0.9-1.01": {
+    "n": 496,
+    "stated": 0.956,
+    "actual": 0.633
+   }
+  },
+  "worst_gap_bands_n20": 0.323,
+  "PASS": false
+ },
+ "faithful calibrated": {
+  "false_verified": 0,
+  "n": 3000,
+  "unknown": 442,
+  "likely": 974,
+  "calibration": {
+   "0-0.5": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.5-0.75": {
+    "n": 682,
+    "stated": 0.675,
+    "actual": 0.713
+   },
+   "0.75-0.9": {
+    "n": 292,
+    "stated": 0.76,
+    "actual": 0.61
+   },
+   "0.9-1.01": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   }
+  },
+  "worst_gap_bands_n20": 0.15,
+  "PASS": false
+ },
+ "calibration_table": [
+  [
+   0,
+   0.3,
+   0.15
+  ],
+  [
+   0.3,
+   0.5,
+   0.4
+  ],
+  [
+   0.5,
+   0.6,
+   0.55
+  ],
+  [
+   0.6,
+   0.7,
+   0.6499999999999999
+  ],
+  [
+   0.7,
+   0.8,
+   0.6363636363636364
+  ],
+  [
+   0.8,
+   0.9,
+   0.7388059701492538
+  ],
+  [
+   0.9,
+   0.95,
+   0.6938775510204082
+  ],
+  [
+   0.95,
+   0.99,
+   0.76
+  ],
+  [
+   0.99,
+   1.01,
+   1.0
+  ]
+ ]
+}

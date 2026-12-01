@@ -1,0 +1,29 @@
+{
+ "env_cases": 80,
+ "env_accuracy": {
+  "slope14": [
+   0.743,
+   74
+  ],
+  "slope24": [
+   0.811,
+   74
+  ],
+  "fdorder": [
+   1.0,
+   74
+  ]
+ },
+ "chosen": "fdorder",
+ "fresh_accuracy": {
+  "slope14": [
+   0.973,
+   37
+  ],
+  "fdorder": [
+   1.0,
+   37
+  ]
+ },
+ "PASS": true
+}

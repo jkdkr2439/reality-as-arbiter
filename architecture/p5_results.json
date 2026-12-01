@@ -1,0 +1,27 @@
+{
+ "model": {
+  "substrate_passed": 60,
+  "lean_verified": 60,
+  "negatives_accepted": 0,
+  "false_verified": [],
+  "mean_evaluations": 161,
+  "lean_sha256": "c76ab13042d46035f3ea374dea1c1601ecf6fc2b20a974a64ff7ce4d17ddeccc"
+ },
+ "evolution": {
+  "substrate_passed": 9,
+  "lean_verified": 9,
+  "negatives_accepted": 0,
+  "false_verified": [],
+  "mean_evaluations": 23175,
+  "lean_sha256": "cbdc74854e971f917f3bbfd6860925b9faaa0659e898a20a0205b4250f92d434"
+ },
+ "search": {
+  "substrate_passed": 127,
+  "lean_verified": 127,
+  "negatives_accepted": 0,
+  "false_verified": [],
+  "mean_evaluations": 417009,
+  "lean_sha256": "ac4af916b9a5faae04460ab4f0b00030ece2d5ca97e6609f5b9ee812f201af7e"
+ },
+ "PASS": true
+}

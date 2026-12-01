@@ -1,0 +1,168 @@
+{
+ "mode": "isolated",
+ "seed": 3,
+ "verified": 5,
+ "verified_list": [
+  "odd",
+  "tri",
+  "sq",
+  "oblong",
+  "cube"
+ ],
+ "substrate_passed": 7,
+ "proof_rate": 0.714,
+ "lean_calls": 29,
+ "negatives_all_rejected": true,
+ "needed_library": [],
+ "used_library_ops": [],
+ "status": {
+  "odd": {
+   "status": "VERIFIED",
+   "formula": "SQUARE(n)",
+   "closed_form": "SQUARE(n)",
+   "c": 1,
+   "round": 0,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "ed20691701a9d7f9687b314eafb587288ac9e230839cb04c14646c0615e826a0",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "tri": {
+   "status": "VERIFIED",
+   "formula": "+(n, SQUARE(n))",
+   "closed_form": "+(n, SQUARE(n))",
+   "c": 2,
+   "round": 0,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "0383e7dbaf9b33f0b1a68f68dec6f82205da73e89d4f73084531b97063c1ec55",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "sq": {
+   "status": "VERIFIED",
+   "formula": "*(+(SQUARE(n), n), +(n, +(1, n)))",
+   "closed_form": "*(+(SQUARE(n), n), +(n, +(1, n)))",
+   "c": 6,
+   "round": 1,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "624d6f06ee775434421e96e9f8629cabede10583cf13cc2c14b985964018db79",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.8,
+     "err": null
+    }
+   ]
+  },
+  "oblong": {
+   "status": "VERIFIED",
+   "formula": "+(*(+(SQUARE(+(1, n)), n), n), n)",
+   "closed_form": "+(*(+(SQUARE(+(1, n)), n), n), n)",
+   "c": 3,
+   "round": 1,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "210a35bb9b0549f5d3686b9140fbfbf21f02bcff2020c420c87c7b0d3cbcfcd9",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.8,
+     "err": null
+    }
+   ]
+  },
+  "cube": {
+   "status": "VERIFIED",
+   "formula": "SQUARE(+(n, SQUARE(n)))",
+   "closed_form": "SQUARE(+(n, SQUARE(n)))",
+   "c": 4,
+   "round": 0,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "d37fe8833b53afac3c4c64a74a56c74cf71fe19bb89b635b63180a97e021920a",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.8,
+     "err": null
+    }
+   ]
+  },
+  "tet": {
+   "status": "LIKELY",
+   "formula": "*(+(+(n, 1), 1), +(SQUARE(n), n))",
+   "c": 6,
+   "round": 0,
+   "lean_tried": [
+    {
+     "variant": "none",
+     "ok": false,
+     "sec": 0.9,
+     "err": "[prop] 6 * S_tet k = (2 * k + k * k) * (k + 1)\n    [prop] \u00ac6 * S_tet k + 6 * S_tri (k + 1) = (2 * k + (k + 1) * (k + 1) + 2) * (k + 2)\n    [prop] S_tet k = S_tri (k + 1)\n    [prop] k = 2 * k + k * k\n    [prop] k = S_tri (k + 1)\n  [eqc] True propositions\n    [prop] \u2191k = 2 * \u2191k + \u2191k * \u2191k\n    [prop] k = S_tet k\n    [prop] k = S_tri (k + 1)\n    [prop] k = 2 * k + k * k\n    [prop] S_tet k = S_tri (k + "
+    }
+   ]
+  },
+  "box3": {
+   "status": "UNKNOWN"
+  },
+  "simp4": {
+   "status": "LIKELY",
+   "formula": "*(+(n, +(SQUARE(n), n)), *(+(1, *(+(+(n, 1), 1), 1)), +(1, n)))",
+   "c": 24,
+   "round": 5,
+   "lean_tried": [
+    {
+     "variant": "none",
+     "ok": false,
+     "sec": 0.9,
+     "err": " k + k * k\nh_4 : k = S_tet (k + 1)\n\u22a2 False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] 24 * S_simp4 k = (2 * k + k * k) * ((k + 3) * (k + 1))\n    [prop] \u00ac24 * S_simp4 k + 24 * S_tet (k + 1) = (2 * k + (k + 1) * (k + 1) + 2) * ((k + 4) * (k + 2))\n    [prop] S_simp4 k = S_tet (k + 1)\n    [prop] k + 3 = 2 * k + (k + 1) * (k + 1) + 2\n    [prop] k = 2 * k + k * k\n    [prop] k = S_tet ("
+    }
+   ]
+  },
+  "pent": {
+   "status": "UNKNOWN"
+  },
+  "quart": {
+   "status": "UNKNOWN"
+  },
+  "geom": {
+   "status": "UNKNOWN"
+  },
+  "oddcube": {
+   "status": "UNKNOWN"
+  }
+ },
+ "budget": {
+  "rounds": 6,
+  "pop": 200,
+  "gens": 120
+ }
+}

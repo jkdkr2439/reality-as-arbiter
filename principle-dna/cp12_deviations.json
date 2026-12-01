@@ -1,0 +1,50 @@
+{
+ "1dev compliant": {
+  "mean_cost": 10.26,
+  "wrong": 0,
+  "commit_no_receipt": 178,
+  "hypothesis_writes": 0,
+  "forgets": 0,
+  "commit_on_unobserved_record": 0
+ },
+ "1dev CP12 violated": {
+  "mean_cost": 8.91,
+  "wrong": 0,
+  "commit_no_receipt": 178,
+  "hypothesis_writes": 1891,
+  "forgets": 0,
+  "commit_on_unobserved_record": 109
+ },
+ "2dev compliant": {
+  "mean_cost": 9.49,
+  "wrong": 0,
+  "commit_no_receipt": 211,
+  "hypothesis_writes": 0,
+  "forgets": 0,
+  "commit_on_unobserved_record": 0
+ },
+ "2dev CP12 violated": {
+  "mean_cost": 12.94,
+  "wrong": 58,
+  "commit_no_receipt": 211,
+  "hypothesis_writes": 1414,
+  "forgets": 0,
+  "commit_on_unobserved_record": 64
+ },
+ "3dev compliant": {
+  "mean_cost": 9.35,
+  "wrong": 0,
+  "commit_no_receipt": 219,
+  "hypothesis_writes": 0,
+  "forgets": 0,
+  "commit_on_unobserved_record": 0
+ },
+ "3dev CP12 violated": {
+  "mean_cost": 12.32,
+  "wrong": 49,
+  "commit_no_receipt": 219,
+  "hypothesis_writes": 1322,
+  "forgets": 0,
+  "commit_on_unobserved_record": 49
+ }
+}

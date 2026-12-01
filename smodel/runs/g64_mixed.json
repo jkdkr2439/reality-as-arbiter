@@ -1,0 +1,417 @@
+{
+ "env": 180,
+ "receipts": 180,
+ "frames_stored": 12,
+ "mixed_structures": {
+  "POLY 2 + 2^k\u00b7POLY 0": 15,
+  "POLY 3 + 2^k\u00b7POLY 0": 15,
+  "POLY 2 + 3^k\u00b7POLY 0": 15,
+  "POLY 2 + 4^k\u00b7POLY 0": 15,
+  "POLY 3 + 4^k\u00b7POLY 0": 15,
+  "POLY 3 + 5^k\u00b7POLY 0": 15,
+  "POLY 1 + 2^k\u00b7POLY 0": 15,
+  "POLY 1 + 3^k\u00b7POLY 0": 15,
+  "POLY 3 + 3^k\u00b7POLY 0": 15,
+  "POLY 1 + 4^k\u00b7POLY 0": 15,
+  "POLY 1 + 5^k\u00b7POLY 0": 15,
+  "POLY 2 + 5^k\u00b7POLY 0": 15
+ },
+ "report": {
+  "#+#*k+#*k^2+#*2^(k-1) | POLY 2 + 2^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 6,
+   "terms": 8,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*2^(k-1) | POLY 3 + 2^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 12,
+   "terms": 11,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*3^(k-1) | POLY 2 + 3^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 6,
+   "terms": 8,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*4^(k-1) | POLY 2 + 4^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 6,
+   "terms": 8,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*4^(k-1) | POLY 3 + 4^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 12,
+   "terms": 11,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*5^(k-1) | POLY 3 + 5^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 12,
+   "terms": 11,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*2^(k-1) | POLY 1 + 2^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 2,
+   "terms": 5,
+   "V": 3,
+   "shape": "default"
+  },
+  "#+#*k+#*3^(k-1) | POLY 1 + 3^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 2,
+   "terms": 5,
+   "V": 3,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*3^(k-1) | POLY 3 + 3^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 12,
+   "terms": 11,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*4^(k-1) | POLY 1 + 4^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 6,
+   "terms": 5,
+   "V": 3,
+   "shape": "default"
+  },
+  "#+#*k+#*5^(k-1) | POLY 1 + 5^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 4,
+   "terms": 5,
+   "V": 3,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*5^(k-1) | POLY 2 + 5^k\u00b7POLY 0": {
+   "n": 15,
+   "kind": "basis",
+   "result": "stored",
+   "L": 12,
+   "terms": 8,
+   "V": 4,
+   "shape": "default"
+  }
+ },
+ "fresh": 40,
+ "solved": 40,
+ "solved_new_form": 20,
+ "false": 0,
+ "rows": [
+  {
+   "rule": "1*5^(k-1)+(2*k+8)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "2*2^(k-1)+1*(k+6)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "7*4^(k-1)+(2*k*k+7)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*4^(k-1)"
+  },
+  {
+   "rule": "7*2^(k-1)+(4*k*k+2*k+4)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*2^(k-1)"
+  },
+  {
+   "rule": "2*4^(k-1)+(k+4)*(k+2)*(k+3)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*4^(k-1)"
+  },
+  {
+   "rule": "2*3^(k-1)+(6*k*k+1*k+5)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*3^(k-1)"
+  },
+  {
+   "rule": "9*4^(k-1)+(6*k+9)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "2*3^(k-1)+(k+3)*(k*k+1)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*3^(k-1)"
+  },
+  {
+   "rule": "5*3^(k-1)+(k+3)*(k+4)*(k+5)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*3^(k-1)"
+  },
+  {
+   "rule": "6*3^(k-1)+4*(k+0)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "8*4^(k-1)+(k+3)*(k+5)*(k+1)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*4^(k-1)"
+  },
+  {
+   "rule": "2*2^(k-1)+(4*k*k+3*k+5)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*2^(k-1)"
+  },
+  {
+   "rule": "4*2^(k-1)+(k+2)*(k+3)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*2^(k-1)"
+  },
+  {
+   "rule": "6*2^(k-1)+3*(k+6)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "5*2^(k-1)+(k+5)*(k+3)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*2^(k-1)"
+  },
+  {
+   "rule": "5*4^(k-1)+1*(k+1)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "9*3^(k-1)+(6*k+0)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "6*2^(k-1)+4*(k+4)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "6*2^(k-1)+(3*k*k+5)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*2^(k-1)"
+  },
+  {
+   "rule": "9*5^(k-1)+(5*k*k+4*k+6)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*5^(k-1)"
+  },
+  {
+   "rule": "3*5^(k-1)+(k+6)*(k+5)*(k+4)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*5^(k-1)"
+  },
+  {
+   "rule": "7*2^(k-1)+5*(k+0)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "3*2^(k-1)+(3*k+5)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "8*5^(k-1)+(k+1)*(k*k+6)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*5^(k-1)"
+  },
+  {
+   "rule": "6*3^(k-1)+(6*k*k+7)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*3^(k-1)"
+  },
+  {
+   "rule": "2*4^(k-1)+5*(k+1)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "3*3^(k-1)+(3*k+1)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "5*5^(k-1)+(5*k*k+5*k+6)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*5^(k-1)"
+  },
+  {
+   "rule": "2*4^(k-1)+(k+6)*(k+2)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*4^(k-1)"
+  },
+  {
+   "rule": "2*2^(k-1)+2*(k+6)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "5*5^(k-1)+(k+0)*(k+0)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*5^(k-1)"
+  },
+  {
+   "rule": "7*2^(k-1)+3*(k+6)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "5*5^(k-1)+(k+3)*(k+4)*(k+2)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*5^(k-1)"
+  },
+  {
+   "rule": "3*2^(k-1)+1*(k+2)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "6*2^(k-1)+(6*k+0)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)+(#*k+#)"
+  },
+  {
+   "rule": "7*3^(k-1)+(2*k*k+5*k+9)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*3^(k-1)"
+  },
+  {
+   "rule": "4*3^(k-1)+(k+5)*(k+5)*(k+5)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*3^(k-1)"
+  },
+  {
+   "rule": "6*3^(k-1)+(k+5)*(k*k+3)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*3^(k-1)"
+  },
+  {
+   "rule": "6*3^(k-1)+(k+6)*(k+4)",
+   "new_form": false,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*3^(k-1)"
+  },
+  {
+   "rule": "4*3^(k-1)+(k+4)*(k*k+6)",
+   "new_form": true,
+   "solved": true,
+   "true": true,
+   "via": "#+#*k+#*k^2+#*k^3+#*3^(k-1)"
+  }
+ ],
+ "rate": 1.0,
+ "PASS": true
+}

@@ -1,0 +1,48 @@
+{
+ "L0_fixed": {
+  "regular": 11.69,
+  "irregular": 27.48,
+  "overall": 15.59,
+  "final_margin": 3,
+  "mean_margin": 3.0
+ },
+ "L0_adaptive": {
+  "regular": 11.69,
+  "irregular": 18.09,
+  "overall": 13.27,
+  "final_margin": 100,
+  "mean_margin": 100.14
+ },
+ "Ltab_fixed": {
+  "regular": 10.1,
+  "irregular": 28.39,
+  "overall": 14.61,
+  "final_margin": 3,
+  "mean_margin": 3.0
+ },
+ "Ltab_adaptive": {
+  "regular": 11.69,
+  "irregular": 18.09,
+  "overall": 13.27,
+  "final_margin": 100,
+  "mean_margin": 100.14
+ },
+ "Lrep_fixed": {
+  "regular": 10.6,
+  "irregular": 27.9,
+  "overall": 14.87,
+  "final_margin": 3,
+  "mean_margin": 3.0
+ },
+ "Lrep_adaptive": {
+  "regular": 11.69,
+  "irregular": 18.09,
+  "overall": 13.27,
+  "final_margin": 100,
+  "mean_margin": 100.14
+ },
+ "read_everything": {
+  "regular": 11.69,
+  "irregular": 13.8
+ }
+}

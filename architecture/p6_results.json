@@ -1,0 +1,215 @@
+{
+ "graph": {
+  "calibrate | train_belief": "sequential",
+  "calibrate | deploy": "sequential",
+  "calibrate | reader_feedback": "sequential",
+  "calibrate | memory_update": "sequential",
+  "calibrate | gate": "sequential",
+  "deploy | train_belief": "sequential",
+  "deploy | reader_feedback": "sequential",
+  "deploy | memory_update": "sequential",
+  "deploy | gate": "sequential",
+  "reader_feedback | train_belief": "parallel",
+  "memory_update | train_belief": "sequential",
+  "memory_update | reader_feedback": "parallel",
+  "gate | train_belief": "parallel",
+  "gate | reader_feedback": "sequential",
+  "gate | memory_update": "parallel"
+ },
+ "agreement_all": 0.967,
+ "agreement_by_context": {
+  "old": 1.0,
+  "short": 1.0,
+  "long": 1.0,
+  "noisy": 0.9,
+  "newfam": 1.0,
+  "clean": 0.9
+ },
+ "base_breaks": {
+  "old": 0,
+  "short": 0,
+  "long": 0,
+  "noisy": 0,
+  "newfam": 0,
+  "clean": 0
+ },
+ "G31": {
+  "missing_reader_feedback": false,
+  "calibration_needed": false,
+  "double_read_redundant": true,
+  "parallel_pair_same": true,
+  "g12_ablation_breaks_extra": true
+ },
+ "G31_PASS": false,
+ "actions": {
+  "V1 -reader_feedback": {
+   "old": "keep (saves cost)",
+   "short": "redundant here",
+   "long": "keep (saves cost)",
+   "noisy": "keep (saves cost)",
+   "newfam": "keep (saves cost)",
+   "clean": "keep (saves cost)"
+  },
+  "V1b reader assumes perfect sensor (G12 ablation)": {
+   "old": "keep (necessary for truth)",
+   "short": "keep (necessary for truth)",
+   "long": "keep (necessary for truth)",
+   "noisy": "keep (necessary for truth)",
+   "newfam": "keep (necessary for truth)",
+   "clean": "harmful here: drop"
+  },
+  "V2 -calibrate": {
+   "old": "redundant here",
+   "short": "redundant here",
+   "long": "redundant here",
+   "noisy": "redundant here",
+   "newfam": "redundant here",
+   "clean": "harmful here: drop"
+  },
+  "V3 swap train_belief/calibrate": {
+   "old": "order-insensitive (parallel ok)",
+   "short": "order-insensitive (parallel ok)",
+   "long": "order-insensitive (parallel ok)",
+   "noisy": "order-insensitive (parallel ok)",
+   "newfam": "order-insensitive (parallel ok)",
+   "clean": "order-insensitive (parallel ok)"
+  },
+  "V4 swap hooks (parallel pair)": {
+   "old": "order-insensitive (parallel ok)",
+   "short": "order-insensitive (parallel ok)",
+   "long": "order-insensitive (parallel ok)",
+   "noisy": "order-insensitive (parallel ok)",
+   "newfam": "order-insensitive (parallel ok)",
+   "clean": "order-insensitive (parallel ok)"
+  },
+  "V5 -memory_update": {
+   "old": "redundant here",
+   "short": "redundant here",
+   "long": "redundant here",
+   "noisy": "redundant here",
+   "newfam": "redundant here",
+   "clean": "redundant here"
+  },
+  "V6 +double_read": {
+   "old": "do not add (redundant cost)",
+   "short": "do not add (redundant cost)",
+   "long": "do not add (redundant cost)",
+   "noisy": "do not add (redundant cost)",
+   "newfam": "do not add (redundant cost)",
+   "clean": "do not add (redundant cost)"
+  },
+  "V7 -gate": {
+   "old": "keep (necessary for truth)",
+   "short": "keep (necessary for truth)",
+   "long": "keep (necessary for truth)",
+   "noisy": "keep (necessary for truth)",
+   "newfam": "keep (necessary for truth)",
+   "clean": "harmful here: drop"
+  },
+  "V8 -train_belief": {
+   "old": "redundant here",
+   "short": "redundant here",
+   "long": "keep (saves cost)",
+   "noisy": "redundant here",
+   "newfam": "redundant here",
+   "clean": "keep (saves cost)"
+  },
+  "V9 calibrate after deploy": {
+   "old": "order-insensitive (parallel ok)",
+   "short": "order-insensitive (parallel ok)",
+   "long": "order-insensitive (parallel ok)",
+   "noisy": "order-insensitive (parallel ok)",
+   "newfam": "order-insensitive (parallel ok)",
+   "clean": "new order better here"
+  }
+ },
+ "scoped_rules": {
+  "V1 -reader_feedback": {
+   "old": "COSTLIER -> keep (saves cost)",
+   "short": "SAME -> redundant here",
+   "long": "COSTLIER -> keep (saves cost)",
+   "noisy": "COSTLIER -> keep (saves cost)",
+   "newfam": "COSTLIER -> keep (saves cost)",
+   "clean": "COSTLIER -> keep (saves cost)"
+  },
+  "V1b reader assumes perfect sensor (G12 ablation)": {
+   "old": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "short": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "long": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "noisy": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "newfam": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "clean": "CHEAPER -> harmful here: drop"
+  },
+  "V2 -calibrate": {
+   "old": "SAME -> redundant here",
+   "short": "SAME -> redundant here",
+   "long": "SAME -> redundant here",
+   "noisy": "SAME -> redundant here",
+   "newfam": "SAME -> redundant here",
+   "clean": "CHEAPER -> harmful here: drop"
+  },
+  "V7 -gate": {
+   "old": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "short": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "long": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "noisy": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "newfam": "BREAKS_TRUTH -> keep (necessary for truth)",
+   "clean": "CHEAPER -> harmful here: drop"
+  },
+  "V8 -train_belief": {
+   "old": "SAME -> redundant here",
+   "short": "SAME -> redundant here",
+   "long": "COSTLIER -> keep (saves cost)",
+   "noisy": "SAME -> redundant here",
+   "newfam": "SAME -> redundant here",
+   "clean": "COSTLIER -> keep (saves cost)"
+  },
+  "V9 calibrate after deploy": {
+   "old": "SAME -> order-insensitive (parallel ok)",
+   "short": "SAME -> order-insensitive (parallel ok)",
+   "long": "SAME -> order-insensitive (parallel ok)",
+   "noisy": "SAME -> order-insensitive (parallel ok)",
+   "newfam": "SAME -> order-insensitive (parallel ok)",
+   "clean": "CHEAPER -> new order better here"
+  }
+ },
+ "missing_mechanism_flags": [],
+ "G32_PASS": true,
+ "G33_spend": "10/60",
+ "G33_decision_agreement": 0.983,
+ "chosen_structure": {
+  "old": "V0 base",
+  "short": "V0 base",
+  "long": "V0 base",
+  "noisy": "V0 base",
+  "newfam": "V0 base",
+  "clean": "V0 base"
+ },
+ "chosen_real_errors": 0,
+ "scalar_choice": {
+  "variant": "V7 -gate",
+  "mean_cost": 9.33,
+  "base_mean_cost": 16.81,
+  "real_errors": 350
+ },
+ "G33_PASS": true,
+ "G34": {
+  "trust_by_context": {
+   "old": 1.0,
+   "short": 1.0,
+   "long": 1.0,
+   "noisy": 1.0,
+   "newfam": 1.0,
+   "clean": 1.0
+  },
+  "round2_spend": "6/36",
+  "kept": 30,
+  "kept_agreement": 0.967,
+  "missed_breaks": []
+ },
+ "G34_PASS": true,
+ "disagreements": {
+  "V8 -train_belief @ noisy": "C SAME (-0.06) / real CHEAPER (-1.16)",
+  "V8 -train_belief @ clean": "C COSTLIER (0.48) / real SAME (0.27)"
+ }
+}

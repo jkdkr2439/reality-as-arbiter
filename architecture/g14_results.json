@@ -1,0 +1,17 @@
+{
+ "A_survivor": "+(SQUARE(n), n)",
+ "A_exact": 53,
+ "A_heldout_ok": true,
+ "A_step_ok": true,
+ "B_survivor": "SQUARE(TRI2(n))",
+ "B_exact": 49,
+ "B_uses_library_operator": true,
+ "B_heldout_ok": true,
+ "B_step_ok": true,
+ "lean_accepted": true,
+ "lean_log": "",
+ "lean_sha256": "5f0b84fc5a13c5b49119225bedf03a1680148cc40f89f70e2f4f64e5408174c3",
+ "negative_control_rejected": true,
+ "cube_lemma_without_tri_lemma_accepted": false,
+ "PASS": true
+}

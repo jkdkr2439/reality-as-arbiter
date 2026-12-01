@@ -1,0 +1,611 @@
+{"problem": "odd", "gen": 0, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 10, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 20, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 30, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 40, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 50, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 60, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 70, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 80, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 90, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 100, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 110, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "odd", "gen": 119, "best": "SQUARE(n)", "c": 23, "miss": 0.0}
+{"problem": "tri", "gen": 0, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 10, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 20, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 30, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 40, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 50, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 60, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 70, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 80, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 90, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 100, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 110, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "tri", "gen": 119, "best": "+(SQUARE(n), n)", "c": 21, "miss": 0.0}
+{"problem": "sq", "gen": 0, "best": "*(+(+(*(1, n), +(1, 1)), +(SQUARE(1), SQUARE(n))), n)", "c": 7, "miss": 0.01984126984126984}
+{"problem": "sq", "gen": 10, "best": "*(+(+(n, +(1, *(+(1, n), SQUARE(1)))), 1), SQUARE(*(n, 1)))", "c": 13, "miss": 0.013888888888888888}
+{"problem": "sq", "gen": 20, "best": "+(+(+(*(1, n), *(*(+(n, n), +(n, n)), +(SQUARE(1), *(1, n)))), *(SQUARE(n), 1)), +(n, SQUARE(n)))", "c": 21, "miss": 0.0}
+{"problem": "sq", "gen": 30, "best": "+(+(n, *(SQUARE(n), *(1, n))), +(+(*(*(1, 1), SQUARE(n)), +(*(n, n), *(n, n))), *(SQUARE(n), n)))", "c": 11, "miss": 0.0}
+{"problem": "sq", "gen": 40, "best": "+(+(n, *(SQUARE(n), *(1, n))), +(+(*(*(1, 1), SQUARE(n)), +(*(n, n), *(n, n))), *(SQUARE(n), n)))", "c": 11, "miss": 0.0}
+{"problem": "sq", "gen": 50, "best": "+(+(n, *(SQUARE(n), *(1, n))), +(+(*(*(1, 1), SQUARE(n)), +(*(n, n), *(n, n))), *(SQUARE(n), n)))", "c": 11, "miss": 0.0}
+{"problem": "sq", "gen": 60, "best": "+(+(n, *(SQUARE(n), *(1, n))), +(*(+(1, 1), SQUARE(n)), *(*(n, n), +(1, n))))", "c": 22, "miss": 0.0}
+{"problem": "sq", "gen": 70, "best": "+(+(n, *(SQUARE(n), *(1, n))), +(*(+(1, 1), SQUARE(n)), *(*(n, n), +(1, n))))", "c": 22, "miss": 0.0}
+{"problem": "sq", "gen": 80, "best": "+(+(n, *(n, SQUARE(n))), +(*(+(1, 1), SQUARE(n)), *(*(n, n), +(1, n))))", "c": 8, "miss": 0.0}
+{"problem": "sq", "gen": 90, "best": "+(+(n, *(n, SQUARE(n))), +(*(+(1, 1), SQUARE(n)), *(SQUARE(n), +(1, n))))", "c": 23, "miss": 0.0}
+{"problem": "sq", "gen": 100, "best": "+(+(n, *(n, SQUARE(n))), +(*(+(1, 1), SQUARE(n)), *(SQUARE(n), +(1, n))))", "c": 23, "miss": 0.0}
+{"problem": "sq", "gen": 110, "best": "+(+(n, *(n, SQUARE(n))), +(*(+(1, 1), SQUARE(n)), *(SQUARE(n), +(1, n))))", "c": 23, "miss": 0.0}
+{"problem": "sq", "gen": 119, "best": "+(+(n, *(n, SQUARE(n))), +(*(+(1, 1), SQUARE(n)), *(SQUARE(n), +(1, n))))", "c": 23, "miss": 0.0}
+{"problem": "oblong", "gen": 0, "best": "*(+(1, n), +(+(*(n, n), n), +(1, +(n, 1))))", "c": 1, "miss": 0.05555555555555555}
+{"problem": "oblong", "gen": 10, "best": "*(+(SQUARE(1), +(+(n, 1), 1)), +(*(SQUARE(1), 1), SQUARE(n)))", "c": 2, "miss": 0.010317460317460317}
+{"problem": "oblong", "gen": 20, "best": "*(+(+(SQUARE(*(1, 1)), +(+(n, 1), 1)), +(n, 1)), +(*(n, 1), SQUARE(n)))", "c": 2, "miss": 0.0}
+{"problem": "oblong", "gen": 30, "best": "*(+(1, +(n, 1)), +(*(n, 1), SQUARE(n)))", "c": 13, "miss": 0.0}
+{"problem": "oblong", "gen": 40, "best": "*(+(1, +(n, 1)), +(*(n, 1), SQUARE(n)))", "c": 13, "miss": 0.0}
+{"problem": "oblong", "gen": 50, "best": "*(+(1, +(n, 1)), +(n, SQUARE(n)))", "c": 19, "miss": 0.0}
+{"problem": "oblong", "gen": 60, "best": "*(+(1, +(n, 1)), +(n, SQUARE(n)))", "c": 19, "miss": 0.0}
+{"problem": "oblong", "gen": 70, "best": "*(+(1, +(n, 1)), +(n, SQUARE(n)))", "c": 19, "miss": 0.0}
+{"problem": "oblong", "gen": 80, "best": "*(+(1, +(n, 1)), +(n, SQUARE(n)))", "c": 19, "miss": 0.0}
+{"problem": "oblong", "gen": 90, "best": "*(+(1, +(n, 1)), +(n, SQUARE(n)))", "c": 19, "miss": 0.0}
+{"problem": "oblong", "gen": 100, "best": "*(+(1, +(n, 1)), +(n, SQUARE(n)))", "c": 19, "miss": 0.0}
+{"problem": "oblong", "gen": 110, "best": "*(+(1, +(n, 1)), +(n, SQUARE(n)))", "c": 19, "miss": 0.0}
+{"problem": "oblong", "gen": 119, "best": "*(+(1, +(n, 1)), +(n, SQUARE(n)))", "c": 19, "miss": 0.0}
+{"problem": "cube", "gen": 0, "best": "*(*(SQUARE(+(1, n)), SQUARE(n)), 1)", "c": 24, "miss": 0.0}
+{"problem": "cube", "gen": 10, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 20, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 30, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 40, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 50, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 60, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 70, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 80, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 90, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 100, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 110, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "cube", "gen": 119, "best": "SQUARE(+(n, SQUARE(n)))", "c": 11, "miss": 0.0}
+{"problem": "tet", "gen": 0, "best": "*(n, SQUARE(+(*(1, n), SQUARE(1))))", "c": 25, "miss": 0.049523809523809526}
+{"problem": "tet", "gen": 10, "best": "+(*(*(+(1, n), *(1, 1)), n), *(n, SQUARE(+(*(1, n), SQUARE(1)))))", "c": 21, "miss": 0.0}
+{"problem": "tet", "gen": 20, "best": "*(+(+(1, n), 1), *(+(n, 1), +(n, n)))", "c": 25, "miss": 0.0}
+{"problem": "tet", "gen": 30, "best": "+(+(SQUARE(n), *(n, SQUARE(+(n, SQUARE(1))))), n)", "c": 18, "miss": 0.0}
+{"problem": "tet", "gen": 40, "best": "*(+(+(1, n), 1), *(+(n, 1), n))", "c": 25, "miss": 0.0}
+{"problem": "tet", "gen": 50, "best": "*(+(+(1, n), 1), *(+(n, 1), n))", "c": 25, "miss": 0.0}
+{"problem": "tet", "gen": 60, "best": "*(+(+(1, n), 1), *(+(n, 1), n))", "c": 25, "miss": 0.0}
+{"problem": "tet", "gen": 70, "best": "*(+(+(1, n), 1), *(+(n, 1), n))", "c": 25, "miss": 0.0}
+{"problem": "tet", "gen": 80, "best": "*(+(+(1, n), 1), *(+(n, 1), n))", "c": 25, "miss": 0.0}
+{"problem": "tet", "gen": 90, "best": "*(+(+(1, n), 1), *(+(n, 1), n))", "c": 25, "miss": 0.0}
+{"problem": "tet", "gen": 100, "best": "*(+(+(1, n), 1), *(+(n, 1), n))", "c": 25, "miss": 0.0}
+{"problem": "tet", "gen": 110, "best": "*(+(+(1, n), 1), +(n, SQUARE(n)))", "c": 8, "miss": 0.0}
+{"problem": "tet", "gen": 119, "best": "*(+(+(1, n), 1), +(n, SQUARE(n)))", "c": 8, "miss": 0.0}
+{"problem": "box3", "gen": 0, "best": "SQUARE(+(n, *(+(1, n), n)))", "c": 17, "miss": 0.04737854737854738}
+{"problem": "box3", "gen": 10, "best": "+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(n, SQUARE(*(n, n))))", "c": 29, "miss": 0.020262145262145263}
+{"problem": "box3", "gen": 20, "best": "+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(+(n, +(+(n, 1), *(1, 1))), SQUARE(*(n, n))))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n))))", "c": 12, "miss": 0.013653013653013654}
+{"problem": "box3", "gen": 30, "best": "+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(n)), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(+(n, +(+(n, 1), *(1, 1))), SQUARE(*(n, n))))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n)))))", "c": 3, "miss": 0.006132756132756133}
+{"problem": "box3", "gen": 40, "best": "+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(1, SQUARE(*(n, n))))), +(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), 1), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(1, 1))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n))))), +(+(*(SQUARE(n), 1), n), SQUARE(*(n, n)))))", "c": 24, "miss": 0.0052051123479694905}
+{"problem": "box3", "gen": 50, "best": "+(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), SQUARE(*(*(1, 1), +(n, 1)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(1, 1))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(n)), +(1, +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n))))))", "c": 15, "miss": 0.004629629629629629}
+{"problem": "box3", "gen": 60, "best": "+(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(1, n))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(+(n, 1))), +(1, +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n))))))", "c": 15, "miss": 0.004369087702421036}
+{"problem": "box3", "gen": 70, "best": "+(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(1, 1))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), n), SQUARE(*(n, n)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(n)), +(+(SQUARE(*(1, n)), n), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n))))))", "c": 14, "miss": 0.004028379028379029}
+{"problem": "box3", "gen": 80, "best": "+(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), 1)), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), n), SQUARE(*(n, n)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(n)), +(+(SQUARE(*(1, n)), n), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n))))))", "c": 12, "miss": 0.003968253968253968}
+{"problem": "box3", "gen": 90, "best": "+(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(1, 1))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), n), SQUARE(*(n, n)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(n)), +(SQUARE(n), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n))))))", "c": 14, "miss": 0.003908128908128908}
+{"problem": "box3", "gen": 100, "best": "+(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), 1)), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), n), SQUARE(*(n, n)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(n)), +(SQUARE(n), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(+(1, n), +(n, 1))), SQUARE(*(n, n))))))", "c": 3, "miss": 0.003848003848003848}
+{"problem": "box3", "gen": 110, "best": "+(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(n, +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(1, 1))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), 1), SQUARE(*(n, n)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(n)), +(+(SQUARE(*(1, n)), 1), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(1, +(n, 1))), SQUARE(*(n, n))))))", "c": 12, "miss": 0.003787878787878788}
+{"problem": "box3", "gen": 119, "best": "+(+(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(n, +(+(n, 1), 1))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(SQUARE(+(n, 1)))), +(1, 1))), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), 1), SQUARE(*(n, n)))), +(+(*(+(SQUARE(+(1, 1)), +(n, +(1, n))), *(*(1, *(1, n)), +(+(n, 1), 1))), SQUARE(n)), +(+(SQUARE(*(1, n)), 1), +(+(*(SQUARE(+(SQUARE(+(n, 1)), *(SQUARE(1), n))), 1), +(1, +(n, 1))), SQUARE(*(n, n))))))", "c": 12, "miss": 0.003787878787878788}
+{"problem": "simp4", "gen": 0, "best": "+(*(+(1, +(1, 1)), *(n, *(n, n))), *(n, +(*(n, n), +(1, 1))))", "c": 25, "miss": 0.04329004329004329}
+{"problem": "simp4", "gen": 10, "best": "+(SQUARE(+(n, *(SQUARE(+(n, 1)), SQUARE(SQUARE(1))))), +(n, SQUARE(1)))", "c": 23, "miss": 0.003787878787878788}
+{"problem": "simp4", "gen": 20, "best": "SQUARE(+(SQUARE(n), +(+(SQUARE(1), +(*(n, 1), *(1, n))), *(n, 1))))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 30, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 40, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 50, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 60, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 70, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 80, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 90, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 100, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 110, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 119, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "pent", "gen": 0, "best": "+(SQUARE(*(SQUARE(1), +(n, n))), n)", "c": 7, "miss": 0.034013605442176874}
+{"problem": "pent", "gen": 10, "best": "+(SQUARE(*(SQUARE(SQUARE(1)), +(n, n))), SQUARE(*(+(n, n), +(1, 1))))", "c": 4, "miss": 0.02040816326530612}
+{"problem": "pent", "gen": 20, "best": "+(SQUARE(n), SQUARE(+(+(n, *(1, n)), +(n, n))))", "c": 9, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 30, "best": "+(SQUARE(n), SQUARE(+(+(n, *(1, n)), +(n, n))))", "c": 9, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 40, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 50, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 60, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 70, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 80, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 90, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 100, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 110, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 119, "best": "+(SQUARE(n), SQUARE(+(+(n, n), +(n, n))))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "quart", "gen": 0, "best": "*(+(*(+(1, 1), *(1, n)), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 26, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 10, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 20, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 30, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 40, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 50, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 60, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 70, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 80, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 90, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 100, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), SQUARE(+(SQUARE(n), 1)))", "c": 19, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 110, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), *(+(n, 1), *(SQUARE(n), +(n, n))))", "c": 23, "miss": 0.003}
+{"problem": "quart", "gen": 119, "best": "*(+(*(+(1, 1), n), +(1, +(1, 1))), *(+(n, 1), *(SQUARE(n), n)))", "c": 23, "miss": 0.003}
+{"problem": "geom", "gen": 0, "best": "+(+(SQUARE(SQUARE(n)), 1), *(+(SQUARE(1), SQUARE(1)), SQUARE(+(1, 1))))", "c": 1, "miss": 0.055401662049861494}
+{"problem": "geom", "gen": 10, "best": "+(*(1, SQUARE(SQUARE(n))), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 23, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 20, "best": "+(+(SQUARE(SQUARE(n)), 1), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 20, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 30, "best": "+(+(SQUARE(SQUARE(n)), 1), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 20, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 40, "best": "+(+(SQUARE(SQUARE(n)), *(1, +(1, 1))), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 20, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 50, "best": "+(+(SQUARE(SQUARE(n)), +(1, 1)), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 60, "best": "+(+(SQUARE(SQUARE(n)), +(1, 1)), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 70, "best": "+(+(SQUARE(SQUARE(n)), +(1, 1)), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 80, "best": "+(+(SQUARE(SQUARE(n)), +(1, 1)), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 90, "best": "+(+(SQUARE(SQUARE(n)), +(1, 1)), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 100, "best": "+(+(SQUARE(SQUARE(n)), +(1, 1)), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 110, "best": "+(+(SQUARE(SQUARE(n)), +(1, 1)), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 119, "best": "+(+(SQUARE(SQUARE(n)), +(1, 1)), *(SQUARE(*(+(1, 1), 1)), SQUARE(+(1, 1))))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "oddcube", "gen": 0, "best": "*(SQUARE(+(+(n, 1), +(n, n))), *(n, n))", "c": 18, "miss": 0.020972644376899698}
+{"problem": "oddcube", "gen": 10, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "SQUARE(SQUARE(+(n, n)))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "tet", "gen": 0, "best": "*(*(+(n, SQUARE(1)), n), +(+(*(1, 1), 1), *(1, n)))", "c": 8, "miss": 0.0}
+{"problem": "tet", "gen": 10, "best": "*(*(+(n, SQUARE(1)), n), +(+(*(1, 1), 1), *(1, n)))", "c": 8, "miss": 0.0}
+{"problem": "tet", "gen": 20, "best": "*(*(+(n, SQUARE(1)), n), +(+(*(1, 1), 1), n))", "c": 11, "miss": 0.0}
+{"problem": "tet", "gen": 30, "best": "*(*(+(n, SQUARE(1)), n), +(n, +(1, SQUARE(1))))", "c": 7, "miss": 0.0}
+{"problem": "tet", "gen": 40, "best": "*(*(+(n, SQUARE(1)), n), +(n, +(1, 1)))", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 50, "best": "*(+(SQUARE(n), n), +(n, +(1, 1)))", "c": 24, "miss": 0.0}
+{"problem": "tet", "gen": 60, "best": "*(+(SQUARE(n), n), +(n, +(1, 1)))", "c": 24, "miss": 0.0}
+{"problem": "tet", "gen": 70, "best": "*(+(SQUARE(n), n), +(n, +(1, 1)))", "c": 24, "miss": 0.0}
+{"problem": "tet", "gen": 80, "best": "*(+(SQUARE(n), n), +(n, +(1, 1)))", "c": 24, "miss": 0.0}
+{"problem": "tet", "gen": 90, "best": "*(+(SQUARE(n), n), +(n, +(1, 1)))", "c": 24, "miss": 0.0}
+{"problem": "tet", "gen": 100, "best": "*(+(SQUARE(n), n), +(n, +(1, 1)))", "c": 24, "miss": 0.0}
+{"problem": "tet", "gen": 110, "best": "*(+(SQUARE(n), n), +(n, +(1, 1)))", "c": 24, "miss": 0.0}
+{"problem": "tet", "gen": 119, "best": "*(+(SQUARE(n), n), +(n, +(1, 1)))", "c": 24, "miss": 0.0}
+{"problem": "box3", "gen": 0, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 10, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 20, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 30, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 40, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 50, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 60, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 70, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 80, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 90, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 100, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 110, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 119, "best": "SQUARE(+(SQUARE(+(1, n)), n))", "c": 22, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 0, "best": "*(+(+(*(1, 1), +(1, n)), SQUARE(1)), *(+(n, SQUARE(1)), +(+(n, n), *(n, n))))", "c": 13, "miss": 0.0}
+{"problem": "simp4", "gen": 10, "best": "*(+(+(*(1, 1), +(1, n)), SQUARE(1)), *(+(n, SQUARE(1)), +(+(n, n), *(n, n))))", "c": 13, "miss": 0.0}
+{"problem": "simp4", "gen": 20, "best": "*(+(+(1, +(1, n)), SQUARE(1)), *(+(n, SQUARE(1)), +(+(n, n), *(n, n))))", "c": 12, "miss": 0.0}
+{"problem": "simp4", "gen": 30, "best": "*(+(+(1, +(1, n)), 1), *(+(n, SQUARE(1)), +(+(n, n), *(n, n))))", "c": 16, "miss": 0.0}
+{"problem": "simp4", "gen": 40, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "simp4", "gen": 50, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "simp4", "gen": 60, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "simp4", "gen": 70, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "simp4", "gen": 80, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "simp4", "gen": 90, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "simp4", "gen": 100, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "simp4", "gen": 110, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "simp4", "gen": 119, "best": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))", "c": 1, "miss": 0.0}
+{"problem": "pent", "gen": 0, "best": "+(n, SQUARE(+(*(1, n), *(n, 1))))", "c": 4, "miss": 0.034013605442176874}
+{"problem": "pent", "gen": 10, "best": "+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(*(n, SQUARE(1)), +(+(n, n), n))))", "c": 26, "miss": 0.014842300556586271}
+{"problem": "pent", "gen": 20, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(*(n, SQUARE(1)), +(+(n, n), n)))), +(SQUARE(+(+(n, 1), +(n, n))), *(1, *(+(1, n), *(1, n)))))", "c": 9, "miss": 0.013775510204081633}
+{"problem": "pent", "gen": 30, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(*(n, SQUARE(1)), +(+(n, n), n)))), +(SQUARE(+(+(n, 1), +(n, n))), *(n, n)))", "c": 22, "miss": 0.012755102040816327}
+{"problem": "pent", "gen": 40, "best": "+(+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(*(n, SQUARE(1)), +(+(n, n), n)))), +(n, SQUARE(+(n, n)))), +(+(*(+(n, n), +(n, n)), n), *(1, *(+(1, n), *(1, n)))))", "c": 21, "miss": 0.012667135819845179}
+{"problem": "pent", "gen": 50, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(*(n, SQUARE(1)), +(+(n, n), n)))), +(SQUARE(+(n, +(n, n))), *(n, n)))", "c": 23, "miss": 0.012315270935960592}
+{"problem": "pent", "gen": 60, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(*(n, SQUARE(1)), +(+(n, n), n)))), +(SQUARE(+(n, +(n, n))), *(n, +(*(*(1, n), 1), +(+(1, n), SQUARE(1))))))", "c": 26, "miss": 0.011224489795918367}
+{"problem": "pent", "gen": 70, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(n, +(+(n, n), n)))), +(SQUARE(+(n, +(n, n))), *(n, +(*(*(1, n), 1), +(+(1, n), SQUARE(1))))))", "c": 22, "miss": 0.011224489795918367}
+{"problem": "pent", "gen": 80, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(n, +(+(n, n), n)))), +(SQUARE(+(n, +(n, n))), *(n, +(*(*(1, n), 1), +(+(1, n), SQUARE(1))))))", "c": 22, "miss": 0.011224489795918367}
+{"problem": "pent", "gen": 90, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(n, +(+(n, n), n)))), +(SQUARE(+(n, +(n, n))), *(n, +(*(*(1, n), 1), +(+(1, n), SQUARE(1))))))", "c": 22, "miss": 0.011224489795918367}
+{"problem": "pent", "gen": 100, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(n, +(+(n, n), n)))), +(SQUARE(+(n, +(n, n))), *(n, +(*(*(1, n), 1), +(+(1, n), SQUARE(1))))))", "c": 22, "miss": 0.011224489795918367}
+{"problem": "pent", "gen": 110, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(n, +(+(n, n), n)))), +(SQUARE(+(n, +(n, n))), *(n, +(n, +(+(1, n), SQUARE(1))))))", "c": 21, "miss": 0.011224489795918367}
+{"problem": "pent", "gen": 119, "best": "+(+(*(+(*(+(1, 1), +(1, 1)), +(+(1, 1), +(n, 1))), *(+(SQUARE(1), n), n)), SQUARE(+(n, +(+(n, n), n)))), +(SQUARE(+(n, +(n, n))), *(n, +(n, +(+(1, n), SQUARE(1))))))", "c": 21, "miss": 0.011224489795918367}
+{"problem": "quart", "gen": 0, "best": "*(*(n, SQUARE(*(1, n))), +(*(+(n, 1), +(n, n)), +(SQUARE(n), +(n, 1))))", "c": 1, "miss": 0.029146825396825397}
+{"problem": "quart", "gen": 10, "best": "*(SQUARE(+(SQUARE(n), 1)), *(SQUARE(+(1, 1)), *(1, +(1, n))))", "c": 22, "miss": 0.011204481792717087}
+{"problem": "quart", "gen": 20, "best": "*(SQUARE(+(SQUARE(n), 1)), *(SQUARE(+(1, 1)), *(1, +(1, n))))", "c": 22, "miss": 0.011204481792717087}
+{"problem": "quart", "gen": 30, "best": "*(SQUARE(+(SQUARE(n), 1)), *(SQUARE(+(1, 1)), *(1, +(1, n))))", "c": 22, "miss": 0.011204481792717087}
+{"problem": "quart", "gen": 40, "best": "*(SQUARE(+(SQUARE(n), 1)), *(SQUARE(+(1, 1)), +(1, n)))", "c": 9, "miss": 0.011204481792717087}
+{"problem": "quart", "gen": 50, "best": "*(SQUARE(+(SQUARE(n), 1)), *(SQUARE(+(1, 1)), +(1, n)))", "c": 9, "miss": 0.011204481792717087}
+{"problem": "quart", "gen": 60, "best": "*(SQUARE(+(SQUARE(n), 1)), *(SQUARE(+(1, 1)), +(1, n)))", "c": 9, "miss": 0.011204481792717087}
+{"problem": "quart", "gen": 70, "best": "*(SQUARE(+(SQUARE(n), 1)), *(SQUARE(+(1, 1)), +(1, n)))", "c": 9, "miss": 0.011204481792717087}
+{"problem": "quart", "gen": 80, "best": "*(SQUARE(+(SQUARE(n), 1)), +(+(*(n, 1), *(1, 1)), +(1, +(n, 1))))", "c": 17, "miss": 0.007367724867724868}
+{"problem": "quart", "gen": 90, "best": "*(*(*(SQUARE(n), n), +(*(1, n), SQUARE(1))), +(+(*(n, 1), *(1, 1)), +(1, +(n, 1))))", "c": 25, "miss": 0.003}
+{"problem": "quart", "gen": 100, "best": "*(*(*(SQUARE(n), n), +(*(1, n), SQUARE(1))), +(+(*(n, 1), *(1, 1)), +(1, +(n, 1))))", "c": 25, "miss": 0.003}
+{"problem": "quart", "gen": 110, "best": "*(*(*(SQUARE(n), n), +(n, SQUARE(1))), +(+(*(n, 1), *(1, 1)), +(1, +(n, 1))))", "c": 11, "miss": 0.003}
+{"problem": "quart", "gen": 119, "best": "*(*(*(SQUARE(n), n), +(*(1, n), 1)), +(+(n, 1), +(1, +(n, 1))))", "c": 14, "miss": 0.003}
+{"problem": "geom", "gen": 0, "best": "+(1, SQUARE(SQUARE(n)))", "c": 17, "miss": 0.060515661623694865}
+{"problem": "geom", "gen": 10, "best": "+(+(+(*(n, n), n), SQUARE(+(n, 1))), SQUARE(SQUARE(n)))", "c": 17, "miss": 0.05890688259109312}
+{"problem": "geom", "gen": 20, "best": "+(+(SQUARE(SQUARE(+(1, 1))), SQUARE(1)), SQUARE(SQUARE(n)))", "c": 17, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 30, "best": "+(+(SQUARE(SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n)))", "c": 17, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 40, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), SQUARE(1)), SQUARE(SQUARE(n))))", "c": 21, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 50, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), SQUARE(1)), SQUARE(SQUARE(n))))", "c": 21, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 60, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))))", "c": 1, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 70, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))))", "c": 1, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 80, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))))", "c": 1, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 90, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))))", "c": 1, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 100, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))))", "c": 1, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 110, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))))", "c": 1, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 119, "best": "+(1, +(+(SQUARE(SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))))", "c": 1, "miss": 0.052205412316215644}
+{"problem": "oddcube", "gen": 0, "best": "SQUARE(*(1, SQUARE(+(n, n))))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 10, "best": "SQUARE(*(1, SQUARE(+(n, n))))", "c": 27, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "*(SQUARE(+(n, n)), SQUARE(n))", "c": 26, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "SQUARE(SQUARE(+(n, n)))", "c": 10, "miss": 0.015197568389057751}
+{"problem": "tet", "gen": 0, "best": "*(+(*(+(n, n), +(n, n)), SQUARE(1)), *(SQUARE(1), +(+(1, n), 1)))", "c": 11, "miss": 0.02947845804988662}
+{"problem": "tet", "gen": 10, "best": "*(+(n, SQUARE(*(1, n))), +(+(1, 1), n))", "c": 20, "miss": 0.0}
+{"problem": "tet", "gen": 20, "best": "*(+(n, SQUARE(*(1, n))), +(+(1, 1), n))", "c": 20, "miss": 0.0}
+{"problem": "tet", "gen": 30, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 40, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 50, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 60, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 70, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 80, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 90, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 100, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 110, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "tet", "gen": 119, "best": "*(+(n, SQUARE(n)), +(+(1, 1), n))", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 0, "best": "+(SQUARE(SQUARE(+(n, 1))), n)", "c": 30, "miss": 0.06289081289081289}
+{"problem": "box3", "gen": 10, "best": "SQUARE(+(*(n, *(SQUARE(1), +(+(n, 1), 1))), +(1, n)))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 20, "best": "SQUARE(+(*(n, *(1, +(+(n, 1), 1))), +(1, n)))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 30, "best": "SQUARE(+(*(n, *(1, +(+(n, 1), 1))), +(1, n)))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 40, "best": "SQUARE(+(*(n, *(1, +(+(n, 1), 1))), +(1, n)))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 50, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 28, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 60, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 28, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 70, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 28, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 80, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 28, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 90, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 28, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 100, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 28, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 110, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 28, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 119, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 28, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 0, "best": "SQUARE(+(n, *(+(1, n), +(n, 1))))", "c": 8, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 10, "best": "SQUARE(+(n, *(SQUARE(+(1, n)), 1)))", "c": 4, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 20, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 30, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 40, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 50, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 60, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 70, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 80, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 90, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 100, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 110, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 119, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "pent", "gen": 0, "best": "SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1))))", "c": 2, "miss": 0.03896103896103896}
+{"problem": "pent", "gen": 10, "best": "+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(+(*(1, n), *(1, n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1)))))", "c": 2, "miss": 0.015527950310559006}
+{"problem": "pent", "gen": 20, "best": "+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(+(*(1, +(+(n, SQUARE(n)), *(+(n, n), n))), *(1, n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1)))))", "c": 11, "miss": 0.013877551020408163}
+{"problem": "pent", "gen": 30, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(+(*(1, n), *(1, n)), SQUARE(+(n, n)))), +(+(SQUARE(+(n, n)), +(n, 1)), SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1)))))), +(+(*(SQUARE(n), *(1, 1)), +(SQUARE(n), SQUARE(n))), 1))", "c": 20, "miss": 0.013119533527696793}
+{"problem": "pent", "gen": 40, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(+(*(1, n), *(1, n)), SQUARE(+(n, n)))), +(+(SQUARE(+(n, n)), +(n, 1)), SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1)))))), +(+(*(SQUARE(n), *(1, 1)), +(SQUARE(n), SQUARE(n))), 1))", "c": 20, "miss": 0.013119533527696793}
+{"problem": "pent", "gen": 50, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(*(*(n, +(1, 1)), +(+(n, n), n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1))))), +(+(*(SQUARE(n), *(1, 1)), +(SQUARE(n), SQUARE(n))), 1))", "c": 21, "miss": 0.012139338494018296}
+{"problem": "pent", "gen": 60, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(*(*(n, +(1, 1)), +(+(n, n), n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1))))), +(+(*(SQUARE(n), *(1, 1)), +(SQUARE(n), SQUARE(n))), 1))", "c": 21, "miss": 0.012139338494018296}
+{"problem": "pent", "gen": 70, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(*(*(n, +(1, 1)), +(+(n, n), n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1))))), +(+(*(SQUARE(n), *(1, 1)), +(SQUARE(n), SQUARE(n))), +(+(n, SQUARE(n)), n)))", "c": 30, "miss": 0.011904761904761904}
+{"problem": "pent", "gen": 80, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(*(*(n, +(1, 1)), +(+(n, n), n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), *(*(1, 1), *(n, 1))))), +(+(*(SQUARE(n), 1), +(SQUARE(n), SQUARE(n))), +(+(n, SQUARE(n)), n)))", "c": 5, "miss": 0.011904761904761904}
+{"problem": "pent", "gen": 90, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(*(*(n, +(1, 1)), +(+(n, n), n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), n))), +(+(*(SQUARE(n), *(1, 1)), +(SQUARE(n), SQUARE(n))), +(+(n, SQUARE(n)), n)))", "c": 10, "miss": 0.011904761904761904}
+{"problem": "pent", "gen": 100, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(*(*(n, +(1, 1)), +(+(n, n), n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), n))), +(+(*(SQUARE(n), 1), +(SQUARE(n), SQUARE(n))), +(+(n, SQUARE(n)), n)))", "c": 1, "miss": 0.011904761904761904}
+{"problem": "pent", "gen": 110, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(*(*(n, +(1, 1)), +(+(n, n), n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), n))), +(+(*(SQUARE(n), 1), +(SQUARE(n), SQUARE(n))), +(+(n, SQUARE(n)), n)))", "c": 1, "miss": 0.011904761904761904}
+{"problem": "pent", "gen": 119, "best": "+(+(+(+(*(+(SQUARE(*(n, 1)), n), 1), *(+(SQUARE(1), +(n, 1)), SQUARE(+(n, 1)))), +(*(*(n, +(1, 1)), +(+(n, n), n)), SQUARE(+(n, n)))), SQUARE(+(+(+(n, n), n), n))), +(+(*(SQUARE(n), 1), +(SQUARE(n), SQUARE(n))), +(+(n, SQUARE(n)), n)))", "c": 1, "miss": 0.011904761904761904}
+{"problem": "quart", "gen": 0, "best": "*(+(+(n, n), 1), SQUARE(*(n, n)))", "c": 28, "miss": 0.06708333333333333}
+{"problem": "quart", "gen": 10, "best": "*(SQUARE(+(+(*(n, +(1, n)), +(1, SQUARE(n))), 1)), n)", "c": 19, "miss": 0.011582633053221289}
+{"problem": "quart", "gen": 20, "best": "*(+(+(1, SQUARE(1)), +(*(n, 1), +(1, n))), *(+(+(n, 1), +(n, 1)), +(1, *(SQUARE(*(n, 1)), *(SQUARE(1), n)))))", "c": 22, "miss": 0.00225}
+{"problem": "quart", "gen": 30, "best": "*(+(+(1, SQUARE(1)), +(*(n, 1), +(1, n))), *(+(1, n), +(1, *(SQUARE(*(n, 1)), *(SQUARE(1), n)))))", "c": 16, "miss": 0.00225}
+{"problem": "quart", "gen": 40, "best": "*(+(+(SQUARE(1), SQUARE(1)), +(*(n, 1), +(1, n))), *(+(1, n), +(1, *(SQUARE(*(n, 1)), *(SQUARE(1), +(n, *(1, n)))))))", "c": 14, "miss": 0.0011130952380952381}
+{"problem": "quart", "gen": 50, "best": "*(+(+(SQUARE(1), 1), +(*(n, 1), +(1, n))), *(+(1, n), +(1, *(SQUARE(*(n, 1)), *(SQUARE(1), +(n, *(1, n)))))))", "c": 22, "miss": 0.0011130952380952381}
+{"problem": "quart", "gen": 60, "best": "*(+(+(1, 1), +(*(n, 1), +(1, n))), *(+(1, n), +(1, *(SQUARE(*(n, 1)), *(SQUARE(1), +(n, *(1, n)))))))", "c": 21, "miss": 0.0011130952380952381}
+{"problem": "quart", "gen": 70, "best": "*(+(n, +(+(1, 1), +(n, 1))), *(+(1, n), +(1, *(SQUARE(*(n, 1)), *(SQUARE(1), +(n, *(1, n)))))))", "c": 14, "miss": 0.0011130952380952381}
+{"problem": "quart", "gen": 80, "best": "*(+(n, +(+(1, 1), +(n, 1))), *(+(1, n), +(1, *(SQUARE(*(n, 1)), *(SQUARE(1), +(n, *(1, n)))))))", "c": 14, "miss": 0.0011130952380952381}
+{"problem": "quart", "gen": 90, "best": "*(+(n, +(+(1, 1), +(n, 1))), *(+(1, n), +(1, *(SQUARE(*(n, 1)), *(SQUARE(1), +(n, *(1, n)))))))", "c": 14, "miss": 0.0011130952380952381}
+{"problem": "quart", "gen": 100, "best": "*(+(n, +(+(1, 1), +(n, 1))), *(+(1, n), +(1, *(SQUARE(n), *(SQUARE(1), +(n, *(1, n)))))))", "c": 29, "miss": 0.0011130952380952381}
+{"problem": "quart", "gen": 110, "best": "*(+(n, +(+(1, 1), +(n, 1))), *(+(1, n), +(1, *(SQUARE(n), *(SQUARE(1), +(n, *(1, n)))))))", "c": 29, "miss": 0.0011130952380952381}
+{"problem": "quart", "gen": 119, "best": "*(+(n, +(+(1, 1), +(n, 1))), *(+(1, n), +(1, *(SQUARE(n), *(SQUARE(1), +(n, *(1, n)))))))", "c": 29, "miss": 0.0011130952380952381}
+{"problem": "geom", "gen": 0, "best": "+(+(+(*(1, 1), *(1, n)), n), SQUARE(SQUARE(*(1, n))))", "c": 18, "miss": 0.05923716173023652}
+{"problem": "geom", "gen": 10, "best": "+(+(+(*(1, 1), *(1, n)), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(*(1, n))))", "c": 4, "miss": 0.05412316215640316}
+{"problem": "geom", "gen": 20, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(*(1, n))))", "c": 12, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 30, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 40, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 50, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 60, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 70, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 80, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 90, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 100, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 110, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 119, "best": "+(+(+(1, 1), SQUARE(SQUARE(+(1, 1)))), SQUARE(SQUARE(n)))", "c": 5, "miss": 0.052205412316215644}
+{"problem": "oddcube", "gen": 0, "best": "SQUARE(*(SQUARE(+(n, n)), SQUARE(*(1, 1))))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 10, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "SQUARE(SQUARE(+(n, n)))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "tet", "gen": 0, "best": "+(*(*(+(1, n), +(n, 1)), n), +(+(SQUARE(1), 1), SQUARE(n)))", "c": 26, "miss": 0.012698412698412698}
+{"problem": "tet", "gen": 10, "best": "*(+(SQUARE(1), +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 20, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 30, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 40, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 50, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 60, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 70, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 80, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 90, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 100, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 110, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "tet", "gen": 119, "best": "*(+(1, +(1, n)), +(SQUARE(n), n))", "c": 16, "miss": 0.0}
+{"problem": "box3", "gen": 0, "best": "SQUARE(*(+(*(1, 1), 1), SQUARE(+(1, n))))", "c": 9, "miss": 0.02664002664002664}
+{"problem": "box3", "gen": 10, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(SQUARE(n), +(n, *(+(+(n, 1), +(1, n)), +(1, n)))))", "c": 11, "miss": 0.011363636363636364}
+{"problem": "box3", "gen": 20, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))", "c": 1, "miss": 0.0027657527657527657}
+{"problem": "box3", "gen": 30, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n))))), +(1, +(+(SQUARE(*(n, 1)), +(*(1, 1), *(n, n))), n))))", "c": 27, "miss": 0.00113997113997114}
+{"problem": "box3", "gen": 40, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n))))), +(1, +(+(SQUARE(*(n, 1)), +(*(1, 1), *(n, n))), 1))))", "c": 27, "miss": 0.0009812409812409812}
+{"problem": "box3", "gen": 50, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(+(1, 1), *(1, n))), +(+(1, 1), +(*(SQUARE(1), +(n, 1)), +(1, SQUARE(1))))), +(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))))", "c": 11, "miss": 0.0008946608946608947}
+{"problem": "box3", "gen": 60, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(+(1, 1), *(1, n))), 1), +(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))))", "c": 1, "miss": 0.0007792207792207792}
+{"problem": "box3", "gen": 70, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(+(1, 1), *(1, n))), 1), +(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))))", "c": 1, "miss": 0.0007792207792207792}
+{"problem": "box3", "gen": 80, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(n, SQUARE(n)))), +(+(SQUARE(+(+(1, 1), *(1, n))), 1), +(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))))", "c": 7, "miss": 0.0007792207792207792}
+{"problem": "box3", "gen": 90, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(+(1, 1), *(1, n))), 1), +(SQUARE(+(+(n, n), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))))", "c": 20, "miss": 0.0007792207792207792}
+{"problem": "box3", "gen": 100, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(+(1, 1), n)), 1), +(SQUARE(+(+(n, n), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))))", "c": 16, "miss": 0.0007792207792207792}
+{"problem": "box3", "gen": 110, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(+(1, 1), n)), 1), +(SQUARE(+(+(n, n), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))))", "c": 16, "miss": 0.0007792207792207792}
+{"problem": "box3", "gen": 119, "best": "+(SQUARE(+(*(*(1, 1), +(n, n)), +(*(n, 1), SQUARE(n)))), +(+(SQUARE(+(+(1, 1), n)), 1), +(SQUARE(+(+(n, n), +(*(n, 1), SQUARE(n)))), *(SQUARE(+(n, +(n, 1))), *(+(+(n, 1), SQUARE(+(1, 1))), *(SQUARE(1), +(1, n)))))))", "c": 16, "miss": 0.0007792207792207792}
+{"problem": "simp4", "gen": 0, "best": "SQUARE(+(SQUARE(+(n, 1)), *(*(n, 1), SQUARE(1))))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 10, "best": "SQUARE(+(SQUARE(+(n, 1)), *(*(n, 1), SQUARE(1))))", "c": 15, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 20, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 30, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 40, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 50, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 60, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 70, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 80, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 90, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 100, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 110, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 119, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 20, "miss": 0.0006313131313131314}
+{"problem": "pent", "gen": 0, "best": "+(+(SQUARE(*(1, 1)), SQUARE(+(n, n))), 1)", "c": 15, "miss": 0.05102040816326531}
+{"problem": "pent", "gen": 10, "best": "+(SQUARE(+(n, n)), *(*(n, *(1, 1)), +(+(n, n), *(n, 1))))", "c": 25, "miss": 0.02040816326530612}
+{"problem": "pent", "gen": 20, "best": "+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), n), +(+(SQUARE(*(1, 1)), SQUARE(+(n, n))), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n)))))", "c": 2, "miss": 0.020139634801288938}
+{"problem": "pent", "gen": 30, "best": "+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(+(SQUARE(*(1, 1)), +(SQUARE(+(n, n)), *(*(n, *(1, 1)), +(+(n, n), n)))), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n)))))", "c": 11, "miss": 0.01594387755102041}
+{"problem": "pent", "gen": 40, "best": "+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(+(SQUARE(*(1, 1)), SQUARE(+(n, n))), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(*(n, *(1, +(1, 1))), +(+(n, n), n)))", "c": 25, "miss": 0.015894819466248038}
+{"problem": "pent", "gen": 50, "best": "+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(+(+(n, *(n, +(1, n))), +(SQUARE(+(n, n)), *(*(n, *(1, 1)), +(+(n, n), n)))), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(*(n, *(1, 1)), +(+(n, n), n)))", "c": 20, "miss": 0.015873015873015872}
+{"problem": "pent", "gen": 60, "best": "+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(+(+(n, *(n, +(1, n))), +(SQUARE(+(n, n)), *(*(n, *(1, 1)), +(+(n, n), n)))), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(n, +(+(n, n), n)))", "c": 19, "miss": 0.015873015873015872}
+{"problem": "pent", "gen": 70, "best": "+(+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(+(+(n, *(n, +(1, n))), +(SQUARE(+(n, n)), *(*(n, *(1, 1)), +(+(n, n), n)))), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(*(n, *(1, 1)), +(+(n, n), n))), *(n, +(+(n, n), n)))", "c": 8, "miss": 0.015833919774806474}
+{"problem": "pent", "gen": 80, "best": "+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(SQUARE(n), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(+(n, n), +(+(n, n), n)))", "c": 12, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 90, "best": "+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(SQUARE(n), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(+(n, n), +(+(n, n), n)))", "c": 12, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 100, "best": "+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(SQUARE(n), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(+(n, n), +(+(n, n), n)))", "c": 12, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 110, "best": "+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(SQUARE(n), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(+(n, n), +(+(n, n), n)))", "c": 12, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 119, "best": "+(+(+(*(SQUARE(+(*(1, *(1, n)), SQUARE(+(1, 1)))), n), SQUARE(+(n, n))), +(SQUARE(n), *(+(+(1, 1), SQUARE(1)), +(SQUARE(n), *(n, n))))), *(+(n, n), +(+(n, n), n)))", "c": 12, "miss": 0.015306122448979591}
+{"problem": "quart", "gen": 0, "best": "*(+(SQUARE(+(1, n)), +(1, SQUARE(1))), *(+(SQUARE(1), +(n, 1)), *(*(1, n), *(1, n))))", "c": 30, "miss": 0.07222222222222222}
+{"problem": "quart", "gen": 10, "best": "*(+(+(1, *(1, +(n, 1))), +(*(1, 1), *(n, 1))), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1))))", "c": 15, "miss": 0.003}
+{"problem": "quart", "gen": 20, "best": "+(SQUARE(*(SQUARE(1), *(1, n))), *(+(+(1, *(1, +(n, 1))), +(*(1, 1), *(n, 1))), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1)))))", "c": 27, "miss": 0.0014285714285714286}
+{"problem": "quart", "gen": 30, "best": "+(+(*(+(+(1, *(1, +(n, 1))), +(*(1, 1), *(n, 1))), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1)))), SQUARE(*(SQUARE(1), *(1, n)))), SQUARE(*(SQUARE(1), *(1, n))))", "c": 27, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 40, "best": "+(+(*(+(+(1, *(1, +(n, 1))), +(*(1, 1), *(n, 1))), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1)))), SQUARE(*(SQUARE(1), *(1, n)))), SQUARE(n))", "c": 27, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 50, "best": "+(+(*(+(+(1, *(1, +(n, 1))), +(*(1, 1), *(n, 1))), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1)))), SQUARE(n)), SQUARE(n))", "c": 13, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 60, "best": "+(+(*(+(+(1, *(1, +(n, 1))), +(*(1, 1), *(n, 1))), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1)))), SQUARE(n)), SQUARE(n))", "c": 13, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 70, "best": "+(+(*(+(+(1, *(1, +(n, 1))), +(*(1, 1), *(n, 1))), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1)))), SQUARE(n)), SQUARE(n))", "c": 13, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 80, "best": "+(+(*(+(+(+(n, 1), +(1, n)), 1), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1)))), SQUARE(n)), SQUARE(n))", "c": 22, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 90, "best": "+(+(*(+(+(+(n, 1), +(1, n)), 1), *(*(n, *(n, 1)), *(*(n, 1), +(n, 1)))), SQUARE(n)), SQUARE(n))", "c": 22, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 100, "best": "+(+(*(+(+(+(n, 1), +(1, n)), 1), *(*(n, *(n, 1)), *(n, +(n, 1)))), SQUARE(n)), SQUARE(n))", "c": 26, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 110, "best": "+(+(*(+(+(+(n, 1), +(1, n)), 1), *(*(n, n), *(n, +(n, 1)))), SQUARE(n)), SQUARE(n))", "c": 3, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 119, "best": "+(+(*(+(+(+(n, 1), +(1, n)), 1), *(*(n, n), *(n, +(n, 1)))), SQUARE(n)), SQUARE(n))", "c": 3, "miss": 0.0006666666666666666}
+{"problem": "geom", "gen": 0, "best": "+(+(+(1, 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))", "c": 23, "miss": 0.05731941189004901}
+{"problem": "geom", "gen": 10, "best": "+(+(+(+(1, 1), SQUARE(SQUARE(n))), SQUARE(+(+(1, 1), SQUARE(1)))), +(SQUARE(1), +(SQUARE(1), +(1, 1))))", "c": 23, "miss": 0.05284466226294481}
+{"problem": "geom", "gen": 20, "best": "+(+(+(+(+(1, 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1)))), +(1, +(SQUARE(1), +(1, 1)))), SQUARE(+(+(1, 1), SQUARE(1))))", "c": 23, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 30, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), +(1, +(SQUARE(1), +(1, 1))))", "c": 14, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 40, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), +(1, +(1, +(1, 1))))", "c": 30, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 50, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), SQUARE(+(1, SQUARE(1))))", "c": 22, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 60, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), SQUARE(+(1, SQUARE(1))))", "c": 22, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 70, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), SQUARE(+(1, SQUARE(1))))", "c": 22, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 80, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), SQUARE(+(1, 1)))", "c": 12, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 90, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), SQUARE(+(1, 1)))", "c": 12, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 100, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), SQUARE(+(1, 1)))", "c": 12, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 110, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), SQUARE(+(1, 1)))", "c": 12, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 119, "best": "+(+(1, +(+(+(+(SQUARE(+(1, 1)), SQUARE(+(1, 1))), 1), SQUARE(SQUARE(n))), +(1, +(SQUARE(1), +(1, 1))))), SQUARE(+(1, 1)))", "c": 12, "miss": 0.052205412316215644}
+{"problem": "oddcube", "gen": 0, "best": "SQUARE(+(SQUARE(n), SQUARE(*(1, n))))", "c": 12, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 10, "best": "SQUARE(*(SQUARE(n), +(1, 1)))", "c": 3, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "SQUARE(SQUARE(+(n, n)))", "c": 7, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "SQUARE(SQUARE(+(n, n)))", "c": 7, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "SQUARE(SQUARE(+(n, n)))", "c": 7, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "SQUARE(SQUARE(+(n, n)))", "c": 7, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "SQUARE(SQUARE(+(n, n)))", "c": 7, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "SQUARE(SQUARE(+(n, n)))", "c": 7, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "SQUARE(SQUARE(+(n, n)))", "c": 7, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "SQUARE(+(SQUARE(+(n, n)), +(+(1, 1), SQUARE(n))))", "c": 12, "miss": 0.014529543404923344}
+{"problem": "oddcube", "gen": 100, "best": "SQUARE(+(SQUARE(+(n, n)), +(+(1, 1), SQUARE(n))))", "c": 12, "miss": 0.014529543404923344}
+{"problem": "oddcube", "gen": 110, "best": "SQUARE(+(SQUARE(+(n, n)), +(+(1, 1), SQUARE(n))))", "c": 12, "miss": 0.014529543404923344}
+{"problem": "oddcube", "gen": 119, "best": "SQUARE(+(SQUARE(+(n, n)), +(+(1, 1), SQUARE(n))))", "c": 12, "miss": 0.014529543404923344}
+{"problem": "tet", "gen": 0, "best": "*(+(1, n), *(SQUARE(+(1, n)), 1))", "c": 18, "miss": 0.027777777777777776}
+{"problem": "tet", "gen": 10, "best": "*(+(1, n), *(+(*(SQUARE(1), *(1, n)), +(SQUARE(n), *(1, n))), 1))", "c": 11, "miss": 0.0}
+{"problem": "tet", "gen": 20, "best": "*(+(1, n), *(+(*(SQUARE(1), *(1, n)), +(SQUARE(n), *(1, n))), 1))", "c": 11, "miss": 0.0}
+{"problem": "tet", "gen": 30, "best": "*(+(1, n), *(+(SQUARE(1), +(n, 1)), n))", "c": 14, "miss": 0.0}
+{"problem": "tet", "gen": 40, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "tet", "gen": 50, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "tet", "gen": 60, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "tet", "gen": 70, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "tet", "gen": 80, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "tet", "gen": 90, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "tet", "gen": 100, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "tet", "gen": 110, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "tet", "gen": 119, "best": "*(+(SQUARE(n), +(n, n)), +(n, 1))", "c": 6, "miss": 0.0}
+{"problem": "box3", "gen": 0, "best": "*(SQUARE(+(n, +(n, n))), *(1, +(SQUARE(1), *(n, 1))))", "c": 2, "miss": 0.06060606060606061}
+{"problem": "box3", "gen": 10, "best": "+(+(*(n, *(n, n)), SQUARE(*(+(+(SQUARE(1), SQUARE(1)), n), n))), *(+(+(1, n), +(1, n)), SQUARE(n)))", "c": 19, "miss": 0.017676767676767676}
+{"problem": "box3", "gen": 20, "best": "SQUARE(+(SQUARE(1), +(*(+(+(1, n), SQUARE(1)), n), n)))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 30, "best": "SQUARE(+(1, +(*(+(+(1, n), SQUARE(1)), n), n)))", "c": 12, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 40, "best": "SQUARE(+(1, +(*(+(+(1, n), SQUARE(1)), n), n)))", "c": 12, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 50, "best": "SQUARE(+(1, +(*(+(+(1, n), SQUARE(1)), n), n)))", "c": 12, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 60, "best": "SQUARE(+(*(1, n), SQUARE(+(n, 1))))", "c": 9, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 70, "best": "SQUARE(+(*(1, n), SQUARE(+(n, 1))))", "c": 9, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 80, "best": "SQUARE(+(n, SQUARE(+(n, 1))))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 90, "best": "SQUARE(+(n, SQUARE(+(n, 1))))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 100, "best": "SQUARE(+(n, SQUARE(+(n, 1))))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 110, "best": "SQUARE(+(n, SQUARE(+(n, 1))))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 119, "best": "SQUARE(+(n, SQUARE(+(n, 1))))", "c": 16, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 0, "best": "SQUARE(+(SQUARE(+(n, 1)), 1))", "c": 26, "miss": 0.012554112554112554}
+{"problem": "simp4", "gen": 10, "best": "*(+(n, *(+(n, SQUARE(+(1, n))), *(1, 1))), +(SQUARE(*(1, n)), +(+(n, n), 1)))", "c": 20, "miss": 0.011994949494949494}
+{"problem": "simp4", "gen": 20, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 30, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 40, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 50, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 60, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 70, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 80, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 90, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 100, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 110, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 119, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 26, "miss": 0.0006313131313131314}
+{"problem": "pent", "gen": 0, "best": "+(SQUARE(1), SQUARE(+(*(n, 1), n)))", "c": 8, "miss": 0.05272108843537415}
+{"problem": "pent", "gen": 10, "best": "+(n, SQUARE(+(*(n, 1), n)))", "c": 8, "miss": 0.034013605442176874}
+{"problem": "pent", "gen": 20, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(+(*(n, 1), n)))", "c": 12, "miss": 0.02040816326530612}
+{"problem": "pent", "gen": 30, "best": "+(+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(+(*(n, 1), n))), SQUARE(+(*(n, 1), n)))", "c": 18, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 40, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 50, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 60, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 70, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 80, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 90, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 100, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 110, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 119, "best": "+(SQUARE(*(+(n, n), +(1, 1))), SQUARE(n))", "c": 30, "miss": 0.017857142857142856}
+{"problem": "quart", "gen": 0, "best": "*(SQUARE(+(SQUARE(n), SQUARE(n))), +(n, SQUARE(+(1, 1))))", "c": 14, "miss": 0.012836438923395446}
+{"problem": "quart", "gen": 10, "best": "*(+(+(1, *(n, 1)), *(*(n, 1), 1)), *(SQUARE(+(1, n)), *(n, n)))", "c": 6, "miss": 0.008}
+{"problem": "quart", "gen": 20, "best": "+(*(+(1, *(*(n, 1), 1)), *(SQUARE(+(1, n)), *(n, n))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 19, "miss": 0.005}
+{"problem": "quart", "gen": 30, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, 1))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 30, "miss": 0.0025}
+{"problem": "quart", "gen": 40, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, 1))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 30, "miss": 0.0025}
+{"problem": "quart", "gen": 50, "best": "+(*(*(+(1, n), SQUARE(n)), +(n, +(n, 1))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 30, "miss": 0.0025}
+{"problem": "quart", "gen": 60, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, +(SQUARE(+(n, 1)), +(n, SQUARE(n)))))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 19, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 70, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, +(SQUARE(+(n, 1)), +(n, SQUARE(n)))))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 19, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 80, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, +(SQUARE(+(n, 1)), +(n, SQUARE(n)))))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 19, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 90, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, +(SQUARE(+(n, 1)), +(n, SQUARE(n)))))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 19, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 100, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, +(SQUARE(+(n, 1)), +(n, SQUARE(n)))))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 19, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 110, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, +(SQUARE(+(n, 1)), +(n, SQUARE(n)))))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 19, "miss": 0.0006666666666666666}
+{"problem": "quart", "gen": 119, "best": "+(*(*(+(1, n), *(n, n)), +(n, +(n, +(SQUARE(+(n, 1)), +(n, SQUARE(n)))))), *(*(n, SQUARE(n)), SQUARE(*(+(1, 1), +(n, 1)))))", "c": 19, "miss": 0.0006666666666666666}
+{"problem": "geom", "gen": 0, "best": "+(n, +(*(SQUARE(n), *(n, n)), n))", "c": 17, "miss": 0.059450245045812915}
+{"problem": "geom", "gen": 10, "best": "+(SQUARE(+(1, *(1, 1))), +(*(SQUARE(n), *(n, n)), n))", "c": 4, "miss": 0.05731941189004901}
+{"problem": "geom", "gen": 20, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(+(1, SQUARE(1)), SQUARE(1))))", "c": 10, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 30, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(+(1, SQUARE(1)), 1)))", "c": 13, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 40, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), 1))", "c": 15, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 50, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), 1))", "c": 15, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 60, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(1, 1)))", "c": 7, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 70, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(1, 1)))", "c": 7, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 80, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(1, 1)))", "c": 7, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 90, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(1, 1)))", "c": 7, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 100, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(1, 1)))", "c": 7, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 110, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(1, 1)))", "c": 7, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 119, "best": "+(SQUARE(SQUARE(+(1, 1))), +(SQUARE(SQUARE(n)), +(1, 1)))", "c": 7, "miss": 0.052205412316215644}
+{"problem": "oddcube", "gen": 0, "best": "SQUARE(*(*(SQUARE(1), *(n, n)), *(+(1, 1), 1)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 10, "best": "*(SQUARE(SQUARE(+(n, n))), 1)", "c": 11, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "*(SQUARE(SQUARE(+(n, n))), 1)", "c": 11, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "SQUARE(SQUARE(+(n, n)))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "tet", "gen": 0, "best": "+(+(*(SQUARE(n), 1), 1), *(SQUARE(+(n, 1)), +(n, *(n, 1))))", "c": 3, "miss": 0.018614718614718615}
+{"problem": "tet", "gen": 10, "best": "+(+(*(SQUARE(n), 1), +(n, +(n, SQUARE(n)))), *(SQUARE(+(n, 1)), +(n, *(n, 1))))", "c": 2, "miss": 0.0}
+{"problem": "tet", "gen": 20, "best": "+(n, +(SQUARE(*(n, 1)), *(n, *(SQUARE(1), SQUARE(+(1, n))))))", "c": 2, "miss": 0.0}
+{"problem": "tet", "gen": 30, "best": "+(n, +(SQUARE(*(n, 1)), *(n, *(SQUARE(1), SQUARE(+(1, n))))))", "c": 2, "miss": 0.0}
+{"problem": "tet", "gen": 40, "best": "+(n, +(SQUARE(n), *(n, *(SQUARE(1), SQUARE(+(1, n))))))", "c": 2, "miss": 0.0}
+{"problem": "tet", "gen": 50, "best": "+(n, +(SQUARE(n), *(n, *(1, SQUARE(+(1, n))))))", "c": 15, "miss": 0.0}
+{"problem": "tet", "gen": 60, "best": "+(n, +(SQUARE(n), *(n, *(1, SQUARE(+(1, n))))))", "c": 15, "miss": 0.0}
+{"problem": "tet", "gen": 70, "best": "+(n, +(SQUARE(n), *(n, *(1, SQUARE(+(1, n))))))", "c": 15, "miss": 0.0}
+{"problem": "tet", "gen": 80, "best": "+(n, +(SQUARE(n), *(n, *(1, SQUARE(+(1, n))))))", "c": 15, "miss": 0.0}
+{"problem": "tet", "gen": 90, "best": "+(n, +(SQUARE(n), *(n, *(1, SQUARE(+(1, n))))))", "c": 15, "miss": 0.0}
+{"problem": "tet", "gen": 100, "best": "+(n, +(SQUARE(n), *(n, *(1, SQUARE(+(1, n))))))", "c": 15, "miss": 0.0}
+{"problem": "tet", "gen": 110, "best": "+(n, +(SQUARE(n), *(n, *(1, SQUARE(+(1, n))))))", "c": 15, "miss": 0.0}
+{"problem": "tet", "gen": 119, "best": "+(n, +(SQUARE(n), *(n, *(1, SQUARE(+(1, n))))))", "c": 15, "miss": 0.0}
+{"problem": "box3", "gen": 0, "best": "SQUARE(+(*(*(1, 1), *(1, n)), SQUARE(+(n, 1))))", "c": 14, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 10, "best": "SQUARE(+(*(+(1, n), +(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 20, "best": "SQUARE(+(*(+(1, n), +(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 30, "best": "SQUARE(+(*(+(1, n), +(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 40, "best": "SQUARE(+(*(+(1, n), +(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 50, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 60, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 70, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 80, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 90, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 100, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 110, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "box3", "gen": 119, "best": "SQUARE(+(SQUARE(+(n, 1)), n))", "c": 21, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 0, "best": "*(*(SQUARE(*(n, 1)), +(*(n, 1), +(n, n))), 1)", "c": 18, "miss": 0.03896103896103896}
+{"problem": "simp4", "gen": 10, "best": "SQUARE(+(*(*(1, 1), *(n, 1)), SQUARE(*(+(n, 1), SQUARE(1)))))", "c": 17, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 20, "best": "SQUARE(+(n, SQUARE(*(+(n, 1), SQUARE(1)))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 30, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 40, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 50, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 60, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 70, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 80, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 90, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 100, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 110, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "simp4", "gen": 119, "best": "SQUARE(+(n, SQUARE(+(1, n))))", "c": 3, "miss": 0.0006313131313131314}
+{"problem": "pent", "gen": 0, "best": "SQUARE(+(*(1, *(n, 1)), n))", "c": 25, "miss": 0.05442176870748299}
+{"problem": "pent", "gen": 10, "best": "+(SQUARE(+(*(1, *(n, 1)), +(+(n, n), n))), SQUARE(+(n, n)))", "c": 25, "miss": 0.02040816326530612}
+{"problem": "pent", "gen": 20, "best": "+(SQUARE(+(*(1, *(n, 1)), +(+(n, n), n))), SQUARE(n))", "c": 25, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 30, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 40, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 50, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 60, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 70, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 80, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 90, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 100, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 110, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "pent", "gen": 119, "best": "+(SQUARE(+(n, +(+(n, n), n))), SQUARE(n))", "c": 6, "miss": 0.017857142857142856}
+{"problem": "quart", "gen": 0, "best": "*(*(n, +(*(n, n), SQUARE(n))), +(SQUARE(+(n, n)), n))", "c": 26, "miss": 0.042}
+{"problem": "quart", "gen": 10, "best": "+(*(SQUARE(n), *(n, +(*(SQUARE(n), 1), SQUARE(*(n, 1))))), +(*(*(*(1, n), +(n, n)), SQUARE(+(n, 1))), +(SQUARE(SQUARE(n)), +(SQUARE(1), +(n, 1)))))", "c": 3, "miss": 0.007116402116402116}
+{"problem": "quart", "gen": 20, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(*(n, 1))))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 6, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 30, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(*(n, 1))))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 6, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 40, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(*(n, 1))))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 6, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 50, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(*(n, 1))))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 6, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 60, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(*(n, 1))))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 6, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 70, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(*(n, 1))))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 6, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 80, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(n)))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 22, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 90, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(n)))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 22, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 100, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(n)))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 22, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 110, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(SQUARE(n), 1), SQUARE(n)))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 22, "miss": 0.0021683673469387755}
+{"problem": "quart", "gen": 119, "best": "+(*(SQUARE(+(+(n, 1), 1)), *(n, +(*(n, n), SQUARE(n)))), *(*(n, +(*(n, n), SQUARE(+(1, *(1, 1))))), +(SQUARE(+(n, n)), n)))", "c": 22, "miss": 0.0021683673469387755}
+{"problem": "geom", "gen": 0, "best": "+(SQUARE(SQUARE(n)), n)", "c": 28, "miss": 0.059876411676965696}
+{"problem": "geom", "gen": 10, "best": "+(SQUARE(*(+(1, +(1, n)), 1)), +(*(n, 1), +(+(*(SQUARE(n), *(n, n)), n), *(1, +(*(1, n), SQUARE(1))))))", "c": 13, "miss": 0.056882591093117406}
+{"problem": "geom", "gen": 20, "best": "+(SQUARE(SQUARE(+(1, 1))), +(*(1, SQUARE(1)), +(SQUARE(1), SQUARE(SQUARE(*(n, 1))))))", "c": 9, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 30, "best": "+(1, +(SQUARE(1), +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 4, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 40, "best": "+(1, +(SQUARE(1), +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 4, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 50, "best": "+(1, +(1, +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 8, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 60, "best": "+(1, +(1, +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 8, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 70, "best": "+(1, +(1, +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 8, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 80, "best": "+(1, +(1, +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 8, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 90, "best": "+(1, +(1, +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 8, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 100, "best": "+(1, +(1, +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 8, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 110, "best": "+(1, +(1, +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 8, "miss": 0.052205412316215644}
+{"problem": "geom", "gen": 119, "best": "+(1, +(1, +(SQUARE(SQUARE(+(1, 1))), SQUARE(SQUARE(n)))))", "c": 8, "miss": 0.052205412316215644}
+{"problem": "oddcube", "gen": 0, "best": "SQUARE(*(1, +(SQUARE(n), SQUARE(n))))", "c": 17, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 10, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "SQUARE(SQUARE(+(n, n)))", "c": 13, "miss": 0.015197568389057751}

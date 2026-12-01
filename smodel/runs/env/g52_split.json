@@ -1,0 +1,41 @@
+{
+ "fresh": {
+  "product/too_long/not_trained": {
+   "n": 125,
+   "current": 0,
+   "retrained": 0
+  },
+  "seen-family/fits/not_trained": {
+   "n": 71,
+   "current": 42,
+   "retrained": 48
+  },
+  "product/fits/not_trained": {
+   "n": 4,
+   "current": 0,
+   "retrained": 0
+  }
+ },
+ "env": {
+  "product/too_long/not_trained": {
+   "n": 339,
+   "current": 0,
+   "retrained": 0
+  },
+  "product/fits/trained": {
+   "n": 20,
+   "current": 0,
+   "retrained": 0
+  },
+  "seen-family/fits/not_trained": {
+   "n": 108,
+   "current": 108,
+   "retrained": 101
+  },
+  "seen-family/fits/trained": {
+   "n": 133,
+   "current": 0,
+   "retrained": 87
+  }
+ }
+}

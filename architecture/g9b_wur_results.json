@@ -1,0 +1,39 @@
+{
+ "tau": 1.327,
+ "train_windows": 274,
+ "test_windows": 338,
+ "G1": {
+  "mean_cost": 13.26,
+  "wrong": 0,
+  "read_everything": 16
+ },
+ "G2": {
+  "false_verified": 0,
+  "likely_point_statements": 17671,
+  "calibration": {
+   "0-0.5": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.5-0.75": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.75-0.9": {
+    "n": 2468,
+    "stated": 0.884,
+    "actual": 0.872
+   },
+   "0.9-1.01": {
+    "n": 15203,
+    "stated": 0.948,
+    "actual": 0.935
+   }
+  },
+  "worst_gap": 0.0129999999999999,
+  "naive_false_facts": 1306
+ },
+ "PASS": true
+}

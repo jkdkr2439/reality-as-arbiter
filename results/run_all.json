@@ -1,0 +1,131 @@
+{
+ "all_pass": true,
+ "seconds": 254,
+ "results": {
+  "G16-G19 theorem society (shared vs isolated)": {
+   "PASS": true,
+   "seconds": 104,
+   "returncode": 0
+  },
+  "G21-G23 operator invention (seed 11)": {
+   "PASS": true,
+   "seconds": 78,
+   "returncode": 0
+  },
+  "G25-G29 trained Proposer vs evolution": {
+   "PASS": true,
+   "seconds": 48,
+   "returncode": 0
+  },
+  "G35-G38 smodel end-to-end (demo)": {
+   "PASS": true,
+   "seconds": 12,
+   "returncode": 0
+  },
+  "G40 smodel geometric set (40)": {
+   "PASS": true,
+   "seconds": 52,
+   "returncode": 0
+  },
+  "G43 smodel hard set (40 + 4 controls)": {
+   "PASS": true,
+   "seconds": 52,
+   "returncode": 0
+  },
+  "G47-G48 boundary diagnosis (stuck set)": {
+   "PASS": true,
+   "seconds": 36,
+   "returncode": 0
+  },
+  "G53 counts-only route (20, hidden-rule check)": {
+   "PASS": true,
+   "seconds": 2,
+   "returncode": 0
+  },
+  "G56 structure matching (fresh 200)": {
+   "PASS": true,
+   "seconds": 2,
+   "returncode": 0
+  },
+  "G11 rect1": {
+   "PASS": true,
+   "seconds": 57,
+   "returncode": 0
+  },
+  "G11 rect2": {
+   "PASS": true,
+   "seconds": 77,
+   "returncode": 0
+  },
+  "G11 rect3": {
+   "PASS": true,
+   "seconds": 76,
+   "returncode": 0
+  },
+  "G11 stair": {
+   "PASS": true,
+   "seconds": 36,
+   "returncode": 0
+  },
+  "G11 rect2noise": {
+   "PASS": true,
+   "seconds": 81,
+   "returncode": 0
+  },
+  "G11 wur": {
+   "PASS": true,
+   "seconds": 8,
+   "returncode": 0
+  },
+  "G12 fractal ablation": {
+   "PASS": true,
+   "seconds": 106,
+   "returncode": 0
+  },
+  "G10 proof sum of odds": {
+   "PASS": true,
+   "seconds": 1,
+   "returncode": 0
+  },
+  "G14 proof with intermediate lemma": {
+   "PASS": true,
+   "seconds": 2,
+   "returncode": 0
+  }
+ },
+ "source_sha256": {
+  "architecture\\g10_proof.py": "bc7d40a3fca16503112603818f2cc5aa8fa68ea9982f3c358625acb5f85f6a58",
+  "architecture\\g14_lemma_chain.py": "bfc23b220fb7e973352fbbb9ebd19c5b8911caeadd2d6c87f9ea3fe93f121087",
+  "architecture\\g16_benchmark.py": "6ed6b729b2d737f3cd865f120df52c90774b7335723898574f364ebf692f5cf5",
+  "architecture\\g17_society.py": "81480eca50b40bc27b404654d18b4fe8c45e2826b41708a1c176fada3c53b40b",
+  "architecture\\g19_phase3.py": "2602c2e53e7ac7bf8e93c6c0281bd7721eb1438296ebd6a2bc07ee4609326830",
+  "architecture\\g21_invent.py": "22180a1a5d1fd06de8e52806cca66c28b43a9bfac8d6f909ed13af13ebd02203",
+  "architecture\\g23_phase4.py": "7d0bfefd4c437b77cb4376b14c4f05c3a25074a3d03925a2cadff7ed24851913",
+  "architecture\\p5_check.py": "e1d5a8cd1378c998ce091b8ce98f2dc5004d64dcdb8877737beb1143020b7dfa",
+  "architecture\\p5_core.py": "56ac9955d26db035bf80e9eb6f62947ea284902445a1172fbaae7eac46eec612",
+  "architecture\\p5_data.py": "ce900c3154fd2e93b29a502a73e9be0752c45404e613e6e531cbaac1c9b7078e",
+  "architecture\\p5_enum.py": "e2d61f30b6c3dde990bf247d28e1f71a67ba9fc152ecd1882eba6dd79b43d65d",
+  "architecture\\p5_evo_baseline.py": "a60f7ab6cdb91e7c25ac7c023d822ee2099afc4e8c6b4c7d092fd6a07e0a05a6",
+  "architecture\\p5_model.py": "b0754418fcccdd9eadba2cb0d525c8663db1b3adaddee9504db46d006d39e443",
+  "architecture\\p5_verify.py": "e53f38ee7a792bb500579744f1ff05c7ba63ab0750a9cc027ceb4998185d886c",
+  "architecture\\p7_decomp.py": "3d1383bfd056091baee79132002086ec1a74aa89f987e35e1e98c973b7e2ec9f",
+  "architecture\\p7_model.py": "2a9f4b7d5734e2a59a5e659d1a2cc751e504032dcb7ddc196f3bfe1d77a2354b",
+  "ipod\\__init__.py": "d6c89d6d53c106524f346bb95c05e8a5e89c14ce31b8c6c708e37fb0b02aedda",
+  "ipod\\agent.py": "2adfd950301d891bc9204f4975b05a04de91e1cdc57e73fb6a75119a29aca178",
+  "ipod\\components.py": "90584aa21510a5449dcf8d928482b9bcc52135b6cf9a4b4cde24a23f62fc8da8",
+  "ipod\\core.py": "98ffdd7306d845d52175da5416a6c8cd4046f5f2f1704b1b3db54209bcb1e92a",
+  "ipod\\evaluate.py": "6799acfef3bac48c2ede05c72561f2be59a2327f6f5af091d9bee593c8e0f0dc",
+  "ipod\\worlds.py": "dcee0228303cca1738e64004a9756094f453478c1d2272c6da20a4ab41bc2125",
+  "ipod_g11.py": "9ad13458de4add51577e94b6bc7d06a4baf7a377b70d07007798674f6b573df1",
+  "ipod_g12.py": "fdf102bcca5b97fc66cdebb6708000d6364196e652c26dfa1cddcbd94e5566e7",
+  "run_all.py": "ce840546a75a6177cb6f43719cf3846c28bf28e70efe175310c2bbf72d515771",
+  "smodel\\__init__.py": "4d5684a3ec81ec30962d0c24846f3a025dcd868bd7b2590ef066628e5e87e899",
+  "smodel\\__main__.py": "cf5c4ae19d7fa64ec6231332acd005fbce0c086cc5e6ba6973fca6a11ca13d3f",
+  "smodel\\boundary.py": "35541390f2b661543312739207105ab9766253d8f458aa00ac2878399c1dbcba",
+  "smodel\\engine.py": "af6cb5c81dab2fe0a755626ca23b069508fa87f4a770dc9fc197f37112878e8f",
+  "smodel\\envlearn.py": "f6f5ea271909fbd64277ffab4ce6d4a9192ecd58afc97966dc02f6aca44d5fdd",
+  "smodel\\ext.py": "c1a7b5de9d2428a4de11a38c1abcefa9a9414aba2d9e4c9dd5d0517e6d58c14b",
+  "smodel\\selftest.py": "94259edf93898369c9058f215440f8cb944faddfcab5a8e91abb7b49023b08fc",
+  "smodel\\structure.py": "460112df08bdc52d93f576b473118543e6d74c29ff0fca5ef023983b1480bc46"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "receipts": 2619,
+ "templates": 12,
+ "structures": 7,
+ "covered": 2605,
+ "total": 2619,
+ "coverage": 0.995,
+ "geometric_or_nonpoly": 1,
+ "instance_closed_form_bytes": 925922,
+ "structure_plus_slots_bytes": 40912,
+ "seconds": 32,
+ "report": {
+  "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)": {
+   "n": 1686,
+   "kind": "product",
+   "result": "stored",
+   "L": 60,
+   "terms": 95,
+   "V": 5
+  },
+  "(k+#)*(k+#)*(k+#)*(k+#)": {
+   "n": 672,
+   "kind": "product",
+   "result": "stored",
+   "L": 60,
+   "terms": 43,
+   "V": 4
+  },
+  "#*k*k+#": {
+   "n": 74,
+   "kind": "generic",
+   "result": "stored",
+   "L": 6,
+   "terms": 4,
+   "V": 2
+  },
+  "#*k+#": {
+   "n": 62,
+   "kind": "generic",
+   "result": "stored",
+   "L": 2,
+   "terms": 3,
+   "V": 2
+  },
+  "(k+#)*(k+#)": {
+   "n": 54,
+   "kind": "product",
+   "result": "stored",
+   "L": 6,
+   "terms": 8,
+   "V": 2
+  },
+  "(k+#)*(k+#)*(k+#)": {
+   "n": 37,
+   "kind": "product",
+   "result": "stored",
+   "L": 12,
+   "terms": 11,
+   "V": 2
+  },
+  "#*k-#": {
+   "n": 20,
+   "kind": "generic",
+   "result": "stored",
+   "L": 2,
+   "terms": 3,
+   "V": 2
+  },
+  "(k+#)*(k*k+#)": {
+   "n": 10,
+   "kind": "generic",
+   "result": "too few instances (10) for 6 unknowns at n^1"
+  },
+  "#": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few instances (1) for 1 unknowns at n^1"
+  },
+  "k": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few instances (1) for 1 unknowns at n^1"
+  },
+  "k^#": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few instances (1) for 1 unknowns at n^1"
+  },
+  "#^(k-#)": {
+   "n": 0,
+   "result": "sum not a polynomial in n"
+  }
+ },
+ "PASS": true
+}

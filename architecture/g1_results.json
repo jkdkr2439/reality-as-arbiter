@@ -1,0 +1,83 @@
+{
+ "accept": "wrong_total == 0, mean_cost <= oracle * 1.05 (= 9.82), self-confirm mostly in nd=1",
+ "A learned constraint (eps 0.02)": {
+  "1": {
+   "cost": 8.67,
+   "wrong": 0,
+   "self_confirm": 153
+  },
+  "2": {
+   "cost": 8.88,
+   "wrong": 0,
+   "self_confirm": 1
+  },
+  "3": {
+   "cost": 8.78,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "mean_cost": 8.78,
+  "wrong_total": 0,
+  "PASS": true
+ },
+ "A learned constraint (eps 0.005)": {
+  "1": {
+   "cost": 9.08,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "2": {
+   "cost": 8.78,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "3": {
+   "cost": 8.45,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "mean_cost": 8.77,
+  "wrong_total": 0,
+  "PASS": true
+ },
+ "B structural gate + learned cost": {
+  "1": {
+   "cost": 8.72,
+   "wrong": 0,
+   "self_confirm": 46
+  },
+  "2": {
+   "cost": 8.78,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "3": {
+   "cost": 8.54,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "mean_cost": 8.68,
+  "wrong_total": 0,
+  "PASS": true
+ },
+ "B gate + learned constraint (eps 0.02)": {
+  "1": {
+   "cost": 8.99,
+   "wrong": 0,
+   "self_confirm": 21
+  },
+  "2": {
+   "cost": 8.9,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "3": {
+   "cost": 8.68,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "mean_cost": 8.86,
+  "wrong_total": 0,
+  "PASS": true
+ }
+}

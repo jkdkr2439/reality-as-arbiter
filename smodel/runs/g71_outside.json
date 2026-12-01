@@ -1,0 +1,84 @@
+{
+ "in_language": {
+  "heldout": {
+   "blocks": 106,
+   "named_outside": 0,
+   "examples": []
+  },
+  "unseen": {
+   "blocks": 40,
+   "named_outside": 0,
+   "examples": []
+  },
+  "geometric": {
+   "blocks": 39,
+   "named_outside": 0,
+   "examples": []
+  },
+  "hard": {
+   "blocks": 46,
+   "named_outside": 0,
+   "examples": []
+  },
+  "g70_fresh": {
+   "blocks": 40,
+   "named_outside": 0,
+   "examples": []
+  }
+ },
+ "super_exponential": [
+  {
+   "rule": "(k+1)^k+k",
+   "outside": true,
+   "seconds": 0.009
+  },
+  {
+   "rule": "k^(k+1)",
+   "outside": true,
+   "seconds": 0.01
+  },
+  {
+   "rule": "(k+0)^k+k",
+   "outside": true,
+   "seconds": 0.009
+  },
+  {
+   "rule": "(k+0)^k",
+   "outside": true,
+   "seconds": 0.009
+  },
+  {
+   "rule": "(k+2)^k",
+   "outside": true,
+   "seconds": 0.01
+  },
+  {
+   "rule": "(k+2)^k+k",
+   "outside": true,
+   "seconds": 0.009
+  },
+  {
+   "rule": "3^(k*k-k)",
+   "outside": true,
+   "seconds": 0.002
+  },
+  {
+   "rule": "2^(k*k-k)",
+   "outside": true,
+   "seconds": 0.001
+  },
+  {
+   "rule": "(k+1)^k",
+   "outside": true,
+   "seconds": 0.01
+  },
+  {
+   "rule": "2^(k*k)",
+   "outside": true,
+   "seconds": 0.0
+  }
+ ],
+ "super_named": 10,
+ "in_language_named": 0,
+ "PASS": true
+}

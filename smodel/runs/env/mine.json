@@ -1,0 +1,9 @@
+{
+ "env": 600,
+ "proposer_hits": 108,
+ "misses": 492,
+ "class_fit": 492,
+ "lean_accepted": 492,
+ "too_long": 339,
+ "new_examples": 153
+}

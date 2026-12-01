@@ -1,0 +1,40 @@
+{
+ "learned": {
+  "rho": 0.47,
+  "delta": 0.262
+ },
+ "G1": {
+  "mean_cost": 9.02,
+  "wrong": 0,
+  "read_everything": 7.36
+ },
+ "G2": {
+  "false_verified": 0,
+  "likely": 976,
+  "calibration": {
+   "0-0.5": {
+    "n": 185,
+    "stated": 0.24,
+    "actual": 0.27
+   },
+   "0.5-0.75": {
+    "n": 104,
+    "stated": 0.642,
+    "actual": 0.442
+   },
+   "0.75-0.9": {
+    "n": 644,
+    "stated": 0.785,
+    "actual": 0.764
+   },
+   "0.9-1.01": {
+    "n": 43,
+    "stated": 0.9,
+    "actual": 0.814
+   }
+  },
+  "worst_gap": 0.2,
+  "naive_false_facts": 353
+ },
+ "PASS": false
+}

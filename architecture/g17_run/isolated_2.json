@@ -1,0 +1,168 @@
+{
+ "mode": "isolated",
+ "seed": 2,
+ "verified": 5,
+ "verified_list": [
+  "odd",
+  "tri",
+  "sq",
+  "oblong",
+  "cube"
+ ],
+ "substrate_passed": 7,
+ "proof_rate": 0.714,
+ "lean_calls": 24,
+ "negatives_all_rejected": true,
+ "needed_library": [],
+ "used_library_ops": [],
+ "status": {
+  "odd": {
+   "status": "VERIFIED",
+   "formula": "SQUARE(n)",
+   "closed_form": "SQUARE(n)",
+   "c": 1,
+   "round": 0,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "ed20691701a9d7f9687b314eafb587288ac9e230839cb04c14646c0615e826a0",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "tri": {
+   "status": "VERIFIED",
+   "formula": "+(SQUARE(n), n)",
+   "closed_form": "+(SQUARE(n), n)",
+   "c": 2,
+   "round": 0,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "3bab377667cc787d5b6e54c51bdd0243721108e8c142f9067dac7164e6782c98",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "sq": {
+   "status": "VERIFIED",
+   "formula": "+(+(n, *(n, SQUARE(n))), +(*(+(1, 1), SQUARE(n)), *(SQUARE(n), +(1, n))))",
+   "closed_form": "+(+(n, *(n, SQUARE(n))), +(*(+(1, 1), SQUARE(n)), *(SQUARE(n), +(1, n))))",
+   "c": 6,
+   "round": 0,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "cd37d8e4bbdba32e6e639f67b0fc1102186fbb0918c86fcc71187534d4eefad1",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.7,
+     "err": null
+    }
+   ]
+  },
+  "oblong": {
+   "status": "VERIFIED",
+   "formula": "*(+(1, +(n, 1)), +(n, SQUARE(n)))",
+   "closed_form": "*(+(1, +(n, 1)), +(n, SQUARE(n)))",
+   "c": 3,
+   "round": 0,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "9044a28fcff265d5452e44c340a5ca79876ed8205ef5996e09f3b0f1ec76512e",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.8,
+     "err": null
+    }
+   ]
+  },
+  "cube": {
+   "status": "VERIFIED",
+   "formula": "SQUARE(+(n, SQUARE(n)))",
+   "closed_form": "SQUARE(+(n, SQUARE(n)))",
+   "c": 4,
+   "round": 0,
+   "variant": "none",
+   "proof_needed_library": false,
+   "uses_ops": [],
+   "lean_sha256": "7a6c20c50c8e8051f40f12ed80d00551b7b15fd1f89cd14efc74dd06fbabbad6",
+   "negative_rejected": true,
+   "tried": [
+    {
+     "variant": "none",
+     "ok": true,
+     "sec": 0.8,
+     "err": null
+    }
+   ]
+  },
+  "tet": {
+   "status": "LIKELY",
+   "formula": "*(+(+(1, n), 1), +(n, SQUARE(n)))",
+   "c": 6,
+   "round": 0,
+   "lean_tried": [
+    {
+     "variant": "none",
+     "ok": false,
+     "sec": 1.0,
+     "err": "k + 1)\n\u22a2 False\n[grind] Goal diagnostics\n  [facts] Asserted facts\n    [prop] 6 * S_tet k = k + k * k + k * ((k + 1) * (k + 1))\n    [prop] \u00ac6 * S_tet k + 6 * S_tri (k + 1) = k + (k + 1) * (k + 1) + (k + 1) * ((k + 2) * (k + 2)) + 1\n    [prop] S_tet k = S_tri (k + 1)\n    [prop] \u00ac\u2191k = (\u2191k + 1) * (\u2191k + 1)\n    [prop] k = S_tet k\n    [prop] \u2191k + 1 = (\u2191k + 1) * (\u2191k + 1)\n  [eqc] True propositions\n    [prop"
+    }
+   ]
+  },
+  "box3": {
+   "status": "UNKNOWN"
+  },
+  "simp4": {
+   "status": "LIKELY",
+   "formula": "*(+(+(1, +(1, n)), 1), *(+(n, 1), +(+(n, n), *(n, n))))",
+   "c": 24,
+   "round": 1,
+   "lean_tried": [
+    {
+     "variant": "none",
+     "ok": false,
+     "sec": 0.9,
+     "err": "d] Goal diagnostics\n  [facts] Asserted facts\n    [prop] 24 * S_simp4 k = (k + 3) * ((k + 1) * (2 * k + k * k))\n    [prop] \u00ac24 * S_simp4 k + 24 * S_tet (k + 1) = (k + 4) * ((k + 2) * (2 * k + (k + 1) * (k + 1) + 2))\n    [prop] S_simp4 k = S_tet (k + 1)\n    [prop] S_simp4 k = 2 * k + k * k\n    [prop] k = 2 * k + k * k\n  [eqc] True propositions\n    [prop] \u2191k = 2 * \u2191k + \u2191k * \u2191k\n    [prop] k = S_simp4 "
+    }
+   ]
+  },
+  "pent": {
+   "status": "UNKNOWN"
+  },
+  "quart": {
+   "status": "UNKNOWN"
+  },
+  "geom": {
+   "status": "UNKNOWN"
+  },
+  "oddcube": {
+   "status": "UNKNOWN"
+  }
+ },
+ "budget": {
+  "rounds": 6,
+  "pop": 200,
+  "gens": 120
+ }
+}

@@ -1,0 +1,468 @@
+{"problem": "odd", "gen": 0, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 10, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 20, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 30, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 40, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 50, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 60, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 70, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 80, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 90, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 100, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 110, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "odd", "gen": 119, "best": "SQUARE(n)", "c": 2, "miss": 0.0}
+{"problem": "tri", "gen": 0, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 10, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 20, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 30, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 40, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 50, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 60, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 70, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 80, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 90, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 100, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 110, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "tri", "gen": 119, "best": "+(SQUARE(n), n)", "c": 25, "miss": 0.0}
+{"problem": "sq", "gen": 0, "best": "+(OP_odd(+(n, 1)), OP_tri(OP_odd(+(1, n))))", "c": 23, "miss": 0.0943452380952381}
+{"problem": "sq", "gen": 10, "best": "+(1, *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.018533549783549784}
+{"problem": "sq", "gen": 20, "best": "+(+(n, *(SQUARE(OP_tri(1)), *(OP_tri(n), *(1, 1)))), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 11, "miss": 0.003472222222222222}
+{"problem": "sq", "gen": 30, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 40, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 50, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 60, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 70, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 80, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 90, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 100, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 110, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "sq", "gen": 119, "best": "+(SQUARE(+(+(1, n), n)), *(*(n, OP_odd(+(1, 1))), *(OP_tri(1), OP_tri(n))))", "c": 28, "miss": 0.0008680555555555555}
+{"problem": "oblong", "gen": 0, "best": "+(+(OP_tri(1), OP_tri(OP_tri(1))), *(+(n, SQUARE(1)), OP_tri(+(n, n))))", "c": 5, "miss": 0.030476190476190476}
+{"problem": "oblong", "gen": 10, "best": "+(+(OP_tri(1), OP_tri(+(*(n, 1), n))), *(+(n, SQUARE(1)), OP_tri(+(n, n))))", "c": 15, "miss": 0.018614718614718615}
+{"problem": "oblong", "gen": 20, "best": "+(+(1, *(+(n, SQUARE(1)), OP_tri(+(n, n)))), +(+(+(OP_tri(1), OP_tri(+(*(n, 1), n))), *(+(n, SQUARE(1)), OP_tri(+(n, n)))), *(OP_odd(+(1, 1)), *(OP_tri(1), OP_tri(n)))))", "c": 25, "miss": 0.0036706349206349206}
+{"problem": "oblong", "gen": 30, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 40, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 50, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 60, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 70, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 80, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 90, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 100, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 110, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "oblong", "gen": 119, "best": "*(n, OP_tri(+(n, 1)))", "c": 28, "miss": 0.0}
+{"problem": "cube", "gen": 0, "best": "*(SQUARE(OP_tri(n)), 1)", "c": 18, "miss": 0.0}
+{"problem": "cube", "gen": 10, "best": "*(SQUARE(OP_tri(n)), 1)", "c": 18, "miss": 0.0}
+{"problem": "cube", "gen": 20, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 30, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 40, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 50, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 60, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 70, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 80, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 90, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 100, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 110, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "cube", "gen": 119, "best": "SQUARE(OP_tri(n))", "c": 29, "miss": 0.0}
+{"problem": "tet", "gen": 0, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 10, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 20, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 30, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 40, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 50, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 60, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 70, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 80, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 90, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 100, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 110, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "tet", "gen": 119, "best": "OP_oblong(n)", "c": 19, "miss": 0.0}
+{"problem": "box3", "gen": 0, "best": "OP_cube(+(1, n))", "c": 3, "miss": 0.04292929292929293}
+{"problem": "box3", "gen": 10, "best": "*(OP_cube(+(1, n)), OP_tet(1))", "c": 27, "miss": 0.015064935064935066}
+{"problem": "box3", "gen": 20, "best": "*(OP_cube(+(1, n)), OP_tet(1))", "c": 27, "miss": 0.015064935064935066}
+{"problem": "box3", "gen": 30, "best": "*(OP_cube(+(1, n)), OP_tet(1))", "c": 27, "miss": 0.015064935064935066}
+{"problem": "box3", "gen": 40, "best": "*(OP_cube(+(1, n)), OP_tet(1))", "c": 27, "miss": 0.015064935064935066}
+{"problem": "box3", "gen": 50, "best": "*(OP_cube(+(1, n)), +(*(1, OP_odd(1)), OP_tet(OP_odd(1))))", "c": 28, "miss": 0.013235806339254615}
+{"problem": "box3", "gen": 60, "best": "*(OP_cube(+(1, n)), +(1, OP_tet(OP_odd(1))))", "c": 5, "miss": 0.013235806339254615}
+{"problem": "box3", "gen": 70, "best": "*(OP_cube(+(1, n)), +(1, OP_tet(1)))", "c": 15, "miss": 0.013235806339254615}
+{"problem": "box3", "gen": 80, "best": "*(OP_cube(+(1, n)), +(1, OP_tet(1)))", "c": 15, "miss": 0.013235806339254615}
+{"problem": "box3", "gen": 90, "best": "*(OP_cube(+(1, n)), +(1, OP_tet(1)))", "c": 15, "miss": 0.013235806339254615}
+{"problem": "box3", "gen": 100, "best": "*(OP_cube(+(1, n)), +(1, OP_tet(1)))", "c": 15, "miss": 0.013235806339254615}
+{"problem": "box3", "gen": 110, "best": "*(OP_cube(+(1, n)), +(1, OP_tet(1)))", "c": 15, "miss": 0.013235806339254615}
+{"problem": "box3", "gen": 119, "best": "*(OP_cube(+(1, n)), +(1, OP_tet(1)))", "c": 15, "miss": 0.013235806339254615}
+{"problem": "simp4", "gen": 0, "best": "OP_tri(*(1, +(n, OP_tri(n))))", "c": 2, "miss": 0.03349282296650718}
+{"problem": "simp4", "gen": 10, "best": "+(OP_cube(+(1, n)), n)", "c": 21, "miss": 0.015238095238095238}
+{"problem": "simp4", "gen": 20, "best": "OP_odd(OP_tri(+(n, 1)))", "c": 14, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 30, "best": "OP_odd(OP_tri(+(n, 1)))", "c": 14, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 40, "best": "OP_odd(OP_tri(+(n, 1)))", "c": 14, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 50, "best": "OP_odd(OP_tri(+(n, 1)))", "c": 14, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 60, "best": "OP_cube(+(1, n))", "c": 12, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 70, "best": "OP_cube(+(1, n))", "c": 12, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 80, "best": "OP_cube(+(1, n))", "c": 12, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 90, "best": "OP_cube(+(1, n))", "c": 12, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 100, "best": "OP_cube(+(1, n))", "c": 12, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 110, "best": "OP_cube(+(1, n))", "c": 12, "miss": 0.015064935064935066}
+{"problem": "simp4", "gen": 119, "best": "OP_cube(+(1, n))", "c": 12, "miss": 0.015064935064935066}
+{"problem": "pent", "gen": 0, "best": "+(+(n, +(OP_tet(n), OP_cube(1))), OP_cube(1))", "c": 5, "miss": 0.07434402332361516}
+{"problem": "pent", "gen": 10, "best": "OP_tri(*(*(1, n), OP_oblong(1)))", "c": 29, "miss": 0.027472527472527472}
+{"problem": "pent", "gen": 20, "best": "OP_tri(*(n, OP_oblong(1)))", "c": 29, "miss": 0.027472527472527472}
+{"problem": "pent", "gen": 30, "best": "OP_tri(*(n, OP_oblong(1)))", "c": 29, "miss": 0.027472527472527472}
+{"problem": "pent", "gen": 40, "best": "OP_tri(*(n, OP_oblong(1)))", "c": 29, "miss": 0.027472527472527472}
+{"problem": "pent", "gen": 50, "best": "OP_tri(*(n, OP_oblong(1)))", "c": 29, "miss": 0.027472527472527472}
+{"problem": "pent", "gen": 60, "best": "OP_tri(*(n, OP_oblong(1)))", "c": 29, "miss": 0.027472527472527472}
+{"problem": "pent", "gen": 70, "best": "OP_tri(*(n, OP_oblong(1)))", "c": 29, "miss": 0.027472527472527472}
+{"problem": "pent", "gen": 80, "best": "OP_tri(*(n, OP_oblong(1)))", "c": 29, "miss": 0.027472527472527472}
+{"problem": "pent", "gen": 90, "best": "*(OP_odd(*(n, 1)), OP_tet(OP_tri(1)))", "c": 19, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 100, "best": "*(OP_odd(*(n, 1)), OP_tet(OP_tri(1)))", "c": 19, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 110, "best": "*(OP_odd(n), OP_tet(OP_tri(1)))", "c": 7, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 119, "best": "*(OP_odd(n), OP_tet(OP_tri(1)))", "c": 7, "miss": 0.018607442977190875}
+{"problem": "quart", "gen": 0, "best": "*(OP_tri(n), OP_tet(n))", "c": 22, "miss": 0.03}
+{"problem": "quart", "gen": 10, "best": "*(OP_tri(n), OP_tet(n))", "c": 22, "miss": 0.03}
+{"problem": "quart", "gen": 20, "best": "*(OP_tri(n), OP_tet(n))", "c": 22, "miss": 0.03}
+{"problem": "quart", "gen": 30, "best": "*(OP_tri(n), OP_tet(n))", "c": 22, "miss": 0.03}
+{"problem": "quart", "gen": 40, "best": "*(OP_tri(n), OP_tet(n))", "c": 22, "miss": 0.03}
+{"problem": "quart", "gen": 50, "best": "*(*(SQUARE(n), SQUARE(OP_tri(1))), OP_tet(n))", "c": 13, "miss": 0.011428571428571429}
+{"problem": "quart", "gen": 60, "best": "*(*(SQUARE(n), SQUARE(OP_tri(1))), OP_tet(n))", "c": 13, "miss": 0.011428571428571429}
+{"problem": "quart", "gen": 70, "best": "*(*(SQUARE(n), SQUARE(OP_tri(1))), OP_tet(n))", "c": 13, "miss": 0.011428571428571429}
+{"problem": "quart", "gen": 80, "best": "*(*(SQUARE(n), OP_cube(1)), OP_tet(n))", "c": 22, "miss": 0.011428571428571429}
+{"problem": "quart", "gen": 90, "best": "*(*(SQUARE(n), OP_cube(1)), OP_tet(n))", "c": 22, "miss": 0.011428571428571429}
+{"problem": "quart", "gen": 100, "best": "*(*(SQUARE(n), OP_cube(1)), OP_tet(n))", "c": 22, "miss": 0.011428571428571429}
+{"problem": "quart", "gen": 110, "best": "*(*(SQUARE(n), OP_cube(1)), OP_tet(n))", "c": 22, "miss": 0.011428571428571429}
+{"problem": "quart", "gen": 119, "best": "*(*(SQUARE(n), OP_cube(1)), OP_tet(n))", "c": 22, "miss": 0.011428571428571429}
+{"problem": "geom", "gen": 0, "best": "+(1, OP_cube(n))", "c": 12, "miss": 0.07578947368421053}
+{"problem": "geom", "gen": 10, "best": "+(OP_odd(OP_odd(n)), OP_tet(*(1, +(1, 1))))", "c": 17, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 20, "best": "+(OP_odd(OP_odd(n)), +(OP_tri(n), OP_tet(OP_tri(1))))", "c": 27, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 30, "best": "+(OP_odd(OP_odd(n)), +(OP_tri(n), OP_tet(OP_tri(1))))", "c": 27, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 40, "best": "+(OP_odd(OP_odd(n)), +(OP_tri(n), OP_tet(OP_tri(1))))", "c": 27, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 50, "best": "+(OP_odd(OP_odd(n)), +(OP_tri(n), OP_tet(OP_tri(1))))", "c": 27, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 60, "best": "+(OP_odd(OP_odd(n)), +(OP_tri(n), OP_tet(OP_tri(1))))", "c": 27, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 70, "best": "+(OP_odd(OP_odd(n)), +(OP_tri(n), OP_tet(OP_tri(1))))", "c": 27, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 80, "best": "+(OP_odd(OP_odd(n)), OP_odd(SQUARE(OP_tri(1))))", "c": 17, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 90, "best": "+(OP_odd(OP_odd(n)), OP_odd(SQUARE(OP_tri(1))))", "c": 17, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 100, "best": "+(OP_odd(OP_odd(n)), OP_odd(SQUARE(OP_tri(1))))", "c": 17, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 110, "best": "+(OP_odd(OP_odd(n)), OP_odd(SQUARE(OP_tri(1))))", "c": 17, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 119, "best": "+(OP_odd(OP_odd(n)), OP_odd(OP_cube(1)))", "c": 27, "miss": 0.05263157894736842}
+{"problem": "oddcube", "gen": 0, "best": "+(*(OP_oblong(n), OP_tri(SQUARE(1))), *(+(OP_oblong(n), 1), *(OP_tri(n), 1)))", "c": 27, "miss": 0.04182949775654943}
+{"problem": "oddcube", "gen": 10, "best": "OP_odd(*(+(*(n, 1), n), n))", "c": 6, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(OP_odd(1), OP_tet(1))))", "c": 15, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 30, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(1, OP_tet(1))))", "c": 30, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 40, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(1, OP_tet(1))))", "c": 30, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 50, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(1, OP_tet(1))))", "c": 30, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 60, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(1, OP_tet(1))))", "c": 30, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 70, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(1, OP_tet(1))))", "c": 30, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 80, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(1, OP_tet(1))))", "c": 30, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 90, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(1, OP_tet(1))))", "c": 30, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 100, "best": "*(OP_tri(SQUARE(n)), OP_tri(+(1, OP_tet(1))))", "c": 30, "miss": 0.014306676449009537}
+{"problem": "oddcube", "gen": 110, "best": "*(OP_tri(SQUARE(n)), +(n, OP_cube(OP_tri(1))))", "c": 30, "miss": 0.008605376386531402}
+{"problem": "oddcube", "gen": 119, "best": "*(OP_tri(SQUARE(n)), +(n, OP_cube(OP_tri(1))))", "c": 30, "miss": 0.008605376386531402}
+{"problem": "sq", "gen": 0, "best": "OP_oblong(n)", "c": 30, "miss": 0.07738095238095238}
+{"problem": "sq", "gen": 10, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 20, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 30, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 40, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 50, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 60, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 70, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 80, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 90, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 100, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 110, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "sq", "gen": 119, "best": "OP_tet(+(n, n))", "c": 17, "miss": 0.0}
+{"problem": "box3", "gen": 0, "best": "+(OP_sq(n), OP_cube(n))", "c": 13, "miss": 0.042712842712842716}
+{"problem": "box3", "gen": 10, "best": "+(OP_sq(n), OP_cube(n))", "c": 13, "miss": 0.042712842712842716}
+{"problem": "box3", "gen": 20, "best": "+(+(SQUARE(OP_tet(OP_odd(1))), SQUARE(*(n, n))), +(OP_sq(n), OP_cube(n)))", "c": 1, "miss": 0.015460729746444033}
+{"problem": "box3", "gen": 30, "best": "+(+(+(+(n, SQUARE(*(n, n))), +(OP_sq(n), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), +(OP_odd(1), OP_cube(n)))", "c": 19, "miss": 0.0030991735537190084}
+{"problem": "box3", "gen": 40, "best": "+(+(+(+(n, SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), +(OP_sq(n), OP_cube(n)))", "c": 12, "miss": 0.0017709563164108619}
+{"problem": "box3", "gen": 50, "best": "+(+(+(+(n, SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), +(OP_sq(n), OP_cube(n)))", "c": 12, "miss": 0.0017709563164108619}
+{"problem": "box3", "gen": 60, "best": "+(+(+(+(n, SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), +(OP_sq(n), OP_cube(n)))", "c": 12, "miss": 0.0017709563164108619}
+{"problem": "box3", "gen": 70, "best": "+(+(+(+(n, SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), +(OP_sq(n), OP_cube(n)))", "c": 12, "miss": 0.0017709563164108619}
+{"problem": "box3", "gen": 80, "best": "+(+(+(+(n, SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), +(OP_sq(n), OP_cube(n)))", "c": 12, "miss": 0.0017709563164108619}
+{"problem": "box3", "gen": 90, "best": "+(+(+(+(n, SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), SQUARE(+(n, n)))", "c": 17, "miss": 0.0015703250997368644}
+{"problem": "box3", "gen": 100, "best": "+(+(+(+(n, SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), SQUARE(+(n, n)))", "c": 17, "miss": 0.0015703250997368644}
+{"problem": "box3", "gen": 110, "best": "+(+(+(+(*(OP_tri(*(1, 1)), n), SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), SQUARE(+(n, n)))", "c": 19, "miss": 0.0011883541295306002}
+{"problem": "box3", "gen": 119, "best": "+(+(+(+(*(OP_tri(*(1, 1)), n), SQUARE(*(n, n))), +(OP_sq(1), +(+(OP_sq(n), +(OP_sq(n), OP_cube(n))), +(OP_sq(n), OP_cube(n))))), SQUARE(*(n, n))), SQUARE(+(n, n)))", "c": 19, "miss": 0.0011883541295306002}
+{"problem": "simp4", "gen": 0, "best": "*(n, *(n, *(OP_cube(1), n)))", "c": 8, "miss": 0.04514533085961658}
+{"problem": "simp4", "gen": 10, "best": "OP_tri(SQUARE(+(1, n)))", "c": 10, "miss": 0.02878787878787879}
+{"problem": "simp4", "gen": 20, "best": "+(OP_tri(SQUARE(+(1, n))), OP_tet(n))", "c": 25, "miss": 0.006887052341597796}
+{"problem": "simp4", "gen": 30, "best": "+(OP_tri(SQUARE(+(1, n))), OP_tet(n))", "c": 25, "miss": 0.006887052341597796}
+{"problem": "simp4", "gen": 40, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "simp4", "gen": 50, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "simp4", "gen": 60, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "simp4", "gen": 70, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "simp4", "gen": 80, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "simp4", "gen": 90, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "simp4", "gen": 100, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "simp4", "gen": 110, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "simp4", "gen": 119, "best": "+(+(OP_oblong(n), *(OP_tet(n), +(n, 1))), OP_tet(n))", "c": 26, "miss": 0.0}
+{"problem": "pent", "gen": 0, "best": "OP_tet(n)", "c": 13, "miss": 0.10204081632653061}
+{"problem": "pent", "gen": 10, "best": "+(*(SQUARE(n), OP_simp4(1)), 1)", "c": 12, "miss": 0.019507803121248498}
+{"problem": "pent", "gen": 20, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 30, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 40, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 50, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 60, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 70, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 80, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 90, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 100, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 110, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 119, "best": "+(OP_tet(+(n, 1)), +(*(SQUARE(n), OP_simp4(1)), 1))", "c": 27, "miss": 0.015306122448979591}
+{"problem": "quart", "gen": 0, "best": "+(n, *(n, +(OP_sq(1), OP_cube(n))))", "c": 11, "miss": 0.05504761904761905}
+{"problem": "quart", "gen": 10, "best": "+(n, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))", "c": 30, "miss": 0.024285714285714285}
+{"problem": "quart", "gen": 20, "best": "+(+(n, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(+(OP_tet(n), n), *(n, +(OP_sq(1), OP_cube(n)))))", "c": 11, "miss": 0.005952380952380952}
+{"problem": "quart", "gen": 30, "best": "+(+(+(n, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1))))))", "c": 15, "miss": 0.002261904761904762}
+{"problem": "quart", "gen": 40, "best": "+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1))))))", "c": 13, "miss": 0.0022363945578231293}
+{"problem": "quart", "gen": 50, "best": "+(+(+(+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1))))))", "c": 27, "miss": 0.002223639455782313}
+{"problem": "quart", "gen": 60, "best": "+(+(+(+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), n), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1))))))", "c": 3, "miss": 0.0021215986394557823}
+{"problem": "quart", "gen": 70, "best": "+(+(+(+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), n), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1))))))", "c": 3, "miss": 0.0021215986394557823}
+{"problem": "quart", "gen": 80, "best": "+(+(+(+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), 1)))), +(+(*(OP_tri(n), n), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1))))))", "c": 24, "miss": 0.0021215986394557823}
+{"problem": "quart", "gen": 90, "best": "+(+(+(+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), 1)))), +(+(*(OP_tri(n), n), 1), *(n, +(OP_odd(+(1, OP_tri(n))), 1))))", "c": 24, "miss": 0.0021215986394557823}
+{"problem": "quart", "gen": 100, "best": "+(+(+(+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), 1)))), +(+(*(OP_tri(n), n), 1), *(n, +(OP_odd(+(1, OP_tri(n))), 1))))", "c": 24, "miss": 0.0021215986394557823}
+{"problem": "quart", "gen": 110, "best": "+(+(+(+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), 1)))), +(+(*(OP_tri(n), n), 1), *(n, +(OP_odd(+(1, OP_tri(n))), 1))))", "c": 24, "miss": 0.0021215986394557823}
+{"problem": "quart", "gen": 119, "best": "+(+(+(+(+(+(1, *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), +(+(*(OP_tri(n), +(1, n)), 1), *(n, +(OP_odd(+(1, OP_tri(n))), OP_odd(SQUARE(1)))))), *(*(OP_odd(*(1, n)), n), +(OP_tri(n), 1))), +(1, *(n, +(OP_odd(+(1, OP_tri(n))), 1)))), +(+(*(OP_tri(n), n), 1), *(n, +(OP_odd(+(1, OP_tri(n))), 1))))", "c": 24, "miss": 0.0021215986394557823}
+{"problem": "geom", "gen": 0, "best": "OP_odd(OP_odd(n))", "c": 18, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 10, "best": "OP_odd(OP_odd(n))", "c": 18, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 20, "best": "+(+(OP_tet(OP_tri(1)), n), OP_odd(SQUARE(n)))", "c": 14, "miss": 0.05561474536543789}
+{"problem": "geom", "gen": 30, "best": "+(+(OP_tet(OP_tri(1)), OP_tri(n)), OP_odd(SQUARE(n)))", "c": 14, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 40, "best": "+(+(OP_tet(OP_tri(1)), OP_tri(n)), OP_odd(SQUARE(n)))", "c": 14, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 50, "best": "+(+(OP_tet(OP_tri(1)), OP_tri(n)), OP_odd(SQUARE(n)))", "c": 14, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 60, "best": "+(+(OP_tet(OP_tri(1)), OP_tri(n)), OP_odd(SQUARE(n)))", "c": 14, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 70, "best": "+(+(OP_tet(OP_tri(1)), OP_tri(n)), OP_odd(SQUARE(n)))", "c": 14, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 80, "best": "+(*(SQUARE(OP_cube(1)), 1), OP_odd(SQUARE(n)))", "c": 28, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 90, "best": "+(OP_tri(OP_cube(1)), OP_odd(SQUARE(n)))", "c": 25, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 100, "best": "+(OP_tri(OP_cube(1)), OP_odd(SQUARE(n)))", "c": 25, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 110, "best": "+(OP_tri(OP_cube(1)), OP_odd(SQUARE(n)))", "c": 25, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 119, "best": "+(OP_tri(OP_cube(1)), OP_odd(SQUARE(n)))", "c": 25, "miss": 0.05263157894736842}
+{"problem": "oddcube", "gen": 0, "best": "*(n, OP_simp4(n))", "c": 24, "miss": 0.040599218410768564}
+{"problem": "oddcube", "gen": 10, "best": "*(OP_cube(1), SQUARE(OP_odd(n)))", "c": 18, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "*(OP_cube(1), SQUARE(OP_odd(n)))", "c": 18, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "*(OP_cube(1), SQUARE(OP_odd(n)))", "c": 18, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "*(OP_cube(1), SQUARE(OP_odd(n)))", "c": 18, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "*(OP_tri(1), SQUARE(OP_odd(n)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "*(OP_tri(1), SQUARE(OP_odd(n)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "*(OP_tri(1), SQUARE(OP_odd(n)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "*(OP_tri(1), SQUARE(OP_odd(n)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "*(OP_tri(1), SQUARE(OP_odd(n)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "*(OP_tri(1), SQUARE(OP_odd(n)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "*(OP_tri(1), SQUARE(OP_odd(n)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "*(OP_tri(1), SQUARE(OP_odd(n)))", "c": 21, "miss": 0.015197568389057751}
+{"problem": "box3", "gen": 0, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 10, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 20, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 30, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 40, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 50, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 60, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 70, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 80, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 90, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 100, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 110, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "box3", "gen": 119, "best": "OP_simp4(n)", "c": 3, "miss": 0.0}
+{"problem": "pent", "gen": 0, "best": "OP_oblong(n)", "c": 28, "miss": 0.10204081632653061}
+{"problem": "pent", "gen": 10, "best": "+(+(OP_tet(n), n), +(OP_tri(n), n))", "c": 16, "miss": 0.07397959183673469}
+{"problem": "pent", "gen": 20, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 30, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 40, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 50, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 60, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 70, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 80, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 90, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 100, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 110, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "pent", "gen": 119, "best": "+(OP_oblong(+(n, 1)), *(OP_odd(n), OP_box3(1)))", "c": 16, "miss": 0.01473922902494331}
+{"problem": "quart", "gen": 0, "best": "OP_oblong(SQUARE(n))", "c": 27, "miss": 0.12201058201058201}
+{"problem": "quart", "gen": 10, "best": "*(SQUARE(OP_tri(n)), *(n, OP_tri(1)))", "c": 17, "miss": 0.0362962962962963}
+{"problem": "quart", "gen": 20, "best": "*(SQUARE(OP_tri(n)), *(n, OP_tri(1)))", "c": 17, "miss": 0.0362962962962963}
+{"problem": "quart", "gen": 30, "best": "*(SQUARE(OP_tri(n)), *(n, OP_tri(*(1, OP_tri(1)))))", "c": 7, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 40, "best": "*(SQUARE(OP_tri(n)), *(n, OP_tri(*(1, OP_tri(1)))))", "c": 7, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 50, "best": "*(OP_cube(n), *(n, OP_tri(*(1, OP_tri(1)))))", "c": 20, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 60, "best": "*(SQUARE(OP_tri(n)), *(n, OP_tet(1)))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 70, "best": "*(SQUARE(OP_tri(n)), *(n, OP_tet(1)))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 80, "best": "*(*(+(n, OP_cube(n)), 1), *(n, OP_tet(1)))", "c": 2, "miss": 0.007210884353741497}
+{"problem": "quart", "gen": 90, "best": "*(+(*(1, OP_cube(n)), OP_oblong(1)), *(n, OP_tet(1)))", "c": 27, "miss": 0.0066326530612244895}
+{"problem": "quart", "gen": 100, "best": "*(+(*(1, OP_cube(n)), OP_oblong(1)), *(n, OP_tet(1)))", "c": 27, "miss": 0.0066326530612244895}
+{"problem": "quart", "gen": 110, "best": "*(+(OP_cube(n), OP_oblong(1)), *(n, OP_tet(1)))", "c": 28, "miss": 0.0066326530612244895}
+{"problem": "quart", "gen": 119, "best": "*(+(OP_cube(n), OP_oblong(1)), *(n, OP_tet(1)))", "c": 28, "miss": 0.0066326530612244895}
+{"problem": "geom", "gen": 0, "best": "OP_cube(n)", "c": 26, "miss": 0.07595141700404859}
+{"problem": "geom", "gen": 10, "best": "+(+(OP_tri(*(*(1, n), n)), n), OP_box3(1))", "c": 13, "miss": 0.05344129554655871}
+{"problem": "geom", "gen": 20, "best": "+(SQUARE(*(SQUARE(n), 1)), OP_odd(OP_odd(+(1, 1))))", "c": 10, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 30, "best": "+(SQUARE(*(SQUARE(n), 1)), OP_odd(OP_odd(+(1, 1))))", "c": 10, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 40, "best": "+(SQUARE(SQUARE(n)), OP_odd(OP_odd(+(1, 1))))", "c": 23, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 50, "best": "+(SQUARE(SQUARE(n)), OP_odd(OP_cube(1)))", "c": 8, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 60, "best": "+(SQUARE(SQUARE(n)), OP_odd(OP_cube(1)))", "c": 8, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 70, "best": "+(SQUARE(SQUARE(n)), OP_odd(OP_cube(1)))", "c": 8, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 80, "best": "+(SQUARE(SQUARE(n)), OP_odd(OP_cube(1)))", "c": 8, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 90, "best": "+(SQUARE(SQUARE(n)), OP_odd(OP_cube(1)))", "c": 8, "miss": 0.05263157894736842}
+{"problem": "geom", "gen": 100, "best": "+(+(1, SQUARE(OP_odd(n))), OP_odd(OP_cube(1)))", "c": 12, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 110, "best": "+(+(1, SQUARE(OP_odd(n))), OP_odd(OP_cube(1)))", "c": 12, "miss": 0.05241849563179203}
+{"problem": "geom", "gen": 119, "best": "+(+(*(OP_tri(OP_odd(1)), SQUARE(OP_odd(1))), SQUARE(OP_odd(n))), OP_odd(OP_cube(1)))", "c": 4, "miss": 0.052205412316215644}
+{"problem": "oddcube", "gen": 0, "best": "*(OP_sq(n), n)", "c": 22, "miss": 0.039209726443768994}
+{"problem": "oddcube", "gen": 10, "best": "*(*(OP_tri(+(n, 1)), OP_odd(n)), +(n, OP_box3(1)))", "c": 4, "miss": 0.03832430289414563}
+{"problem": "oddcube", "gen": 20, "best": "*(*(OP_tri(n), OP_odd(n)), +(n, OP_box3(1)))", "c": 25, "miss": 0.010758913494475804}
+{"problem": "oddcube", "gen": 30, "best": "*(*(OP_tri(n), OP_odd(n)), +(n, OP_box3(1)))", "c": 25, "miss": 0.010758913494475804}
+{"problem": "oddcube", "gen": 40, "best": "*(*(OP_tri(n), OP_odd(n)), +(n, OP_odd(OP_oblong(SQUARE(1)))))", "c": 19, "miss": 0.01042987407729049}
+{"problem": "oddcube", "gen": 50, "best": "*(*(OP_tri(n), OP_odd(n)), +(n, OP_odd(OP_oblong(1))))", "c": 27, "miss": 0.01042987407729049}
+{"problem": "oddcube", "gen": 60, "best": "*(*(OP_tri(n), OP_odd(n)), +(n, OP_odd(OP_oblong(1))))", "c": 27, "miss": 0.01042987407729049}
+{"problem": "oddcube", "gen": 70, "best": "*(*(OP_tri(n), OP_odd(n)), +(n, OP_odd(OP_oblong(1))))", "c": 27, "miss": 0.01042987407729049}
+{"problem": "oddcube", "gen": 80, "best": "*(OP_tri(SQUARE(n)), +(n, OP_odd(OP_oblong(1))))", "c": 27, "miss": 0.008605376386531402}
+{"problem": "oddcube", "gen": 90, "best": "*(OP_tri(SQUARE(n)), +(n, OP_odd(OP_oblong(1))))", "c": 27, "miss": 0.008605376386531402}
+{"problem": "oddcube", "gen": 100, "best": "*(OP_tri(SQUARE(n)), +(n, OP_odd(OP_oblong(1))))", "c": 27, "miss": 0.008605376386531402}
+{"problem": "oddcube", "gen": 110, "best": "*(OP_tri(OP_odd(n)), +(n, OP_tri(OP_tri(OP_tri(1)))))", "c": 11, "miss": 0.008310898827616153}
+{"problem": "oddcube", "gen": 119, "best": "*(OP_tri(OP_odd(n)), +(n, OP_tri(OP_tri(OP_tri(1)))))", "c": 11, "miss": 0.008310898827616153}
+{"problem": "pent", "gen": 0, "best": "OP_oblong(n)", "c": 1, "miss": 0.10204081632653061}
+{"problem": "pent", "gen": 10, "best": "*(OP_odd(n), OP_simp4(SQUARE(SQUARE(1))))", "c": 14, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 20, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 30, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 40, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 50, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 60, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 70, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 80, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 90, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 100, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 110, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "pent", "gen": 119, "best": "*(OP_odd(n), OP_simp4(1))", "c": 25, "miss": 0.018607442977190875}
+{"problem": "quart", "gen": 0, "best": "OP_odd(+(SQUARE(n), *(OP_tri(1), SQUARE(n))))", "c": 17, "miss": 0.08633333333333333}
+{"problem": "quart", "gen": 10, "best": "*(*(1, n), SQUARE(+(OP_tri(1), SQUARE(n))))", "c": 19, "miss": 0.040535714285714286}
+{"problem": "quart", "gen": 20, "best": "*(*(1, n), SQUARE(+(OP_tri(1), SQUARE(n))))", "c": 19, "miss": 0.040535714285714286}
+{"problem": "quart", "gen": 30, "best": "*(*(OP_tri(OP_tri(OP_odd(1))), n), SQUARE(+(OP_tri(1), SQUARE(n))))", "c": 9, "miss": 0.016542443064182195}
+{"problem": "quart", "gen": 40, "best": "*(*(OP_tri(OP_tri(OP_odd(1))), n), SQUARE(+(OP_tri(1), SQUARE(n))))", "c": 9, "miss": 0.016542443064182195}
+{"problem": "quart", "gen": 50, "best": "*(*(OP_tri(OP_tri(OP_odd(1))), n), OP_cube(n))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 60, "best": "*(*(OP_tri(OP_tri(OP_odd(1))), n), OP_cube(n))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 70, "best": "*(*(OP_tri(OP_tri(OP_odd(1))), n), OP_cube(n))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 80, "best": "*(*(OP_oblong(1), n), OP_cube(n))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 90, "best": "*(*(OP_oblong(1), n), OP_cube(n))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 100, "best": "*(*(OP_oblong(1), n), OP_cube(n))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 110, "best": "*(*(OP_oblong(1), n), OP_cube(n))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "quart", "gen": 119, "best": "*(*(OP_oblong(1), n), OP_cube(n))", "c": 5, "miss": 0.008095238095238095}
+{"problem": "geom", "gen": 0, "best": "OP_cube(n)", "c": 28, "miss": 0.07595141700404859}
+{"problem": "geom", "gen": 10, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 20, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 30, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 40, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 50, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 60, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 70, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 80, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 90, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 100, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 110, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 119, "best": "SQUARE(OP_odd(n))", "c": 4, "miss": 0.061154911570424034}
+{"problem": "oddcube", "gen": 0, "best": "*(n, OP_simp4(n))", "c": 25, "miss": 0.040599218410768564}
+{"problem": "oddcube", "gen": 10, "best": "*(n, OP_simp4(n))", "c": 25, "miss": 0.040599218410768564}
+{"problem": "oddcube", "gen": 20, "best": "*(n, OP_simp4(+(n, 1)))", "c": 19, "miss": 0.039730785931393835}
+{"problem": "oddcube", "gen": 30, "best": "*(+(OP_tri(1), OP_box3(1)), OP_odd(OP_odd(n)))", "c": 30, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "*(+(OP_tri(1), OP_box3(1)), OP_odd(OP_odd(n)))", "c": 30, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "*(*(1, SQUARE(OP_tri(1))), OP_odd(OP_odd(n)))", "c": 12, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "*(OP_oblong(1), OP_odd(OP_odd(n)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "*(OP_oblong(1), OP_odd(OP_odd(n)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "*(OP_tri(1), OP_odd(OP_odd(n)))", "c": 30, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "*(OP_tri(1), OP_odd(OP_odd(n)))", "c": 30, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "*(OP_tri(1), OP_odd(OP_odd(n)))", "c": 30, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "*(OP_tri(1), OP_odd(OP_odd(n)))", "c": 30, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "*(OP_tri(1), OP_odd(OP_odd(n)))", "c": 30, "miss": 0.015197568389057751}
+{"problem": "pent", "gen": 0, "best": "OP_tet(n)", "c": 7, "miss": 0.10204081632653061}
+{"problem": "pent", "gen": 10, "best": "OP_oblong(+(1, n))", "c": 21, "miss": 0.03775510204081633}
+{"problem": "pent", "gen": 20, "best": "+(OP_tri(*(OP_tet(1), n)), +(OP_odd(n), 1))", "c": 30, "miss": 0.027777777777777776}
+{"problem": "pent", "gen": 30, "best": "+(OP_tri(*(OP_tet(1), n)), +(OP_odd(n), n))", "c": 20, "miss": 0.02758881330309902}
+{"problem": "pent", "gen": 40, "best": "+(OP_tri(*(OP_tet(1), n)), *(OP_cube(1), SQUARE(*(n, 1))))", "c": 28, "miss": 0.025686136523574946}
+{"problem": "pent", "gen": 50, "best": "+(OP_tri(*(OP_tet(1), n)), *(*(SQUARE(n), OP_odd(1)), n))", "c": 15, "miss": 0.01904761904761905}
+{"problem": "pent", "gen": 60, "best": "+(OP_tri(*(OP_tet(1), n)), *(n, SQUARE(*(n, 1))))", "c": 28, "miss": 0.01904761904761905}
+{"problem": "pent", "gen": 70, "best": "+(OP_tri(*(OP_tet(1), n)), *(n, SQUARE(n)))", "c": 11, "miss": 0.01904761904761905}
+{"problem": "pent", "gen": 80, "best": "+(OP_tri(*(OP_tet(1), n)), *(n, SQUARE(n)))", "c": 11, "miss": 0.01904761904761905}
+{"problem": "pent", "gen": 90, "best": "+(OP_tri(*(OP_tet(1), n)), *(n, SQUARE(n)))", "c": 11, "miss": 0.01904761904761905}
+{"problem": "pent", "gen": 100, "best": "+(OP_tri(*(OP_tet(1), n)), *(n, SQUARE(n)))", "c": 11, "miss": 0.01904761904761905}
+{"problem": "pent", "gen": 110, "best": "+(OP_tri(*(OP_tet(1), n)), *(n, SQUARE(n)))", "c": 11, "miss": 0.01904761904761905}
+{"problem": "pent", "gen": 119, "best": "+(OP_tri(*(OP_tet(1), n)), *(n, SQUARE(n)))", "c": 11, "miss": 0.01904761904761905}
+{"problem": "quart", "gen": 0, "best": "OP_tet(SQUARE(n))", "c": 28, "miss": 0.12201058201058201}
+{"problem": "quart", "gen": 10, "best": "*(n, *(1, OP_box3(n)))", "c": 21, "miss": 0.055}
+{"problem": "quart", "gen": 20, "best": "*(n, *(1, OP_box3(n)))", "c": 21, "miss": 0.055}
+{"problem": "quart", "gen": 30, "best": "*(n, *(+(OP_odd(1), *(1, n)), OP_tet(*(n, 1))))", "c": 13, "miss": 0.03}
+{"problem": "quart", "gen": 40, "best": "*(n, *(+(OP_odd(1), *(1, n)), OP_tet(n)))", "c": 30, "miss": 0.03}
+{"problem": "quart", "gen": 50, "best": "*(n, *(+(OP_odd(1), n), OP_tet(n)))", "c": 7, "miss": 0.03}
+{"problem": "quart", "gen": 60, "best": "*(n, *(+(OP_odd(1), n), OP_tet(n)))", "c": 7, "miss": 0.03}
+{"problem": "quart", "gen": 70, "best": "*(n, *(+(1, n), OP_tet(n)))", "c": 7, "miss": 0.03}
+{"problem": "quart", "gen": 80, "best": "*(n, *(+(1, n), OP_tet(n)))", "c": 7, "miss": 0.03}
+{"problem": "quart", "gen": 90, "best": "*(n, *(+(1, n), OP_tet(n)))", "c": 7, "miss": 0.03}
+{"problem": "quart", "gen": 100, "best": "*(n, *(+(1, n), OP_tet(n)))", "c": 7, "miss": 0.03}
+{"problem": "quart", "gen": 110, "best": "*(n, *(+(1, n), OP_tet(n)))", "c": 7, "miss": 0.03}
+{"problem": "quart", "gen": 119, "best": "*(n, *(+(1, n), OP_tet(n)))", "c": 7, "miss": 0.03}
+{"problem": "geom", "gen": 0, "best": "OP_tri(OP_odd(n))", "c": 8, "miss": 0.0730875772427019}
+{"problem": "geom", "gen": 10, "best": "SQUARE(+(OP_odd(n), 1))", "c": 30, "miss": 0.06214574898785425}
+{"problem": "geom", "gen": 20, "best": "+(SQUARE(+(OP_odd(n), 1)), OP_box3(1))", "c": 7, "miss": 0.05607287449392712}
+{"problem": "geom", "gen": 30, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 40, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 50, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 60, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 70, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 80, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 90, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 100, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 110, "best": "+(SQUARE(OP_odd(n)), OP_box3(1))", "c": 27, "miss": 0.05348391220967398}
+{"problem": "geom", "gen": 119, "best": "+(SQUARE(OP_odd(n)), SQUARE(OP_odd(+(1, 1))))", "c": 9, "miss": 0.05263157894736842}
+{"problem": "oddcube", "gen": 0, "best": "OP_simp4(n)", "c": 5, "miss": 0.20364741641337386}
+{"problem": "oddcube", "gen": 10, "best": "*(*(n, OP_box3(n)), OP_odd(1))", "c": 28, "miss": 0.040599218410768564}
+{"problem": "oddcube", "gen": 20, "best": "SQUARE(*(*(n, n), OP_tri(1)))", "c": 1, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "SQUARE(*(*(n, n), OP_tri(1)))", "c": 1, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "SQUARE(*(SQUARE(n), OP_tri(1)))", "c": 8, "miss": 0.015197568389057751}
+{"problem": "pent", "gen": 0, "best": "OP_oblong(n)", "c": 13, "miss": 0.10204081632653061}
+{"problem": "pent", "gen": 10, "best": "OP_tet(+(n, 1))", "c": 7, "miss": 0.03775510204081633}
+{"problem": "pent", "gen": 20, "best": "+(OP_tri(+(n, n)), OP_tet(+(n, 1)))", "c": 2, "miss": 0.029042386185243328}
+{"problem": "pent", "gen": 30, "best": "+(OP_tri(+(n, n)), +(OP_tri(+(n, n)), *(OP_tet(+(1, n)), 1)))", "c": 1, "miss": 0.024872448979591837}
+{"problem": "pent", "gen": 40, "best": "+(OP_tri(+(n, n)), +(OP_tri(+(n, n)), +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), OP_tet(1))), OP_tet(n)))))", "c": 13, "miss": 0.02197802197802198}
+{"problem": "pent", "gen": 50, "best": "+(n, +(+(n, 1), +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), OP_tet(1))), OP_tet(n)))))", "c": 25, "miss": 0.01913265306122449}
+{"problem": "pent", "gen": 60, "best": "+(n, +(n, +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), OP_tet(1))), OP_tet(n)))))", "c": 30, "miss": 0.018367346938775512}
+{"problem": "pent", "gen": 70, "best": "+(n, +(n, +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), OP_tet(1))), OP_tet(n)))))", "c": 30, "miss": 0.018367346938775512}
+{"problem": "pent", "gen": 80, "best": "+(n, +(n, +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), OP_tet(1))), OP_tet(n)))))", "c": 30, "miss": 0.018367346938775512}
+{"problem": "pent", "gen": 90, "best": "+(n, +(*(*(OP_tet(1), n), n), +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), OP_tet(1))), OP_tet(n)))))", "c": 29, "miss": 0.016581632653061226}
+{"problem": "pent", "gen": 100, "best": "+(1, +(*(*(OP_tet(1), n), n), +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), OP_tet(1))), OP_tet(n)))))", "c": 28, "miss": 0.01594387755102041}
+{"problem": "pent", "gen": 110, "best": "+(*(OP_oblong(1), OP_odd(*(n, 1))), +(*(*(OP_tet(1), n), n), +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), OP_tet(1))), OP_tet(n)))))", "c": 29, "miss": 0.015306122448979591}
+{"problem": "pent", "gen": 119, "best": "+(*(OP_oblong(1), OP_odd(*(n, 1))), +(*(*(OP_tet(1), n), n), +(OP_tri(+(n, n)), +(*(OP_tri(n), +(OP_tet(1), 1)), OP_tet(n)))))", "c": 4, "miss": 0.01445578231292517}
+{"problem": "quart", "gen": 0, "best": "OP_oblong(SQUARE(n))", "c": 9, "miss": 0.12201058201058201}
+{"problem": "quart", "gen": 10, "best": "*(OP_cube(n), n)", "c": 24, "miss": 0.068}
+{"problem": "quart", "gen": 20, "best": "*(*(*(SQUARE(n), SQUARE(n)), +(SQUARE(1), OP_cube(1))), n)", "c": 15, "miss": 0.040740740740740744}
+{"problem": "quart", "gen": 30, "best": "*(*(SQUARE(n), SQUARE(n)), +(1, n))", "c": 25, "miss": 0.0275}
+{"problem": "quart", "gen": 40, "best": "*(*(SQUARE(n), SQUARE(n)), +(1, n))", "c": 25, "miss": 0.0275}
+{"problem": "quart", "gen": 50, "best": "*(*(SQUARE(n), SQUARE(n)), +(1, n))", "c": 25, "miss": 0.0275}
+{"problem": "quart", "gen": 60, "best": "*(*(SQUARE(n), SQUARE(n)), +(SQUARE(1), +(1, +(1, n))))", "c": 24, "miss": 0.025142857142857144}
+{"problem": "quart", "gen": 70, "best": "*(*(SQUARE(n), SQUARE(n)), +(1, +(1, +(1, n))))", "c": 24, "miss": 0.025142857142857144}
+{"problem": "quart", "gen": 80, "best": "*(*(SQUARE(n), OP_tri(n)), +(1, +(1, +(1, n))))", "c": 4, "miss": 0.019444444444444445}
+{"problem": "quart", "gen": 90, "best": "*(*(SQUARE(n), OP_tri(n)), +(1, +(1, +(1, n))))", "c": 4, "miss": 0.019444444444444445}
+{"problem": "quart", "gen": 100, "best": "*(*(SQUARE(n), OP_tri(n)), +(1, +(+(n, 1), +(1, n))))", "c": 18, "miss": 0.003}
+{"problem": "quart", "gen": 110, "best": "*(*(SQUARE(n), OP_tri(n)), +(1, +(+(n, 1), +(1, n))))", "c": 18, "miss": 0.003}
+{"problem": "quart", "gen": 119, "best": "*(*(SQUARE(n), OP_tri(n)), +(1, +(+(n, 1), +(1, n))))", "c": 18, "miss": 0.003}
+{"problem": "geom", "gen": 0, "best": "OP_cube(n)", "c": 7, "miss": 0.07595141700404859}
+{"problem": "geom", "gen": 10, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 20, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 30, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 40, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 50, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 60, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 70, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 80, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 90, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 100, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 110, "best": "OP_odd(OP_odd(n))", "c": 21, "miss": 0.061154911570424034}
+{"problem": "geom", "gen": 119, "best": "+(SQUARE(OP_odd(n)), OP_odd(OP_tet(1)))", "c": 13, "miss": 0.05902407841466013}
+{"problem": "oddcube", "gen": 0, "best": "+(n, *(OP_box3(n), +(1, +(n, 1))))", "c": 17, "miss": 0.05028224055579679}
+{"problem": "oddcube", "gen": 10, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 20, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 30, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 40, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 50, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 60, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 70, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 80, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 90, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 100, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 110, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}
+{"problem": "oddcube", "gen": 119, "best": "OP_odd(*(n, +(n, n)))", "c": 4, "miss": 0.015197568389057751}

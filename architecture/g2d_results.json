@@ -1,0 +1,30 @@
+{
+ "false_verified": 0,
+ "n": 3000,
+ "unknown": 442,
+ "likely": 974,
+ "calibration": {
+  "0-0.5": {
+   "n": 0,
+   "stated": null,
+   "actual": null
+  },
+  "0.5-0.75": {
+   "n": 526,
+   "stated": 0.713,
+   "actual": 0.624
+  },
+  "0.75-0.9": {
+   "n": 394,
+   "stated": 0.816,
+   "actual": 0.731
+  },
+  "0.9-1.01": {
+   "n": 54,
+   "stated": 0.928,
+   "actual": 0.889
+  }
+ },
+ "worst_gap_bands_n20": 0.089,
+ "PASS": true
+}

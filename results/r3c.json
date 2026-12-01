@@ -1,0 +1,43 @@
+{
+ "L0_rho=0.5 fixed": {
+  "regular": 11.69,
+  "irregular": 13.8,
+  "overall": 12.21,
+  "final_rho": 0.748
+ },
+ "L0_rho learned": {
+  "regular": 11.69,
+  "irregular": 13.8,
+  "overall": 12.21,
+  "final_rho": 0.748
+ },
+ "Ltab_rho=0.5 fixed": {
+  "regular": 7.41,
+  "irregular": 13.88,
+  "overall": 9.01,
+  "final_rho": 0.748
+ },
+ "Ltab_rho learned": {
+  "regular": 7.11,
+  "irregular": 13.96,
+  "overall": 8.8,
+  "final_rho": 0.748
+ },
+ "Lrep_rho=0.5 fixed": {
+  "regular": 6.94,
+  "irregular": 13.88,
+  "overall": 8.65,
+  "final_rho": 0.748
+ },
+ "Lrep_rho learned": {
+  "regular": 6.78,
+  "irregular": 13.97,
+  "overall": 8.55,
+  "final_rho": 0.748
+ },
+ "read_everything": {
+  "regular": 11.69,
+  "irregular": 13.8,
+  "overall": 12.21
+ }
+}

@@ -1,0 +1,388 @@
+{
+ "stream": 56,
+ "old_H": {
+  "0": 0
+ },
+ "old_receipts": 37,
+ "mismatches_before_refined": 10,
+ "H_violations": 10,
+ "after": 46,
+ "matched_after": 46,
+ "false": 0,
+ "refined_V": [
+  0,
+  1,
+  2
+ ],
+ "log": [
+  {
+   "i": 0,
+   "rule": "(k+3)*(k+4)*(k+5)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "ok",
+   "lean_structure": false
+  },
+  {
+   "i": 1,
+   "rule": "(k+1)*(k+3)*(k+5)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "ok",
+   "lean_structure": false
+  },
+  {
+   "i": 2,
+   "rule": "(k+1)*(k+3)*(k+4)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "ok",
+   "lean_structure": false
+  },
+  {
+   "i": 3,
+   "rule": "(k+3)*(k+6)*(k+6)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "ok",
+   "lean_structure": false
+  },
+  {
+   "i": 4,
+   "rule": "(k+1)*(k+2)*(k+4)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "too few receipts (42) for 56 unknowns at key (1, 0)"
+  },
+  {
+   "i": 5,
+   "rule": "(k+4)*(k+5)*(k+5)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "too few receipts (43) for 56 unknowns at key (1, 0)"
+  },
+  {
+   "i": 6,
+   "rule": "(k+2)*(k+5)*(k+5)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "too few receipts (44) for 56 unknowns at key (1, 0)"
+  },
+  {
+   "i": 7,
+   "rule": "(k+3)*(k+4)*(k+4)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "too few receipts (45) for 56 unknowns at key (1, 0)"
+  },
+  {
+   "i": 8,
+   "rule": "(k+2)*(k+2)*(k+6)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "too few receipts (46) for 56 unknowns at key (1, 0)"
+  },
+  {
+   "i": 9,
+   "rule": "(k+5)*(k+5)*(k+6)",
+   "via": "class fit + Lean",
+   "H_violated": true,
+   "receipt": true,
+   "compression": "ok",
+   "lean_structure": true,
+   "formed": true,
+   "V": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "i": 10,
+   "rule": "(k+2)*(k+3)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 11,
+   "rule": "(k+3)*(k+3)*(k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 12,
+   "rule": "(k+2)*(k+2)*(k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 13,
+   "rule": "(k+4)*(k+4)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 14,
+   "rule": "(k+1)*(k+5)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 15,
+   "rule": "(k+1)*(k+1)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 16,
+   "rule": "(k+5)*(k+6)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 17,
+   "rule": "(k+4)*(k+4)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 18,
+   "rule": "(k+2)*(k+5)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 19,
+   "rule": "(k+3)*(k+5)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 20,
+   "rule": "(k+4)*(k+4)*(k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 21,
+   "rule": "(k+1)*(k+1)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 22,
+   "rule": "(k+3)*(k+4)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 23,
+   "rule": "(k+1)*(k+3)*(k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 24,
+   "rule": "(k+2)*(k+4)*(k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 25,
+   "rule": "(k+2)*(k+4)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 26,
+   "rule": "(k+1)*(k+2)*(k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 27,
+   "rule": "(k+2)*(k+2)*(k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 28,
+   "rule": "(k+2)*(k+3)*(k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 29,
+   "rule": "(k+3)*(k+3)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 30,
+   "rule": "(k+2)*(k+4)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 31,
+   "rule": "(k+2)*(k+3)*(k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 32,
+   "rule": "(k+1)*(k+1)*(k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 33,
+   "rule": "(k+1)*(k+2)*(k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 34,
+   "rule": "(k+1)*(k+1)*(k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 35,
+   "rule": "(k+1)*(k+4)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 36,
+   "rule": "(k+5)*(k+5)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 37,
+   "rule": "(k+1)*(k+6)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 38,
+   "rule": "(k+3)*(k+3)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 39,
+   "rule": "(k+1)*(k+2)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 40,
+   "rule": "(k+2)*(k+3)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 41,
+   "rule": "(k+1)*(k+1)*(k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 42,
+   "rule": "(k+1)*(k+4)*(k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 43,
+   "rule": "(k+1)*(k+1)*(k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 44,
+   "rule": "(k+4)*(k+5)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 45,
+   "rule": "(k+4)*(k+6)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 46,
+   "rule": "(k+1)*(k+4)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 47,
+   "rule": "(k+2)*(k+6)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 48,
+   "rule": "(k+1)*(k+5)*(k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 49,
+   "rule": "(k+3)*(k+5)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 50,
+   "rule": "(k+3)*(k+3)*(k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 51,
+   "rule": "(k+6)*(k+6)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 52,
+   "rule": "(k+1)*(k+2)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 53,
+   "rule": "(k+1)*(k+3)*(k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 54,
+   "rule": "(k+2)*(k+2)*(k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 55,
+   "rule": "(k+2)*(k+2)*(k+5)",
+   "via": "matching",
+   "true": true
+  }
+ ],
+ "rate_after": 1.0,
+ "PASS": true
+}

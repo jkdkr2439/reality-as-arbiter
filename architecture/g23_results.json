@@ -1,0 +1,131 @@
+{
+ "benchmark_unchanged": true,
+ "admitted_operators": {
+  "INV_ADD": "a-b",
+  "INV_MUL": "a/b",
+  "ITER_MUL": "a^b"
+ },
+ "invention_events": [
+  {
+   "round": 1,
+   "trials": {
+    "INV_ADD": {
+     "kernel": "a-b",
+     "used_in_passing_formulas": [
+      "geom",
+      "pent"
+     ]
+    },
+    "INV_MUL": {
+     "kernel": "a/b",
+     "used_in_passing_formulas": [
+      "geom",
+      "pent"
+     ]
+    },
+    "ITER_MUL": {
+     "kernel": "a^b",
+     "used_in_passing_formulas": [
+      "geom",
+      "pent"
+     ]
+    }
+   }
+  }
+ ],
+ "verified_list": [
+  "odd",
+  "tri",
+  "sq",
+  "oblong",
+  "cube",
+  "tet",
+  "box3",
+  "simp4",
+  "geom",
+  "oddcube"
+ ],
+ "unlocked": [
+  "geom",
+  "oddcube"
+ ],
+ "earlier_still_verified": true,
+ "negatives_rejected": true,
+ "false_verified": [],
+ "no_sorry": true,
+ "formulas": {
+  "odd": [
+   "VERIFIED",
+   "SQUARE(n)",
+   1,
+   "1 * S_odd n = (n * n)"
+  ],
+  "tri": [
+   "VERIFIED",
+   "+(n, SQUARE(n))",
+   2,
+   "2 * S_tri n = (n + (n * n))"
+  ],
+  "sq": [
+   "VERIFIED",
+   "*(+(SQUARE(n), +(SQUARE(+(n, 1)), n)), n)",
+   6,
+   "6 * S_sq n = (((n * n) + (((n + 1) * (n + 1)) + n)) * n)"
+  ],
+  "oblong": [
+   "VERIFIED",
+   "*(n, OP_tri(+(n, 1)))",
+   3,
+   "3 * S_oblong n = (n * ((n + 1) + ((n + 1) * (n + 1))))"
+  ],
+  "cube": [
+   "VERIFIED",
+   "SQUARE(OP_tri(n))",
+   4,
+   "4 * S_cube n = ((n + (n * n)) * (n + (n * n)))"
+  ],
+  "tet": [
+   "VERIFIED",
+   "OP_oblong(n)",
+   6,
+   "6 * S_tet n = (n * ((n + 1) + ((n + 1) * (n + 1))))"
+  ],
+  "box3": [
+   "VERIFIED",
+   "*(OP_tet(+(n, 1)), n)",
+   4,
+   "4 * S_box3 n = (((n + 1) * (((n + 1) + 1) + (((n + 1) + 1) * ((n + 1) + 1)))) * n)"
+  ],
+  "simp4": [
+   "VERIFIED",
+   "OP_box3(n)",
+   24,
+   "24 * S_simp4 n = (((n + 1) * (((n + 1) + 1) + (((n + 1) + 1) * ((n + 1) + 1)))) * n)"
+  ],
+  "pent": [
+   "LIKELY",
+   "+(INV_MUL(INV_ADD(OP_odd(n), 1), 1), +(OP_odd(+(n, n)), OP_odd(+(INV_ADD(n, 1), *(n, OP_cube(1))))))",
+   20,
+   null
+  ],
+  "quart": [
+   "UNKNOWN",
+   null,
+   null,
+   null
+  ],
+  "geom": [
+   "VERIFIED",
+   "+(INV_ADD(+(INV_ADD(1, 1), ITER_MUL(OP_tri(1), n)), OP_tri(1)), 1)",
+   1,
+   "1 * S_geom n + (1) = (1 * ((1 + (1 * 1)) ^ n))"
+  ],
+  "oddcube": [
+   "VERIFIED",
+   "+(OP_odd(OP_odd(n)), INV_ADD(ITER_MUL(n, OP_cube(1)), OP_odd(n)))",
+   1,
+   "1 * S_oddcube n + (1 * n * n) = (2 * n * n * n * n)"
+  ]
+ },
+ "PASS": true
+}

@@ -1,0 +1,9 @@
+{
+ "current": 42,
+ "current_products": 0,
+ "retrained": 43,
+ "retrained_products": 0,
+ "fresh_n": 200,
+ "gain_points": 0.5,
+ "PASS": false
+}

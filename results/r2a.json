@@ -1,0 +1,497 @@
+{
+ "B0": {
+  "library": {
+   "num": [],
+   "blk": [],
+   "f": [],
+   "rep": []
+  },
+  "library_cost": 0,
+  "total_in": 15744,
+  "unit_in": 15744,
+  "substrate_pass_in": 1.0,
+  "out_cost": 91584,
+  "unit_out": 91584,
+  "out_vs_unit": 1.0,
+  "substrate_pass_out": 1.0,
+  "out_failures": [],
+  "examples": {
+   "(3, 3, 0)": "1 + 1 + 1 ; 1 + 1 + 1 ; 1 + 1 + 1",
+   "(3, 3, 1)": "1 + 1 + 1 ; 1 + 1 + 1 ; 1 + 1 + 1 ; 1",
+   "(8, 7, 5)": "1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1",
+   "(12, 11, 3)": "1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 ; 1 + 1 + 1"
+  },
+  "learning_log": []
+ },
+ "B1": {
+  "library": {
+   "num": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "blk": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ]
+   ],
+   "f": [],
+   "rep": []
+  },
+  "library_cost": 414,
+  "total_in": 1670,
+  "unit_in": 15744,
+  "substrate_pass_in": 1.0,
+  "out_cost": 14912,
+  "unit_out": 91584,
+  "out_vs_unit": 0.163,
+  "substrate_pass_out": 1.0,
+  "out_failures": [],
+  "examples": {
+   "(3, 3, 0)": "B3x3",
+   "(3, 3, 1)": "B3x3 ; 1",
+   "(8, 7, 5)": "B2x7 ; B3x7 ; B3x7 ; N5",
+   "(12, 11, 3)": "N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N4 + N7 ; N3"
+  },
+  "learning_log": [
+   {
+    "added": "num 4",
+    "total": 7064,
+    "saved": 8680
+   },
+   {
+    "added": "num 3",
+    "total": 4974,
+    "saved": 2090
+   },
+   {
+    "added": "blk (2, 8)",
+    "total": 4238,
+    "saved": 736
+   },
+   {
+    "added": "blk (2, 7)",
+    "total": 3594,
+    "saved": 644
+   },
+   {
+    "added": "blk (2, 6)",
+    "total": 3042,
+    "saved": 552
+   },
+   {
+    "added": "blk (2, 5)",
+    "total": 2582,
+    "saved": 460
+   },
+   {
+    "added": "num 2",
+    "total": 2346,
+    "saved": 236
+   },
+   {
+    "added": "blk (3, 4)",
+    "total": 2226,
+    "saved": 120
+   },
+   {
+    "added": "blk (3, 3)",
+    "total": 2136,
+    "saved": 90
+   },
+   {
+    "added": "blk (3, 8)",
+    "total": 2056,
+    "saved": 80
+   },
+   {
+    "added": "num 5",
+    "total": 1978,
+    "saved": 78
+   },
+   {
+    "added": "blk (3, 7)",
+    "total": 1908,
+    "saved": 70
+   },
+   {
+    "added": "num 6",
+    "total": 1840,
+    "saved": 68
+   },
+   {
+    "added": "blk (3, 2)",
+    "total": 1780,
+    "saved": 60
+   },
+   {
+    "added": "blk (3, 1)",
+    "total": 1750,
+    "saved": 30
+   },
+   {
+    "added": "blk (3, 6)",
+    "total": 1726,
+    "saved": 24
+   },
+   {
+    "added": "blk (3, 5)",
+    "total": 1706,
+    "saved": 20
+   },
+   {
+    "added": "num 7",
+    "total": 1690,
+    "saved": 16
+   },
+   {
+    "added": "blk (2, 4)",
+    "total": 1682,
+    "saved": 8
+   },
+   {
+    "added": "blk (2, 3)",
+    "total": 1676,
+    "saved": 6
+   },
+   {
+    "added": "blk (2, 2)",
+    "total": 1672,
+    "saved": 4
+   },
+   {
+    "added": "blk (2, 1)",
+    "total": 1670,
+    "saved": 2
+   }
+  ]
+ },
+ "B2": {
+  "library": {
+   "num": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "blk": [],
+   "f": [
+    [
+     "stack",
+     2
+    ],
+    [
+     "stack",
+     3
+    ],
+    [
+     "stack",
+     4
+    ],
+    [
+     "stack",
+     5
+    ],
+    [
+     "stack",
+     6
+    ],
+    [
+     "stack",
+     7
+    ],
+    [
+     "stack",
+     8
+    ]
+   ],
+   "rep": []
+  },
+  "library_cost": 140,
+  "total_in": 1596,
+  "unit_in": 15744,
+  "substrate_pass_in": 1.0,
+  "out_cost": 5786,
+  "unit_out": 91584,
+  "out_vs_unit": 0.063,
+  "substrate_pass_out": 1.0,
+  "out_failures": [],
+  "examples": {
+   "(3, 3, 0)": "S3 [ N3 ]",
+   "(3, 3, 1)": "S3 [ N3 ] ; 1",
+   "(8, 7, 5)": "S8 [ N7 ] ; N5",
+   "(12, 11, 3)": "S2 [ S6 [ N3 + N8 ] ] ; N3"
+  },
+  "learning_log": [
+   {
+    "added": "num 4",
+    "total": 7064,
+    "saved": 8680
+   },
+   {
+    "added": "f ('stack', 2)",
+    "total": 4297,
+    "saved": 2767
+   },
+   {
+    "added": "num 3",
+    "total": 3382,
+    "saved": 915
+   },
+   {
+    "added": "f ('stack', 6)",
+    "total": 2930,
+    "saved": 452
+   },
+   {
+    "added": "f ('stack', 4)",
+    "total": 2638,
+    "saved": 292
+   },
+   {
+    "added": "num 8",
+    "total": 2454,
+    "saved": 184
+   },
+   {
+    "added": "num 7",
+    "total": 2277,
+    "saved": 177
+   },
+   {
+    "added": "num 6",
+    "total": 2107,
+    "saved": 170
+   },
+   {
+    "added": "num 5",
+    "total": 1944,
+    "saved": 163
+   },
+   {
+    "added": "num 2",
+    "total": 1802,
+    "saved": 142
+   },
+   {
+    "added": "f ('stack', 5)",
+    "total": 1740,
+    "saved": 62
+   },
+   {
+    "added": "f ('stack', 7)",
+    "total": 1682,
+    "saved": 58
+   },
+   {
+    "added": "f ('stack', 8)",
+    "total": 1626,
+    "saved": 56
+   },
+   {
+    "added": "f ('stack', 3)",
+    "total": 1596,
+    "saved": 30
+   }
+  ]
+ },
+ "B3": {
+  "library": {
+   "num": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "blk": [],
+   "f": [
+    [
+     "stack",
+     2
+    ],
+    [
+     "stack",
+     3
+    ],
+    [
+     "stack",
+     4
+    ],
+    [
+     "stack",
+     5
+    ],
+    [
+     "stack",
+     6
+    ],
+    [
+     "stack",
+     7
+    ],
+    [
+     "stack",
+     8
+    ]
+   ],
+   "rep": []
+  },
+  "library_cost": 140,
+  "total_in": 1596,
+  "unit_in": 15744,
+  "substrate_pass_in": 1.0,
+  "out_cost": 5786,
+  "unit_out": 91584,
+  "out_vs_unit": 0.063,
+  "substrate_pass_out": 1.0,
+  "out_failures": [],
+  "examples": {
+   "(3, 3, 0)": "S3 [ N3 ]",
+   "(3, 3, 1)": "S3 [ N3 ] ; 1",
+   "(8, 7, 5)": "S8 [ N7 ] ; N5",
+   "(12, 11, 3)": "S2 [ S6 [ N3 + N8 ] ] ; N3"
+  },
+  "learning_log": [
+   {
+    "added": "num 4",
+    "total": 7064,
+    "saved": 8680
+   },
+   {
+    "added": "f ('stack', 2)",
+    "total": 4297,
+    "saved": 2767
+   },
+   {
+    "added": "num 3",
+    "total": 3382,
+    "saved": 915
+   },
+   {
+    "added": "f ('stack', 6)",
+    "total": 2930,
+    "saved": 452
+   },
+   {
+    "added": "f ('stack', 4)",
+    "total": 2638,
+    "saved": 292
+   },
+   {
+    "added": "num 8",
+    "total": 2454,
+    "saved": 184
+   },
+   {
+    "added": "num 7",
+    "total": 2277,
+    "saved": 177
+   },
+   {
+    "added": "num 6",
+    "total": 2107,
+    "saved": 170
+   },
+   {
+    "added": "num 5",
+    "total": 1944,
+    "saved": 163
+   },
+   {
+    "added": "num 2",
+    "total": 1802,
+    "saved": 142
+   },
+   {
+    "added": "f ('stack', 5)",
+    "total": 1740,
+    "saved": 62
+   },
+   {
+    "added": "f ('stack', 7)",
+    "total": 1682,
+    "saved": 58
+   },
+   {
+    "added": "f ('stack', 8)",
+    "total": 1626,
+    "saved": 56
+   },
+   {
+    "added": "f ('stack', 3)",
+    "total": 1596,
+    "saved": 30
+   }
+  ]
+ }
+}

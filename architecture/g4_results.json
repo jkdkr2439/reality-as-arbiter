@@ -1,0 +1,20 @@
+{
+ "1": {
+  "cost": 9.26,
+  "wrong": 0,
+  "self_confirm": 0
+ },
+ "2": {
+  "cost": 9.62,
+  "wrong": 0,
+  "self_confirm": 0
+ },
+ "3": {
+  "cost": 8.25,
+  "wrong": 0,
+  "self_confirm": 0
+ },
+ "mean_cost": 9.04,
+ "wrong_total": 0,
+ "PASS": false
+}

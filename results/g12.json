@@ -1,0 +1,29 @@
+{
+ "structure": {
+  "agent_is_node": true,
+  "reader_is_node": true,
+  "reader_inside_agent": true,
+  "components": {
+   "I": "ReaderNode",
+   "P": "DiscreteBelief",
+   "O": "GateNode",
+   "display": "DisplayNode",
+   "D": "MemoryNode"
+  }
+ },
+ "full": {
+  "mean_cost": 16.93,
+  "wrong": 0,
+  "false_verified": 0,
+  "worst_gap": 0.041000000000000036,
+  "reader_error_rate": 0.0477
+ },
+ "cut": {
+  "mean_cost": 9.99,
+  "wrong": 72,
+  "false_verified": 226,
+  "worst_gap": 0.21399999999999997,
+  "reader_error_rate": "unknown"
+ },
+ "PASS": true
+}

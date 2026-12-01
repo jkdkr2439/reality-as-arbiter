@@ -1,0 +1,1414 @@
+{
+ "fresh": 200,
+ "solved": 200,
+ "false": 0,
+ "stored_template_blocks": 200,
+ "solved_on_stored": 200,
+ "seconds_per_block_matching": 0.0055,
+ "seconds_per_block_class_fit": 0.0009,
+ "current_proposer_alone": 42,
+ "rows": [
+  {
+   "rule": "(k+1)*(k+1)*(k+2)*(k+3)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+4)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(4*k*k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(11*k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(7*k+12)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+3)*(k+3)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+2)*(k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+3)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*(k+2)*(k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+3)*(k+3)*(k+3)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(5*k*k+1)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "((k+6)*(k+9))",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)"
+  },
+  {
+   "rule": "(6*k*k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(12*k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(9*k*k+9)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(9*k-6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(9*k*k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(10*k-2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(5*k+12)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*k*(k+2)*(k+2)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+2)*(k+2)*(k+3)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "((k+6)*(k+6))",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*(k+3)*(k+3)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+3)*(k+4)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(7*k*k+7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "((k+6)*(k+8))",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)"
+  },
+  {
+   "rule": "((k+3)*(k+6))",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+3)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+2)*(k+5)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+1)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(6*k*k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "k*k*(k+1)*(k+4)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+2)*(k+3)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(7*k-5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*(k+3)*(k+3)*(k+4)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(8*k*k+10)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(7*k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*(k+1)*(k+2)*(k+4)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+5)*(k+5)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+3)*(k+4)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*(k+4)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(2*k+7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(1*k+9)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+2)*(k+5)*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "((k+8)*(k+8))",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)"
+  },
+  {
+   "rule": "(3*k+0)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(2*k+8)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*(k+3)*(k+4)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+3)*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(11*k-6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+2)*(k+3)*(k+3)*(k+3)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(8*k+11)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*k*(k+2)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(4*k+7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*(k+3)*(k+4)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(9*k+7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*(k+1)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*k*(k+4)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(8*k*k+11)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+2)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+3)*(k+3)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+4)*(k+4)*(k+4)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*(k+3)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+3)*(k+4)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+3)*(k+4)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+2)*(k+2)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*(k+1)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(8*k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(7*k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+2)*(k+3)*(k+4)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+1)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+3)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(10*k-4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+2)*(k+3)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(6*k*k+12)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(8*k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+4)*(k+5)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(2*k+9)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(12*k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k*(k+4)*(k+7))",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*(k+1)*(k+1)*(k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+3)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+3)*(k+4)*(k+4)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(9*k-7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*k*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+1)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+3)*(k+3)*(k+3)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "((k+7)*(k+7))",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+3)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+2)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(9*k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*(k+1)*(k+2)*(k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(6*k*k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(k+2)*(k+4)*(k+4)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(4*k*k+9)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(k+2)*(k+3)*(k+3)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+2)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+6)*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+2)*(k+2)*(k+2)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(7*k-3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(12*k+11)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*(k+1)*(k+3)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+2)*(k+2)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(12*k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(12*k-7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(8*k*k+0)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(1*k*k+7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "k*(k+1)*(k+1)*(k+3)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+1)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(7*k*k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(2*k*k+11)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "k*(k+2)*(k+2)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+2)*(k+3)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+4)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(7*k*k+11)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "k*(k+1)*(k+2)*(k+2)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+2)*(k+2)*(k+3)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(10*k+12)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*(k+1)*(k+1)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(4*k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(3*k+7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(4*k*k+8)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(k+2)*(k+4)*(k+5)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(11*k-10)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(4*k*k+12)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+2)*(k+2)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "((k+1)*(k+9))",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+4)*(k+4)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+5)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(2*k*k+10)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(10*k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*k*(k+3)*(k+3)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*k*(k+2)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*k*(k+3)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+3)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+3)*(k+4)*(k+4)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*(k+2)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+2)*(k+4)*(k+4)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+4)*(k+4)*(k+4)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+2)*(k+2)*(k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+3)*(k+3)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+1)*(k+1)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*k*(k+2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+2)*(k+2)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+3)*(k+5)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+4)*(k+4)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+2)*(k+4)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+3)*(k+3)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*k*(k+1)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(10*k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+1)*(k+3)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(12*k-5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(5*k*k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+2)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*(k+2)*(k+2)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+5)*(k+5)*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+3)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+3)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(10*k-9)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(7*k+7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+4)*(k+5)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(2*k+12)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+3)*(k+4)*(k+5)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+2)*(k+2)*(k+2)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+4)*(k+4)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+4)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+4)*(k+4)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(4*k*k+7)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+1)*(k+2)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+3)*(k+3)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+3)*(k+4)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+4)*(k+5)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+5)*(k+5)*(k+5)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*k*k*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+4)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+1)*(k+4)*(k+4)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+2)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(9*k-2)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "(k+4)*(k+4)*(k+4)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+5)*(k+5)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(5*k*k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k*k+#"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+1)*(k+2)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+4)*(k+4)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+1)*(k+3)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+1)*(k+4)*(k+5)*(k+5)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(9*k+8)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "#*k+#"
+  },
+  {
+   "rule": "k*k*k*(k+3)*(k+3)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+6)*(k+6)*(k+6)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+2)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)"
+  },
+  {
+   "rule": "k*(k+3)*(k+4)*(k+4)*(k+6)",
+   "stored_template": true,
+   "solved": true,
+   "true": true,
+   "via": "(k+#)*(k+#)*(k+#)*(k+#)*(k+#)"
+  }
+ ],
+ "rate_on_stored": 1.0,
+ "PASS": true
+}

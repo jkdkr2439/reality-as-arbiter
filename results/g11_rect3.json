@@ -1,0 +1,38 @@
+{
+ "rect3": {
+  "world": "rect3",
+  "tasks": 300,
+  "mean_cost": 9.55,
+  "read_everything": 9.85,
+  "wrong": 0,
+  "false_verified": 0,
+  "likely_statements": 469,
+  "worst_gap": 0.04300000000000004,
+  "calibration": {
+   "0-0.5": {
+    "n": 189,
+    "stated": 0.066,
+    "actual": 0.037
+   },
+   "0.5-0.75": {
+    "n": 124,
+    "stated": 0.616,
+    "actual": 0.573
+   },
+   "0.75-0.9": {
+    "n": 46,
+    "stated": 0.828,
+    "actual": 0.87
+   },
+   "0.9-1.01": {
+    "n": 110,
+    "stated": 0.975,
+    "actual": 0.982
+   }
+  },
+  "naive_false": 243,
+  "reader_error_rate": 0.0,
+  "PASS": true,
+  "seconds": 76
+ }
+}

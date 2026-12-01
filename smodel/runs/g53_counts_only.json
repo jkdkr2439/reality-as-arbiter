@@ -1,0 +1,159 @@
+{
+ "sets": {
+  "10": {
+   "n": 10,
+   "likely": 10,
+   "true": 10,
+   "rows": [
+    {
+     "name": "counts only ((k * (k + 0) * (k + 2)))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "12 * S(n) = 3n^4 + 14n^3 + 15n^2 + 4n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((2 * k * k + 2))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 7n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((4 * k - 1))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "1 * S(n) = 2n^2 + n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((5 * k - 2))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "2 * S(n) = 5n^2 + n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (3*4^(k-1) + (4 * k * k + 3))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "3 * S(n) = 3\u00b74^n + 4n^3 + 6n^2 + 11n - 3",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (3*3^(k-1) + ((k + 2) * (k + 4)))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "6 * S(n) = 9\u00b73^n + 2n^3 + 21n^2 + 67n - 9",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((2 * k + 3))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "1 * S(n) = n^2 + 4n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (2*3^(k-1) + (4 * k + 6))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "1 * S(n) = 3^n + 2n^2 + 8n - 1",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((3 * k + 2))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "2 * S(n) = 3n^2 + 7n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((2 * k * k + 5))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "3 * S(n) = 2n^3 + 3n^2 + 16n",
+     "true_to_hidden_rule": true
+    }
+   ]
+  },
+  "11": {
+   "n": 10,
+   "likely": 10,
+   "true": 10,
+   "rows": [
+    {
+     "name": "counts only ((3 * k * k + 5))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "2 * S(n) = 2n^3 + 3n^2 + 11n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (3*3^(k-1) + (k * (k + 0) * (k + 0)))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "4 * S(n) = 6\u00b73^n + n^4 + 2n^3 + n^2 - 6",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (((k + 2) * (k + 5)))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "3 * S(n) = n^3 + 12n^2 + 41n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (1*2^(k-1) + (1 * k * k + 5))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "6 * S(n) = 6\u00b72^n + 2n^3 + 3n^2 + 31n - 6",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((2 * k - 1))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "1 * S(n) = n^2",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (((k + 0) * (k + 5)))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "3 * S(n) = n^3 + 9n^2 + 8n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (3*3^(k-1) + ((k + 0) * (k + 2)))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "6 * S(n) = 9\u00b73^n + 2n^3 + 9n^2 + 7n - 9",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only (1*5^(k-1) + (4 * k + 4))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "4 * S(n) = 5^n + 8n^2 + 24n - 1",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((4 * k * k + 4))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "3 * S(n) = 4n^3 + 6n^2 + 14n",
+     "true_to_hidden_rule": true
+    },
+    {
+     "name": "counts only ((1 * k + 0))",
+     "status": "LIKELY",
+     "route": null,
+     "claim": "2 * S(n) = n^2 + n",
+     "true_to_hidden_rule": true
+    }
+   ]
+  }
+ },
+ "PASS": true
+}

@@ -1,0 +1,5 @@
+numpy>=1.26
+sympy>=1.12
+torch>=2.2
+matplotlib>=3.8   # figures only
+markdown>=3.5     # PDF build only

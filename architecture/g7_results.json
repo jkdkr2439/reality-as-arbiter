@@ -1,0 +1,23 @@
+{
+ "noise=0.0 flat single reads": {
+  "mean_cost": 9.59,
+  "wrong": 0,
+  "false_verified": 0
+ },
+ "noise=0.0 nested I-IPOD": {
+  "mean_cost": 14.94,
+  "wrong": 0,
+  "false_verified": 0
+ },
+ "noise=0.05 flat single reads": {
+  "mean_cost": 16.32,
+  "wrong": 172,
+  "false_verified": 172
+ },
+ "noise=0.05 nested I-IPOD": {
+  "mean_cost": 16.53,
+  "wrong": 25,
+  "false_verified": 25
+ },
+ "PASS": false
+}

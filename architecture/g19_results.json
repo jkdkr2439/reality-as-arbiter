@@ -1,0 +1,62 @@
+{
+ "benchmark_unchanged": true,
+ "shared_verified": 8,
+ "isolated_verified": 5,
+ "shared_list": [
+  "odd",
+  "tri",
+  "sq",
+  "oblong",
+  "cube",
+  "tet",
+  "box3",
+  "simp4"
+ ],
+ "isolated_list": [
+  "odd",
+  "tri",
+  "sq",
+  "oblong",
+  "cube"
+ ],
+ "proofs_needing_library": [
+  "tet",
+  "simp4"
+ ],
+ "shared_proof_rate": 1.0,
+ "negatives_rejected": true,
+ "false_verified": [],
+ "unreachable_stayed_unknown": true,
+ "no_sorry": true,
+ "statuses": {
+  "shared": {
+   "odd": "VERIFIED",
+   "tri": "VERIFIED",
+   "sq": "VERIFIED",
+   "oblong": "VERIFIED",
+   "cube": "VERIFIED",
+   "tet": "VERIFIED",
+   "box3": "VERIFIED",
+   "simp4": "VERIFIED",
+   "pent": "UNKNOWN",
+   "quart": "UNKNOWN",
+   "geom": "UNKNOWN",
+   "oddcube": "UNKNOWN"
+  },
+  "isolated": {
+   "odd": "VERIFIED",
+   "tri": "VERIFIED",
+   "sq": "VERIFIED",
+   "oblong": "VERIFIED",
+   "cube": "VERIFIED",
+   "tet": "LIKELY",
+   "box3": "UNKNOWN",
+   "simp4": "UNKNOWN",
+   "pent": "UNKNOWN",
+   "quart": "UNKNOWN",
+   "geom": "UNKNOWN",
+   "oddcube": "UNKNOWN"
+  }
+ },
+ "PASS": true
+}

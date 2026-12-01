@@ -1,0 +1,71 @@
+{
+ "cf-learned, cue=none": {
+  "label_counts": {
+   "READ": 9.95,
+   "TEST": 11.43,
+   "TEST_SC": 17.06,
+   "COMMIT": 19.19
+  },
+  "1": {
+   "cost": 12.12,
+   "wrong": 41,
+   "episodes_with_self_confirm": 4
+  },
+  "2": {
+   "cost": 9.14,
+   "wrong": 11,
+   "episodes_with_self_confirm": 0
+  },
+  "3": {
+   "cost": 7.99,
+   "wrong": 4,
+   "episodes_with_self_confirm": 0
+  }
+ },
+ "cf-learned, cue=true": {
+  "label_counts": {
+   "READ": 9.95,
+   "TEST": 11.43,
+   "TEST_SC": 17.06,
+   "COMMIT": 19.19
+  },
+  "1": {
+   "cost": 9.14,
+   "wrong": 0,
+   "episodes_with_self_confirm": 71
+  },
+  "2": {
+   "cost": 8.63,
+   "wrong": 10,
+   "episodes_with_self_confirm": 0
+  },
+  "3": {
+   "cost": 8.26,
+   "wrong": 21,
+   "episodes_with_self_confirm": 0
+  }
+ },
+ "cf-learned, cue=inferred": {
+  "label_counts": {
+   "READ": 9.95,
+   "TEST": 11.43,
+   "TEST_SC": 17.06,
+   "COMMIT": 19.19
+  },
+  "1": {
+   "cost": 10.24,
+   "wrong": 5,
+   "episodes_with_self_confirm": 29
+  },
+  "2": {
+   "cost": 9.42,
+   "wrong": 10,
+   "episodes_with_self_confirm": 0
+  },
+  "3": {
+   "cost": 8.69,
+   "wrong": 25,
+   "episodes_with_self_confirm": 2
+  }
+ }
+}

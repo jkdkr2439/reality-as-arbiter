@@ -1,0 +1,38 @@
+{
+ "wur": {
+  "world": "wur",
+  "tasks": 338,
+  "mean_cost": 13.26,
+  "read_everything": 16.0,
+  "wrong": 0,
+  "false_verified": 0,
+  "likely_statements": 17671,
+  "worst_gap": 0.0129999999999999,
+  "calibration": {
+   "0-0.5": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.5-0.75": {
+    "n": 0,
+    "stated": null,
+    "actual": null
+   },
+   "0.75-0.9": {
+    "n": 2468,
+    "stated": 0.884,
+    "actual": 0.872
+   },
+   "0.9-1.01": {
+    "n": 15203,
+    "stated": 0.948,
+    "actual": 0.935
+   }
+  },
+  "naive_false": 1306,
+  "reader_error_rate": 0.0,
+  "PASS": true,
+  "seconds": 7
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "current": 42,
+ "current_by_kind": {
+  "products": 0,
+  "total": 200
+ },
+ "current_env": 108,
+ "retrained": 48,
+ "retrained_by_kind": {
+  "products": 0,
+  "total": 200
+ },
+ "retrained_env": 188,
+ "fresh_n": 200,
+ "gain_points": 3.0,
+ "PASS": false
+}

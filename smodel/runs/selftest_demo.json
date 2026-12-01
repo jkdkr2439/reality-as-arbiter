@@ -1,0 +1,15 @@
+{
+ "statuses": [
+  "VERIFIED",
+  "VERIFIED",
+  "VERIFIED",
+  "VERIFIED",
+  "VERIFIED",
+  "VERIFIED",
+  "VERIFIED",
+  "LIKELY"
+ ],
+ "expected_ok": true,
+ "false_verified": [],
+ "PASS": true
+}

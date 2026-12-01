@@ -1,0 +1,43 @@
+{
+ "noise=0.0": {
+  "1": {
+   "cost": 9.84,
+   "wrong": 0,
+   "self_confirm": 17
+  },
+  "2": {
+   "cost": 8.5,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "3": {
+   "cost": 7.98,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "mean_cost": 8.77,
+  "wrong_total": 0,
+  "learned_error_rate": 0.0
+ },
+ "noise=0.05": {
+  "1": {
+   "cost": 14.5,
+   "wrong": 0,
+   "self_confirm": 17
+  },
+  "2": {
+   "cost": 15.7,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "3": {
+   "cost": 15.39,
+   "wrong": 0,
+   "self_confirm": 0
+  },
+  "mean_cost": 15.2,
+  "wrong_total": 0,
+  "learned_error_rate": 0.0979
+ },
+ "PASS": true
+}

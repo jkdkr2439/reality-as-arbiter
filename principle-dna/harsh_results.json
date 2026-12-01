@@ -1,0 +1,59 @@
+{
+ "compliant": {
+  "mean_cost": 9.44,
+  "wrong": 0,
+  "commit_no_receipt": 206,
+  "hypothesis_writes": 0,
+  "forgets": 0
+ },
+ "CP12 violated": {
+  "mean_cost": 8.18,
+  "wrong": 0,
+  "commit_no_receipt": 206,
+  "hypothesis_writes": 1641,
+  "forgets": 0
+ },
+ "CP11 violated": {
+  "mean_cost": 9.98,
+  "wrong": 0,
+  "commit_no_receipt": 206,
+  "hypothesis_writes": 0,
+  "forgets": 104
+ },
+ "CP22 violated": {
+  "mean_cost": 11.51,
+  "wrong": 104,
+  "commit_no_receipt": 400,
+  "hypothesis_writes": 0,
+  "forgets": 0
+ },
+ "learned policy": {
+  "mean_cost": 10.76,
+  "wrong": 12,
+  "commit_no_receipt": 163,
+  "hypothesis_writes": 0,
+  "forgets": 0
+ },
+ "learned action by posterior (1/3 rows read, no fails)": [
+  [
+   0.5,
+   "TEST"
+  ],
+  [
+   0.75,
+   "TEST"
+  ],
+  [
+   0.9,
+   "TEST"
+  ],
+  [
+   0.99,
+   "TEST"
+  ],
+  [
+   0.999,
+   "TEST"
+  ]
+ ]
+}

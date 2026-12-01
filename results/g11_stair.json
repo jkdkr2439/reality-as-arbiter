@@ -1,0 +1,38 @@
+{
+ "stair": {
+  "world": "stair",
+  "tasks": 300,
+  "mean_cost": 9.03,
+  "read_everything": 9.55,
+  "wrong": 0,
+  "false_verified": 0,
+  "likely_statements": 425,
+  "worst_gap": 0.08799999999999997,
+  "calibration": {
+   "0-0.5": {
+    "n": 126,
+    "stated": 0.055,
+    "actual": 0.048
+   },
+   "0.5-0.75": {
+    "n": 133,
+    "stated": 0.62,
+    "actual": 0.617
+   },
+   "0.75-0.9": {
+    "n": 48,
+    "stated": 0.817,
+    "actual": 0.729
+   },
+   "0.9-1.01": {
+    "n": 118,
+    "stated": 0.969,
+    "actual": 0.966
+   }
+  },
+  "naive_false": 188,
+  "reader_error_rate": 0.0,
+  "PASS": true,
+  "seconds": 36
+ }
+}

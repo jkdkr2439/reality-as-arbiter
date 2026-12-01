@@ -1,0 +1,83 @@
+{
+ "R3 compliant (all principles)": {
+  "mean_cost": 8.55,
+  "wrong_answers": 0,
+  "final_rho": 0.748,
+  "violations": {
+   "commits": 0,
+   "provenance": 0,
+   "retention": 0
+  }
+ },
+ "CP22 violated: commit without test": {
+  "mean_cost": 6.49,
+  "wrong_answers": 13,
+  "final_rho": 0.748,
+  "violations": {
+   "commits": 386,
+   "provenance": 0,
+   "retention": 0
+  }
+ },
+ "CP12 violated: imagined rows written as observed": {
+  "mean_cost": 8.69,
+  "wrong_answers": 0,
+  "final_rho": 0.748,
+  "violations": {
+   "commits": 0,
+   "provenance": 2277,
+   "retention": 0
+  }
+ },
+ "CP11 violated: forget all after a local break": {
+  "mean_cost": 8.61,
+  "wrong_answers": 0,
+  "final_rho": 0.748,
+  "violations": {
+   "commits": 0,
+   "provenance": 0,
+   "retention": 13
+  }
+ },
+ "CP13 violated: belief learned from reward": {
+  "mean_cost": 8.66,
+  "wrong_answers": 0,
+  "final_rho": 0.611,
+  "violations": {
+   "commits": 0,
+   "provenance": 0,
+   "retention": 0
+  }
+ },
+ "CP04 violated: one global trust level": {
+  "mean_cost": 13.27,
+  "final_margin": 100
+ },
+ "true regular rate": 0.748,
+ "CP14": {
+  "comply: 5 varied tests": {
+   "false_accepted": 0,
+   "of_false": 411
+  },
+  "violate: accept untested": {
+   "false_accepted": 411,
+   "of_false": 411
+  },
+  "violate: 5 tests, all values = 2": {
+   "false_accepted": 79,
+   "of_false": 411
+  }
+ },
+ "CP18": {
+  "comply: MDL-gated": {
+   "library": 140,
+   "total_IN": 1596,
+   "OUT_cost": 5786
+  },
+  "violate: keep every proposed symbol": {
+   "library": 570,
+   "total_IN": 1738,
+   "OUT_cost": 5498
+  }
+ }
+}

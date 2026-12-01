@@ -1,0 +1,249 @@
+{
+ "n_conjectures": 600,
+ "true_by_oracle": 189,
+ "per_move": {
+  "distribute": {
+   "proposed": 14,
+   "true": 14
+  },
+  "distribute-half": {
+   "proposed": 13,
+   "true": 1
+  },
+  "double": {
+   "proposed": 208,
+   "true": 0
+  },
+  "double-as-square": {
+   "proposed": 8,
+   "true": 0
+  },
+  "drop-one": {
+   "proposed": 6,
+   "true": 0
+  },
+  "nested-times-as-sum": {
+   "proposed": 17,
+   "true": 0
+  },
+  "plus-as-times": {
+   "proposed": 77,
+   "true": 0
+  },
+  "regroup": {
+   "proposed": 28,
+   "true": 28
+  },
+  "swap": {
+   "proposed": 136,
+   "true": 136
+  },
+  "times-as-plus": {
+   "proposed": 83,
+   "true": 0
+  },
+  "times-one": {
+   "proposed": 10,
+   "true": 10
+  }
+ },
+ "all-twos": {
+  "false_accepted": 79,
+  "false_total": 411,
+  "false_accept_rate": 0.1922,
+  "true_accepted": 189,
+  "mean_tests_to_kill": 1.0,
+  "accepted_true_with_same_shape": 133,
+  "witnesses": [
+   {
+    "move": "double",
+    "law": "a = (a+a)",
+    "env": {
+     "a": 2,
+     "b": 2,
+     "c": 2
+    },
+    "counts": [
+     2,
+     4
+    ]
+   },
+   {
+    "move": "double",
+    "law": "b = (b+b)",
+    "env": {
+     "a": 2,
+     "b": 2,
+     "c": 2
+    },
+    "counts": [
+     2,
+     4
+    ]
+   },
+   {
+    "ACCEPTED_FALSE": "((b+(a*b))*((c*b)+(a*b))) = ((b+(a*b))*((c+b)+(a*b)))",
+    "move": "times-as-plus"
+   },
+   {
+    "ACCEPTED_FALSE": "((b*(c*1))+1) = ((b+(c*1))+1)",
+    "move": "times-as-plus"
+   },
+   {
+    "ACCEPTED_FALSE": "((b*a)*((a+1)+1)) = ((b+a)*((a+1)+1))",
+    "move": "times-as-plus"
+   },
+   {
+    "ACCEPTED_FALSE": "(((c+c)+(b*b))*((1+a)*a)) = (((c+c)+(b+b))*((1+a)*a))",
+    "move": "times-as-plus"
+   }
+  ]
+ },
+ "small": {
+  "false_accepted": 0,
+  "false_total": 411,
+  "false_accept_rate": 0.0,
+  "true_accepted": 189,
+  "mean_tests_to_kill": 1.05,
+  "accepted_true_with_same_shape": 131,
+  "witnesses": [
+   {
+    "move": "double",
+    "law": "a = (a+a)",
+    "env": {
+     "a": 3,
+     "b": 2,
+     "c": 2
+    },
+    "counts": [
+     3,
+     6
+    ]
+   },
+   {
+    "move": "double",
+    "law": "b = (b+b)",
+    "env": {
+     "a": 1,
+     "b": 1,
+     "c": 3
+    },
+    "counts": [
+     1,
+     2
+    ]
+   },
+   {
+    "move": "times-as-plus",
+    "law": "((b+(a*b))*((c*b)+(a*b))) = ((b+(a*b))*((c+b)+(a*b)))",
+    "env": {
+     "a": 3,
+     "b": 3,
+     "c": 2
+    },
+    "counts": [
+     180,
+     168
+    ]
+   }
+  ]
+ },
+ "wide": {
+  "false_accepted": 0,
+  "false_total": 411,
+  "false_accept_rate": 0.0,
+  "true_accepted": 189,
+  "mean_tests_to_kill": 1.01,
+  "accepted_true_with_same_shape": 131,
+  "witnesses": [
+   {
+    "move": "double",
+    "law": "a = (a+a)",
+    "env": {
+     "a": 1,
+     "b": 9,
+     "c": 6
+    },
+    "counts": [
+     1,
+     2
+    ]
+   },
+   {
+    "move": "double",
+    "law": "b = (b+b)",
+    "env": {
+     "a": 3,
+     "b": 6,
+     "c": 7
+    },
+    "counts": [
+     6,
+     12
+    ]
+   },
+   {
+    "move": "times-as-plus",
+    "law": "((b+(a*b))*((c*b)+(a*b))) = ((b+(a*b))*((c+b)+(a*b)))",
+    "env": {
+     "a": 3,
+     "b": 1,
+     "c": 2
+    },
+    "counts": [
+     20,
+     24
+    ]
+   }
+  ]
+ },
+ "adaptive": {
+  "false_accepted": 0,
+  "false_total": 411,
+  "false_accept_rate": 0.0,
+  "true_accepted": 189,
+  "mean_tests_to_kill": 1.08,
+  "accepted_true_with_same_shape": 132,
+  "witnesses": [
+   {
+    "move": "double",
+    "law": "a = (a+a)",
+    "env": {
+     "a": 3,
+     "b": 3,
+     "c": 2
+    },
+    "counts": [
+     3,
+     6
+    ]
+   },
+   {
+    "move": "double",
+    "law": "b = (b+b)",
+    "env": {
+     "a": 2,
+     "b": 2,
+     "c": 3
+    },
+    "counts": [
+     2,
+     4
+    ]
+   },
+   {
+    "move": "times-as-plus",
+    "law": "((b+(a*b))*((c*b)+(a*b))) = ((b+(a*b))*((c+b)+(a*b)))",
+    "env": {
+     "a": 2,
+     "b": 3,
+     "c": 2
+    },
+    "counts": [
+     108,
+     99
+    ]
+   }
+  ]
+ }
+}

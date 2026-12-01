@@ -1,0 +1,538 @@
+{
+ "env": 120,
+ "env_receipts": 120,
+ "meaning_structures": {
+  "POLY 5": 1686,
+  "POLY 4": 672,
+  "POLY 2": 128,
+  "POLY 1": 83,
+  "POLY 3": 58,
+  "POLY 7": 42,
+  "POLY 8": 39,
+  "POLY 6": 39
+ },
+ "report": {
+  "#+#*k+#*k^2+#*k^3+#*k^4+#*k^5 | POLY 5": {
+   "n": 1686,
+   "kind": "poly",
+   "result": "stored",
+   "L": 60,
+   "terms": 17,
+   "V": 5,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4 | POLY 4": {
+   "n": 672,
+   "kind": "poly",
+   "result": "stored",
+   "L": 60,
+   "terms": 13,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2 | POLY 2": {
+   "n": 128,
+   "kind": "poly",
+   "result": "stored",
+   "L": 6,
+   "terms": 6,
+   "V": 3,
+   "shape": "default"
+  },
+  "#+#*k | POLY 1": {
+   "n": 83,
+   "kind": "poly",
+   "result": "stored",
+   "L": 2,
+   "terms": 3,
+   "V": 2,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3 | POLY 3": {
+   "n": 58,
+   "kind": "poly",
+   "result": "stored",
+   "L": 12,
+   "terms": 9,
+   "V": 3,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 | POLY 7": {
+   "n": 42,
+   "kind": "poly",
+   "result": "stored",
+   "L": 840,
+   "terms": 27,
+   "V": 7,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7+#*k^8 | POLY 8": {
+   "n": 39,
+   "kind": "poly",
+   "result": "stored",
+   "L": 2520,
+   "terms": 33,
+   "V": 8,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 | POLY 6": {
+   "n": 39,
+   "kind": "poly",
+   "result": "stored",
+   "L": 420,
+   "terms": 22,
+   "V": 6,
+   "shape": "default"
+  }
+ },
+ "stuck_degree68": 10,
+ "stuck_verified": 10,
+ "unseen": 40,
+ "unseen_verified": 40,
+ "unseen_paths": [
+  "structure #*k*k+#",
+  "structure #*k+#",
+  "structure #+#*k+#*k^2+#*k^3",
+  "structure (k+#)*(k+#)",
+  "structure (k+#)*(k+#)*(k+#)"
+ ],
+ "false": 0,
+ "rows_stuck": [
+  {
+   "name": "degree 6-8: k*(k+1)*(k+1)*(k+1)*(k+3)*(k+3)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*k*(k+1)*(k+1)*(k+2)*(k+3)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*k*k*k*k*(k+1)*(k+1)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7+#*k^8"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*(k+1)*(k+2)*(k+2)*(k+2)*(k+2)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*k*k*(k+2)*(k+3)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*k*k*(k+1)*(k+1)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*k*(k+1)*(k+2)*(k+2)*(k+3)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*k*k*(k+1)*(k+1)*(k+2)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*(k+1)*(k+1)*(k+3)*(k+3)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6"
+   ],
+   "true": true
+  },
+  {
+   "name": "degree 6-8: k*(k+1)*(k+1)*(k+1)*(k+3)*(k+3)*(k+3)*(k+3)",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7+#*k^8"
+   ],
+   "true": true
+  }
+ ],
+ "rows_unseen": [
+  {
+   "name": "unseen 1411",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1412",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1413",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1414",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1415",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1416",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1417",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1418",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1419",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1420",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1421",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1422",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1423",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1424",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1425",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1426",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1427",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1428",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1429",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1430",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1431",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1432",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1433",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1434",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1435",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1436",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1437",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1438",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1439",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1440",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1441",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1442",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1443",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1444",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1445",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1446",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k*k+#"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1447",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1448",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1449",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure (k+#)*(k+#)"
+   ],
+   "true": true
+  },
+  {
+   "name": "unseen 1450",
+   "status": "VERIFIED",
+   "paths": [
+    "structure #+#*k+#*k^2+#*k^3",
+    "structure #*k+#"
+   ],
+   "true": true
+  }
+ ],
+ "PASS": true
+}

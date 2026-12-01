@@ -1,0 +1,74 @@
+{
+ "rect2": {
+  "world": "rect2",
+  "tasks": 300,
+  "mean_cost": 8.37,
+  "read_everything": 8.33,
+  "wrong": 0,
+  "false_verified": 0,
+  "likely_statements": 405,
+  "worst_gap": 0.05499999999999994,
+  "calibration": {
+   "0-0.5": {
+    "n": 127,
+    "stated": 0.166,
+    "actual": 0.142
+   },
+   "0.5-0.75": {
+    "n": 105,
+    "stated": 0.663,
+    "actual": 0.638
+   },
+   "0.75-0.9": {
+    "n": 60,
+    "stated": 0.822,
+    "actual": 0.767
+   },
+   "0.9-1.01": {
+    "n": 113,
+    "stated": 0.961,
+    "actual": 0.973
+   }
+  },
+  "naive_false": 164,
+  "reader_error_rate": 0.0,
+  "PASS": false,
+  "seconds": 6
+ },
+ "stair": {
+  "world": "stair",
+  "tasks": 300,
+  "mean_cost": 7.48,
+  "read_everything": 7.51,
+  "wrong": 0,
+  "false_verified": 0,
+  "likely_statements": 356,
+  "worst_gap": 0.053,
+  "calibration": {
+   "0-0.5": {
+    "n": 112,
+    "stated": 0.089,
+    "actual": 0.036
+   },
+   "0.5-0.75": {
+    "n": 54,
+    "stated": 0.676,
+    "actual": 0.685
+   },
+   "0.75-0.9": {
+    "n": 75,
+    "stated": 0.815,
+    "actual": 0.853
+   },
+   "0.9-1.01": {
+    "n": 115,
+    "stated": 0.971,
+    "actual": 0.948
+   }
+  },
+  "naive_false": 142,
+  "reader_error_rate": 0.0,
+  "PASS": true,
+  "seconds": 6
+ }
+}

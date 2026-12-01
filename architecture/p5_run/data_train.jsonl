@@ -1,0 +1,1200 @@
+{"id": 211, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 212, "c": 6, "expr": ["INV_ADD", "SQUARE", "SQUARE", "+", "n", "2", "INV_ADD", "SQUARE", "+", "4", "INV_ADD", "SQUARE", "n", "n", "n"], "size": 15, "lookups": 97164}
+{"id": 213, "c": 3, "expr": ["*", "n", "+", "2", "+", "9", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 214, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 215, "c": 3, "expr": ["+", "*", "3", "SQUARE", "n", "*", "n", "+", "2", "SQUARE", "+", "n", "9"], "size": 13, "lookups": 48612}
+{"id": 216, "c": 3, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "7"], "size": 10, "lookups": 48612}
+{"id": 217, "c": 1, "expr": ["*", "n", "+", "4", "*", "n", "6"], "size": 7, "lookups": 60}
+{"id": 218, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 219, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "4", "+", "n", "*", "3", "SQUARE", "n"], "size": 15, "lookups": 64796}
+{"id": 220, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 221, "c": 3, "expr": ["*", "+", "n", "n", "+", "7", "*", "n", "+", "n", "+", "n", "3"], "size": 13, "lookups": 48612}
+{"id": 222, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 223, "c": 3, "expr": ["+", "n", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 224, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 225, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "5", "*", "n", "+", "n", "3", "SQUARE", "5"], "size": 11, "lookups": 64796}
+{"id": 226, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "3", "*", "n", "INV_ADD", "SQUARE", "+", "n", "8", "n"], "size": 15, "lookups": 97164}
+{"id": 227, "c": 2, "expr": ["*", "n", "*", "3", "+", "n", "5"], "size": 7, "lookups": 60}
+{"id": 228, "c": 3, "expr": ["+", "*", "3", "*", "5", "SQUARE", "n", "*", "n", "*", "4", "+", "5", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 229, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 230, "c": 1, "expr": ["*", "3", "+", "n", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 231, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "2", "+", "4", "*", "n", "6"], "size": 16, "lookups": 64796}
+{"id": 232, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 233, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 234, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 235, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 236, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "*", "2", "+", "8", "*", "n", "6"], "size": 15, "lookups": 64796}
+{"id": 237, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 238, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 239, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 240, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 241, "c": 3, "expr": ["+", "*", "n", "*", "5", "7", "*", "4", "*", "SQUARE", "n", "+", "n", "3"], "size": 14, "lookups": 48612}
+{"id": 242, "c": 3, "expr": ["+", "+", "n", "*", "n", "SQUARE", "n", "*", "n", "SQUARE", "+", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 243, "c": 4, "expr": ["*", "n", "+", "8", "*", "n", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 64796}
+{"id": 244, "c": 4, "expr": ["+", "*", "n", "*", "4", "7", "SQUARE", "*", "n", "+", "n", "3"], "size": 12, "lookups": 64796}
+{"id": 245, "c": 6, "expr": ["*", "n", "+", "7", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 97164}
+{"id": 246, "c": 3, "expr": ["+", "*", "n", "+", "4", "9", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 14, "lookups": 48612}
+{"id": 247, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 248, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 249, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 250, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 251, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 252, "c": 2, "expr": ["+", "*", "n", "SQUARE", "+", "n", "6", "*", "n", "+", "3", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 32428}
+{"id": 253, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 254, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 255, "c": 2, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "5", "SQUARE", "+", "n", "3"], "size": 13, "lookups": 32428}
+{"id": 256, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "SQUARE", "5"], "size": 11, "lookups": 97164}
+{"id": 257, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 258, "c": 2, "expr": ["INV_ADD", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "4", "INV_ADD", "SQUARE", "n", "n"], "size": 14, "lookups": 32428}
+{"id": 259, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "+", "n", "6", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 48612}
+{"id": 260, "c": 4, "expr": ["+", "*", "n", "SQUARE", "4", "*", "SQUARE", "n", "+", "4", "SQUARE", "+", "n", "3"], "size": 14, "lookups": 64796}
+{"id": 261, "c": 1, "expr": ["*", "n", "+", "8", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 16244}
+{"id": 262, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "2", "+", "n", "9"], "size": 14, "lookups": 64796}
+{"id": 263, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 264, "c": 4, "expr": ["INV_ADD", "SQUARE", "*", "n", "+", "n", "5", "*", "2", "*", "5", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 64796}
+{"id": 265, "c": 3, "expr": ["*", "n", "+", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "8", "n"], "size": 11, "lookups": 48612}
+{"id": 266, "c": 6, "expr": ["INV_ADD", "*", "n", "*", "2", "SQUARE", "+", "n", "7", "+", "n", "SQUARE", "n"], "size": 13, "lookups": 97164}
+{"id": 267, "c": 6, "expr": ["INV_ADD", "*", "3", "*", "SQUARE", "n", "+", "n", "7", "*", "n", "+", "5", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 268, "c": 3, "expr": ["*", "n", "INV_ADD", "*", "2", "SQUARE", "+", "n", "3", "5"], "size": 10, "lookups": 48612}
+{"id": 269, "c": 1, "expr": ["*", "5", "+", "n", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 270, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "1", "1"], "size": 9, "lookups": 60}
+{"id": 271, "c": 4, "expr": ["+", "*", "n", "*", "2", "9", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "3", "2"], "size": 15, "lookups": 64796}
+{"id": 272, "c": 2, "expr": ["*", "n", "+", "2", "*", "9", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 273, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 274, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 275, "c": 1, "expr": ["*", "n", "+", "n", "8"], "size": 5, "lookups": 60}
+{"id": 276, "c": 2, "expr": ["*", "n", "INV_ADD", "*", "n", "9", "5"], "size": 7, "lookups": 60}
+{"id": 277, "c": 4, "expr": ["INV_ADD", "SQUARE", "INV_ADD", "SQUARE", "+", "n", "2", "n", "SQUARE", "4"], "size": 10, "lookups": 64796}
+{"id": 278, "c": 4, "expr": ["+", "*", "n", "*", "4", "7", "*", "SQUARE", "n", "+", "8", "SQUARE", "+", "n", "3"], "size": 15, "lookups": 64796}
+{"id": 279, "c": 3, "expr": ["+", "*", "n", "+", "6", "SQUARE", "5", "*", "5", "*", "SQUARE", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 280, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "7", "*", "n", "8"], "size": 10, "lookups": 97164}
+{"id": 281, "c": 6, "expr": ["+", "*", "n", "+", "n", "5", "*", "n", "*", "2", "SQUARE", "+", "n", "2"], "size": 14, "lookups": 97164}
+{"id": 282, "c": 12, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "7", "*", "n", "3", "*", "n", "+", "3", "SQUARE", "n"], "size": 15, "lookups": 194268}
+{"id": 283, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 284, "c": 6, "expr": ["INV_ADD", "*", "n", "*", "2", "SQUARE", "+", "n", "8", "+", "n", "*", "5", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 285, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "6", "*", "n", "+", "n", "5", "SQUARE", "6"], "size": 11, "lookups": 64796}
+{"id": 286, "c": 3, "expr": ["*", "n", "+", "8", "SQUARE", "+", "n", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 287, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "8", "*", "n", "+", "6", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 48612}
+{"id": 288, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 289, "c": 2, "expr": ["+", "n", "SQUARE", "*", "n", "+", "n", "2"], "size": 8, "lookups": 60}
+{"id": 290, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "6", "*", "n", "+", "n", "9"], "size": 12, "lookups": 64796}
+{"id": 291, "c": 3, "expr": ["*", "n", "+", "n", "INV_ADD", "SQUARE", "+", "n", "7", "2"], "size": 10, "lookups": 48612}
+{"id": 292, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 293, "c": 1, "expr": ["+", "n", "*", "n", "+", "9", "SQUARE", "+", "n", "2"], "size": 10, "lookups": 16244}
+{"id": 294, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 295, "c": 2, "expr": ["*", "n", "*", "5", "+", "n", "5"], "size": 7, "lookups": 60}
+{"id": 296, "c": 1, "expr": ["+", "n", "*", "SQUARE", "n", "+", "n", "4"], "size": 8, "lookups": 60}
+{"id": 297, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 298, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 299, "c": 2, "expr": ["+", "n", "SQUARE", "*", "n", "3"], "size": 6, "lookups": 60}
+{"id": 300, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 301, "c": 2, "expr": ["*", "n", "INV_ADD", "*", "n", "+", "2", "9", "3"], "size": 9, "lookups": 60}
+{"id": 302, "c": 1, "expr": ["*", "6", "SQUARE", "n"], "size": 4, "lookups": 60}
+{"id": 303, "c": 2, "expr": ["*", "7", "+", "n", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 304, "c": 3, "expr": ["INV_ADD", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "8", "*", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 305, "c": 1, "expr": ["*", "n", "+", "7", "INV_ADD", "SQUARE", "+", "n", "2", "n"], "size": 10, "lookups": 16244}
+{"id": 306, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 307, "c": 1, "expr": ["+", "*", "n", "SQUARE", "5", "*", "+", "n", "6", "INV_ADD", "SQUARE", "n", "n"], "size": 13, "lookups": 16244}
+{"id": 308, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 309, "c": 3, "expr": ["+", "*", "n", "+", "6", "SQUARE", "5", "*", "2", "*", "SQUARE", "n", "+", "n", "9"], "size": 15, "lookups": 48612}
+{"id": 310, "c": 2, "expr": ["*", "n", "+", "3", "*", "n", "7"], "size": 7, "lookups": 60}
+{"id": 311, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 312, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 313, "c": 1, "expr": ["*", "n", "+", "n", "+", "n", "8"], "size": 7, "lookups": 60}
+{"id": 314, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "2", "*", "6", "+", "n", "4"], "size": 16, "lookups": 64796}
+{"id": 315, "c": 2, "expr": ["INV_ADD", "SQUARE", "SQUARE", "+", "n", "1", "+", "n", "1"], "size": 9, "lookups": 60}
+{"id": 316, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 317, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 318, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 319, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 320, "c": 1, "expr": ["*", "n", "+", "3", "*", "n", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 321, "c": 3, "expr": ["*", "n", "+", "n", "+", "SQUARE", "5", "SQUARE", "+", "n", "7"], "size": 11, "lookups": 48612}
+{"id": 322, "c": 3, "expr": ["*", "n", "+", "8", "SQUARE", "+", "n", "3"], "size": 8, "lookups": 60}
+{"id": 323, "c": 2, "expr": ["*", "n", "+", "9", "*", "n", "+", "n", "+", "n", "9"], "size": 11, "lookups": 32428}
+{"id": 324, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 325, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 326, "c": 4, "expr": ["+", "+", "n", "n", "*", "SQUARE", "n", "+", "6", "SQUARE", "+", "n", "3"], "size": 13, "lookups": 64796}
+{"id": 327, "c": 3, "expr": ["+", "*", "n", "+", "4", "SQUARE", "n", "*", "n", "SQUARE", "+", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 328, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 329, "c": 6, "expr": ["+", "*", "5", "INV_ADD", "SQUARE", "n", "n", "*", "n", "SQUARE", "+", "n", "+", "n", "4"], "size": 15, "lookups": 97164}
+{"id": 330, "c": 1, "expr": ["*", "n", "+", "7", "*", "n", "4"], "size": 7, "lookups": 60}
+{"id": 331, "c": 3, "expr": ["*", "+", "n", "4", "+", "n", "*", "2", "SQUARE", "n"], "size": 10, "lookups": 48612}
+{"id": 332, "c": 1, "expr": ["*", "n", "*", "5", "+", "n", "2"], "size": 7, "lookups": 60}
+{"id": 333, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 334, "c": 3, "expr": ["INV_ADD", "*", "SQUARE", "n", "+", "n", "*", "2", "6", "n"], "size": 10, "lookups": 48612}
+{"id": 335, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 336, "c": 2, "expr": ["*", "n", "*", "+", "n", "2", "SQUARE", "+", "n", "1"], "size": 10, "lookups": 32428}
+{"id": 337, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 338, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 339, "c": 12, "expr": ["*", "+", "n", "SQUARE", "n", "+", "2", "*", "n", "+", "7", "*", "n", "3"], "size": 14, "lookups": 194268}
+{"id": 340, "c": 2, "expr": ["*", "n", "*", "3", "+", "n", "3"], "size": 7, "lookups": 60}
+{"id": 341, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "n", "+", "6", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 97164}
+{"id": 342, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 343, "c": 4, "expr": ["INV_ADD", "*", "SQUARE", "+", "n", "5", "+", "n", "SQUARE", "n", "*", "n", "+", "3", "SQUARE", "n"], "size": 16, "lookups": 64796}
+{"id": 344, "c": 1, "expr": ["*", "n", "*", "2", "+", "n", "7"], "size": 7, "lookups": 60}
+{"id": 345, "c": 3, "expr": ["+", "*", "n", "+", "n", "5", "*", "n", "*", "2", "SQUARE", "+", "n", "2"], "size": 14, "lookups": 48612}
+{"id": 346, "c": 3, "expr": ["+", "*", "n", "*", "2", "7", "*", "n", "SQUARE", "+", "n", "+", "n", "3"], "size": 14, "lookups": 48612}
+{"id": 347, "c": 2, "expr": ["*", "n", "+", "4", "+", "9", "*", "n", "7"], "size": 9, "lookups": 60}
+{"id": 348, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 349, "c": 1, "expr": ["*", "2", "SQUARE", "n"], "size": 4, "lookups": 60}
+{"id": 350, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "9", "INV_ADD", "SQUARE", "+", "n", "3", "n"], "size": 13, "lookups": 64796}
+{"id": 351, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 352, "c": 4, "expr": ["*", "+", "n", "5", "*", "n", "+", "n", "+", "6", "SQUARE", "n"], "size": 12, "lookups": 64796}
+{"id": 353, "c": 2, "expr": ["*", "n", "INV_ADD", "*", "n", "9", "3"], "size": 7, "lookups": 60}
+{"id": 354, "c": 1, "expr": ["*", "n", "+", "9", "*", "n", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 355, "c": 3, "expr": ["INV_ADD", "*", "SQUARE", "n", "+", "n", "6", "n"], "size": 8, "lookups": 60}
+{"id": 356, "c": 1, "expr": ["*", "n", "+", "3", "+", "SQUARE", "4", "SQUARE", "+", "n", "3"], "size": 11, "lookups": 16244}
+{"id": 357, "c": 3, "expr": ["*", "n", "+", "7", "+", "SQUARE", "4", "SQUARE", "+", "n", "9"], "size": 11, "lookups": 48612}
+{"id": 358, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "+", "4", "9"], "size": 10, "lookups": 48612}
+{"id": 359, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 360, "c": 3, "expr": ["*", "+", "n", "n", "+", "5", "+", "9", "SQUARE", "+", "n", "3"], "size": 12, "lookups": 48612}
+{"id": 361, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "9", "INV_ADD", "SQUARE", "+", "n", "5", "n"], "size": 13, "lookups": 64796}
+{"id": 362, "c": 3, "expr": ["+", "*", "3", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "1"], "size": 13, "lookups": 48612}
+{"id": 363, "c": 2, "expr": ["*", "+", "n", "SQUARE", "n", "+", "7", "*", "n", "+", "n", "5"], "size": 12, "lookups": 32428}
+{"id": 364, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 365, "c": 3, "expr": ["+", "*", "n", "+", "6", "SQUARE", "5", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 366, "c": 3, "expr": ["*", "+", "n", "n", "+", "n", "+", "7", "SQUARE", "+", "n", "4"], "size": 12, "lookups": 48612}
+{"id": 367, "c": 2, "expr": ["INV_ADD", "*", "7", "SQUARE", "n", "n"], "size": 6, "lookups": 60}
+{"id": 368, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 369, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 370, "c": 1, "expr": ["*", "n", "+", "9", "*", "n", "4"], "size": 7, "lookups": 60}
+{"id": 371, "c": 6, "expr": ["INV_ADD", "*", "n", "*", "2", "SQUARE", "+", "n", "4", "+", "n", "SQUARE", "n"], "size": 13, "lookups": 97164}
+{"id": 372, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 373, "c": 1, "expr": ["*", "n", "+", "9", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 16244}
+{"id": 374, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "n", "+", "1", "SQUARE", "n", "1"], "size": 9, "lookups": 60}
+{"id": 375, "c": 3, "expr": ["+", "*", "n", "+", "8", "9", "*", "SQUARE", "n", "+", "9", "*", "n", "4"], "size": 14, "lookups": 48612}
+{"id": 376, "c": 3, "expr": ["+", "n", "*", "n", "+", "n", "SQUARE", "+", "n", "4"], "size": 10, "lookups": 48612}
+{"id": 377, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 378, "c": 2, "expr": ["+", "n", "*", "SQUARE", "n", "+", "2", "9"], "size": 8, "lookups": 60}
+{"id": 379, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 380, "c": 3, "expr": ["*", "n", "+", "3", "INV_ADD", "SQUARE", "+", "n", "6", "SQUARE", "5"], "size": 11, "lookups": 48612}
+{"id": 381, "c": 2, "expr": ["INV_ADD", "*", "SQUARE", "n", "+", "n", "+", "n", "9", "n"], "size": 10, "lookups": 32428}
+{"id": 382, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "7", "*", "n", "+", "n", "5", "SQUARE", "7"], "size": 11, "lookups": 64796}
+{"id": 383, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 384, "c": 1, "expr": ["+", "n", "*", "n", "*", "4", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 385, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 386, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 387, "c": 6, "expr": ["+", "+", "n", "SQUARE", "*", "n", "3", "*", "n", "*", "2", "SQUARE", "+", "n", "6"], "size": 15, "lookups": 97164}
+{"id": 388, "c": 2, "expr": ["+", "*", "n", "+", "2", "9", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 14, "lookups": 32428}
+{"id": 389, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 390, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 391, "c": 6, "expr": ["+", "*", "SQUARE", "n", "+", "n", "9", "*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "2"], "size": 15, "lookups": 97164}
+{"id": 392, "c": 3, "expr": ["+", "n", "*", "n", "*", "2", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 393, "c": 3, "expr": ["*", "n", "+", "n", "+", "7", "SQUARE", "+", "n", "4"], "size": 10, "lookups": 48612}
+{"id": 394, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 395, "c": 2, "expr": ["*", "n", "+", "5", "*", "7", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 396, "c": 1, "expr": ["*", "n", "*", "2", "+", "n", "6"], "size": 7, "lookups": 60}
+{"id": 397, "c": 36, "expr": ["*", "*", "n", "+", "n", "2", "INV_ADD", "SQUARE", "+", "8", "*", "n", "3", "SQUARE", "5"], "size": 15, "lookups": 582684}
+{"id": 398, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "2", "*", "6", "+", "n", "2"], "size": 16, "lookups": 64796}
+{"id": 399, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 400, "c": 6, "expr": ["+", "+", "n", "SQUARE", "*", "n", "5", "*", "SQUARE", "n", "+", "2", "*", "n", "8"], "size": 15, "lookups": 97164}
+{"id": 401, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 402, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 403, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "5", "*", "SQUARE", "4", "+", "n", "SQUARE", "n"], "size": 14, "lookups": 64796}
+{"id": 404, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 405, "c": 3, "expr": ["*", "n", "*", "5", "+", "5", "*", "n", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 406, "c": 2, "expr": ["+", "n", "*", "7", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 407, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "2", "*", "n", "+", "n", "5"], "size": 12, "lookups": 64796}
+{"id": 408, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 409, "c": 3, "expr": ["+", "n", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "6"], "size": 11, "lookups": 48612}
+{"id": 410, "c": 2, "expr": ["*", "n", "+", "3", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 32428}
+{"id": 411, "c": 2, "expr": ["*", "n", "+", "9", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 412, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 413, "c": 6, "expr": ["+", "*", "n", "+", "n", "7", "*", "n", "SQUARE", "+", "n", "+", "n", "8"], "size": 14, "lookups": 97164}
+{"id": 414, "c": 2, "expr": ["+", "*", "n", "*", "3", "7", "*", "SQUARE", "n", "+", "n", "+", "n", "7"], "size": 14, "lookups": 32428}
+{"id": 415, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 416, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 417, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 418, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 419, "c": 1, "expr": ["*", "n", "INV_ADD", "*", "2", "SQUARE", "+", "n", "1", "n"], "size": 10, "lookups": 16244}
+{"id": 420, "c": 1, "expr": ["*", "n", "+", "n", "+", "9", "SQUARE", "+", "n", "1"], "size": 10, "lookups": 16244}
+{"id": 421, "c": 3, "expr": ["+", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "8", "n"], "size": 10, "lookups": 48612}
+{"id": 422, "c": 3, "expr": ["INV_ADD", "*", "n", "*", "5", "SQUARE", "+", "n", "2", "+", "n", "*", "8", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 423, "c": 3, "expr": ["+", "n", "*", "SQUARE", "n", "+", "n", "+", "n", "9"], "size": 10, "lookups": 48612}
+{"id": 424, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 425, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 426, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "+", "6", "SQUARE", "5"], "size": 13, "lookups": 97164}
+{"id": 427, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 428, "c": 3, "expr": ["*", "n", "+", "6", "INV_ADD", "SQUARE", "+", "n", "9", "SQUARE", "7"], "size": 11, "lookups": 48612}
+{"id": 429, "c": 2, "expr": ["*", "n", "+", "7", "*", "n", "3"], "size": 7, "lookups": 60}
+{"id": 430, "c": 6, "expr": ["+", "*", "n", "INV_ADD", "SQUARE", "7", "n", "*", "n", "SQUARE", "+", "n", "+", "n", "4"], "size": 15, "lookups": 97164}
+{"id": 431, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "8", "SQUARE", "+", "n", "4"], "size": 13, "lookups": 64796}
+{"id": 432, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 433, "c": 4, "expr": ["+", "*", "n", "4", "*", "SQUARE", "n", "+", "4", "SQUARE", "+", "n", "3"], "size": 13, "lookups": 64796}
+{"id": 434, "c": 2, "expr": ["*", "n", "INV_ADD", "*", "n", "+", "2", "9", "5"], "size": 9, "lookups": 60}
+{"id": 435, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 436, "c": 2, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "n", "+", "4", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 32428}
+{"id": 437, "c": 6, "expr": ["+", "*", "n", "+", "n", "4", "*", "n", "SQUARE", "+", "n", "+", "n", "5"], "size": 14, "lookups": 97164}
+{"id": 438, "c": 1, "expr": ["*", "n", "+", "n", "3"], "size": 5, "lookups": 60}
+{"id": 439, "c": 4, "expr": ["*", "SQUARE", "n", "+", "4", "SQUARE", "+", "n", "1"], "size": 9, "lookups": 60}
+{"id": 440, "c": 4, "expr": ["+", "+", "n", "n", "*", "SQUARE", "n", "+", "6", "SQUARE", "+", "n", "1"], "size": 13, "lookups": 64796}
+{"id": 441, "c": 1, "expr": ["*", "n", "+", "n", "+", "n", "9"], "size": 7, "lookups": 60}
+{"id": 442, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 443, "c": 4, "expr": ["+", "*", "n", "SQUARE", "4", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "5", "4"], "size": 14, "lookups": 64796}
+{"id": 444, "c": 2, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "n", "+", "6", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 32428}
+{"id": 445, "c": 2, "expr": ["*", "n", "+", "n", "9"], "size": 5, "lookups": 60}
+{"id": 446, "c": 4, "expr": ["+", "*", "n", "*", "4", "5", "SQUARE", "*", "n", "+", "n", "5"], "size": 12, "lookups": 64796}
+{"id": 447, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 448, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 449, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 450, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 451, "c": 4, "expr": ["+", "*", "n", "8", "INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "1", "1"], "size": 13, "lookups": 64796}
+{"id": 452, "c": 1, "expr": ["*", "n", "SQUARE", "+", "n", "2"], "size": 6, "lookups": 60}
+{"id": 453, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 454, "c": 1, "expr": ["INV_ADD", "*", "2", "SQUARE", "n", "n"], "size": 6, "lookups": 60}
+{"id": 455, "c": 3, "expr": ["*", "n", "+", "8", "*", "n", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 456, "c": 2, "expr": ["+", "*", "n", "+", "n", "9", "*", "n", "*", "2", "SQUARE", "+", "n", "1"], "size": 14, "lookups": 32428}
+{"id": 457, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 458, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 459, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 460, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 461, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "n", "+", "2", "SQUARE", "n", "4"], "size": 9, "lookups": 60}
+{"id": 462, "c": 2, "expr": ["+", "n", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 10, "lookups": 32428}
+{"id": 463, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 464, "c": 3, "expr": ["*", "+", "n", "SQUARE", "n", "+", "2", "*", "n", "4"], "size": 10, "lookups": 48612}
+{"id": 465, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 466, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 467, "c": 2, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 10, "lookups": 32428}
+{"id": 468, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 469, "c": 1, "expr": ["*", "n", "+", "6", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 470, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 471, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "+", "2", "*", "6", "+", "n", "4"], "size": 15, "lookups": 64796}
+{"id": 472, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "8", "*", "9", "+", "n", "1"], "size": 14, "lookups": 97164}
+{"id": 473, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 474, "c": 1, "expr": ["*", "n", "SQUARE", "+", "n", "1"], "size": 6, "lookups": 60}
+{"id": 475, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 476, "c": 1, "expr": ["*", "n", "+", "n", "*", "4", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 477, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 478, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "5", "*", "n", "+", "n", "3", "+", "SQUARE", "5", "*", "n", "4"], "size": 15, "lookups": 64796}
+{"id": 479, "c": 2, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "n", "+", "8", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 32428}
+{"id": 480, "c": 3, "expr": ["INV_ADD", "*", "n", "*", "2", "SQUARE", "+", "n", "7", "+", "n", "*", "7", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 481, "c": 2, "expr": ["*", "n", "+", "3", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 482, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 483, "c": 1, "expr": ["*", "n", "INV_ADD", "*", "n", "3", "2"], "size": 7, "lookups": 60}
+{"id": 484, "c": 3, "expr": ["+", "*", "n", "*", "4", "5", "*", "n", "SQUARE", "+", "n", "+", "n", "3"], "size": 14, "lookups": 48612}
+{"id": 485, "c": 6, "expr": ["*", "+", "n", "+", "2", "9", "INV_ADD", "*", "2", "SQUARE", "n", "n"], "size": 12, "lookups": 97164}
+{"id": 486, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 487, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 488, "c": 6, "expr": ["+", "*", "n", "+", "n", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "7", "6"], "size": 15, "lookups": 97164}
+{"id": 489, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 490, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 491, "c": 6, "expr": ["+", "+", "n", "SQUARE", "*", "n", "3", "*", "n", "*", "4", "+", "7", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 492, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 493, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 494, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 495, "c": 1, "expr": ["+", "n", "*", "3", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 496, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "3", "*", "8", "+", "n", "2"], "size": 12, "lookups": 97164}
+{"id": 497, "c": 2, "expr": ["*", "3", "+", "n", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 498, "c": 1, "expr": ["*", "n", "+", "7", "*", "n", "3"], "size": 7, "lookups": 60}
+{"id": 499, "c": 2, "expr": ["+", "n", "*", "n", "*", "7", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 500, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 501, "c": 6, "expr": ["*", "n", "*", "+", "n", "7", "+", "n", "+", "n", "7"], "size": 11, "lookups": 97164}
+{"id": 502, "c": 6, "expr": ["INV_ADD", "*", "n", "SQUARE", "*", "2", "+", "n", "8", "*", "7", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 97164}
+{"id": 503, "c": 6, "expr": ["*", "+", "n", "+", "4", "9", "*", "n", "+", "n", "+", "n", "+", "4", "9"], "size": 15, "lookups": 97164}
+{"id": 504, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 505, "c": 3, "expr": ["INV_ADD", "*", "n", "*", "2", "SQUARE", "+", "n", "8", "+", "n", "*", "5", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 506, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 507, "c": 4, "expr": ["+", "*", "n", "*", "4", "7", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "5", "8"], "size": 15, "lookups": 64796}
+{"id": 508, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 509, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 510, "c": 1, "expr": ["*", "n", "+", "n", "6"], "size": 5, "lookups": 60}
+{"id": 511, "c": 1, "expr": ["+", "n", "*", "5", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 512, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 513, "c": 1, "expr": ["*", "n", "+", "5", "*", "n", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 514, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 515, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "1", "*", "n", "+", "5", "*", "n", "3"], "size": 14, "lookups": 97164}
+{"id": 516, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 517, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 518, "c": 3, "expr": ["*", "n", "+", "4", "INV_ADD", "SQUARE", "+", "n", "5", "n"], "size": 10, "lookups": 48612}
+{"id": 519, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 520, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 521, "c": 2, "expr": ["+", "*", "n", "SQUARE", "+", "n", "6", "*", "n", "+", "5", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 32428}
+{"id": 522, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 523, "c": 1, "expr": ["*", "n", "+", "4", "SQUARE", "+", "n", "2"], "size": 8, "lookups": 60}
+{"id": 524, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 525, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 526, "c": 2, "expr": ["*", "n", "+", "2", "*", "5", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 527, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "*", "4", "7"], "size": 10, "lookups": 48612}
+{"id": 528, "c": 2, "expr": ["+", "n", "*", "n", "*", "9", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 529, "c": 4, "expr": ["+", "*", "n", "*", "3", "8", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "5", "8"], "size": 15, "lookups": 64796}
+{"id": 530, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 531, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 532, "c": 1, "expr": ["*", "n", "+", "3", "*", "5", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 533, "c": 3, "expr": ["+", "+", "n", "*", "n", "SQUARE", "6", "*", "n", "*", "2", "SQUARE", "+", "n", "6"], "size": 15, "lookups": 48612}
+{"id": 534, "c": 1, "expr": ["*", "n", "+", "SQUARE", "4", "*", "n", "5"], "size": 8, "lookups": 60}
+{"id": 535, "c": 3, "expr": ["+", "*", "6", "SQUARE", "n", "*", "n", "+", "2", "SQUARE", "+", "n", "9"], "size": 13, "lookups": 48612}
+{"id": 536, "c": 2, "expr": ["*", "+", "n", "3", "*", "n", "+", "n", "SQUARE", "+", "n", "2"], "size": 12, "lookups": 32428}
+{"id": 537, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 538, "c": 3, "expr": ["*", "n", "*", "2", "+", "2", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 539, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 540, "c": 1, "expr": ["*", "n", "INV_ADD", "*", "n", "4", "2"], "size": 7, "lookups": 60}
+{"id": 541, "c": 4, "expr": ["*", "SQUARE", "n", "+", "4", "SQUARE", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 542, "c": 3, "expr": ["+", "*", "n", "+", "n", "7", "*", "n", "SQUARE", "+", "n", "+", "n", "2"], "size": 14, "lookups": 48612}
+{"id": 543, "c": 1, "expr": ["*", "n", "+", "7", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 544, "c": 3, "expr": ["*", "n", "*", "+", "n", "2", "+", "n", "+", "n", "5"], "size": 11, "lookups": 48612}
+{"id": 545, "c": 2, "expr": ["*", "n", "+", "2", "*", "5", "+", "n", "5"], "size": 9, "lookups": 60}
+{"id": 546, "c": 3, "expr": ["*", "n", "+", "*", "4", "8", "*", "n", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 547, "c": 2, "expr": ["+", "n", "*", "SQUARE", "n", "+", "n", "+", "n", "7"], "size": 10, "lookups": 32428}
+{"id": 548, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 549, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 550, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 551, "c": 4, "expr": ["*", "+", "n", "4", "*", "n", "+", "8", "SQUARE", "+", "n", "1"], "size": 12, "lookups": 64796}
+{"id": 552, "c": 6, "expr": ["+", "*", "SQUARE", "n", "+", "n", "5", "*", "n", "+", "3", "SQUARE", "+", "n", "8"], "size": 15, "lookups": 97164}
+{"id": 553, "c": 3, "expr": ["+", "*", "n", "SQUARE", "7", "*", "2", "*", "SQUARE", "n", "+", "n", "9"], "size": 13, "lookups": 48612}
+{"id": 554, "c": 2, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "5"], "size": 10, "lookups": 32428}
+{"id": 555, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 556, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 557, "c": 6, "expr": ["+", "*", "n", "+", "n", "3", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "4"], "size": 15, "lookups": 97164}
+{"id": 558, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 559, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "*", "4", "+", "8", "*", "n", "3"], "size": 15, "lookups": 64796}
+{"id": 560, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "2", "*", "n", "+", "2", "SQUARE", "+", "n", "7"], "size": 15, "lookups": 48612}
+{"id": 561, "c": 6, "expr": ["+", "SQUARE", "*", "n", "5", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "1"], "size": 14, "lookups": 97164}
+{"id": 562, "c": 3, "expr": ["*", "n", "+", "7", "*", "n", "*", "2", "+", "n", "6"], "size": 11, "lookups": 48612}
+{"id": 563, "c": 1, "expr": ["*", "n", "+", "3", "*", "n", "4"], "size": 7, "lookups": 60}
+{"id": 564, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "*", "2", "*", "6", "+", "n", "3"], "size": 15, "lookups": 64796}
+{"id": 565, "c": 3, "expr": ["+", "*", "n", "*", "4", "8", "*", "n", "SQUARE", "+", "n", "+", "n", "3"], "size": 14, "lookups": 48612}
+{"id": 566, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 567, "c": 3, "expr": ["+", "SQUARE", "*", "n", "3", "*", "n", "*", "5", "+", "2", "SQUARE", "n"], "size": 13, "lookups": 48612}
+{"id": 568, "c": 4, "expr": ["+", "INV_ADD", "*", "8", "SQUARE", "n", "4", "SQUARE", "+", "2", "*", "n", "+", "n", "5"], "size": 15, "lookups": 64796}
+{"id": 569, "c": 3, "expr": ["*", "n", "+", "8", "*", "n", "+", "n", "*", "3", "5"], "size": 11, "lookups": 48612}
+{"id": 570, "c": 3, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "+", "n", "4", "*", "n", "+", "n", "8"], "size": 14, "lookups": 48612}
+{"id": 571, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 572, "c": 2, "expr": ["+", "*", "n", "SQUARE", "5", "*", "SQUARE", "n", "+", "n", "+", "n", "7"], "size": 13, "lookups": 32428}
+{"id": 573, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 574, "c": 3, "expr": ["*", "+", "n", "n", "+", "5", "+", "9", "SQUARE", "+", "n", "6"], "size": 12, "lookups": 48612}
+{"id": 575, "c": 3, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "*", "2", "7"], "size": 10, "lookups": 48612}
+{"id": 576, "c": 3, "expr": ["*", "n", "+", "2", "SQUARE", "+", "n", "3"], "size": 8, "lookups": 60}
+{"id": 577, "c": 6, "expr": ["+", "+", "n", "SQUARE", "*", "n", "3", "*", "n", "*", "2", "SQUARE", "+", "n", "9"], "size": 15, "lookups": 97164}
+{"id": 578, "c": 2, "expr": ["*", "n", "+", "6", "*", "7", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 579, "c": 6, "expr": ["+", "*", "n", "+", "7", "SQUARE", "4", "*", "SQUARE", "n", "+", "9", "*", "n", "4"], "size": 15, "lookups": 97164}
+{"id": 580, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 581, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 582, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 583, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 584, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 585, "c": 2, "expr": ["*", "n", "+", "*", "n", "4", "*", "7", "+", "n", "3"], "size": 11, "lookups": 32428}
+{"id": 586, "c": 2, "expr": ["*", "n", "+", "5", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 32428}
+{"id": 587, "c": 6, "expr": ["INV_ADD", "*", "n", "*", "2", "SQUARE", "+", "n", "7", "*", "n", "+", "n", "SQUARE", "5"], "size": 15, "lookups": 97164}
+{"id": 588, "c": 3, "expr": ["*", "n", "*", "+", "n", "7", "+", "n", "8"], "size": 9, "lookups": 60}
+{"id": 589, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 590, "c": 1, "expr": ["+", "*", "3", "SQUARE", "n", "*", "n", "*", "2", "+", "5", "SQUARE", "n"], "size": 13, "lookups": 16244}
+{"id": 591, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 592, "c": 4, "expr": ["+", "*", "n", "SQUARE", "4", "INV_ADD", "SQUARE", "+", "n", "+", "3", "SQUARE", "n", "9"], "size": 14, "lookups": 64796}
+{"id": 593, "c": 3, "expr": ["*", "n", "*", "2", "+", "8", "*", "n", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 594, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 595, "c": 3, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "+", "n", "4", "INV_ADD", "SQUARE", "n", "n"], "size": 13, "lookups": 48612}
+{"id": 596, "c": 4, "expr": ["*", "+", "n", "4", "*", "n", "+", "4", "SQUARE", "+", "n", "1"], "size": 12, "lookups": 64796}
+{"id": 597, "c": 6, "expr": ["*", "*", "n", "+", "n", "5", "+", "n", "+", "n", "+", "4", "SQUARE", "5"], "size": 14, "lookups": 97164}
+{"id": 598, "c": 3, "expr": ["+", "*", "5", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "8", "2"], "size": 13, "lookups": 48612}
+{"id": 599, "c": 3, "expr": ["+", "*", "3", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "4"], "size": 13, "lookups": 48612}
+{"id": 600, "c": 12, "expr": ["*", "*", "n", "+", "n", "7", "+", "4", "*", "n", "+", "5", "*", "n", "3"], "size": 15, "lookups": 194268}
+{"id": 601, "c": 2, "expr": ["*", "n", "+", "4", "*", "5", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 602, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 603, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 604, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 605, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 606, "c": 2, "expr": ["*", "n", "+", "n", "+", "n", "*", "9", "+", "n", "3"], "size": 11, "lookups": 32428}
+{"id": 607, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 608, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 609, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 610, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "7", "*", "n", "*", "7", "+", "n", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 611, "c": 3, "expr": ["*", "n", "+", "5", "INV_ADD", "SQUARE", "+", "n", "9", "SQUARE", "6"], "size": 11, "lookups": 48612}
+{"id": 612, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 613, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "2", "*", "9", "+", "n", "1"], "size": 14, "lookups": 97164}
+{"id": 614, "c": 6, "expr": ["+", "*", "n", "SQUARE", "7", "*", "SQUARE", "n", "+", "n", "+", "n", "9"], "size": 13, "lookups": 97164}
+{"id": 615, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 616, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 617, "c": 3, "expr": ["+", "+", "n", "*", "n", "SQUARE", "5", "*", "SQUARE", "n", "+", "9", "*", "n", "4"], "size": 15, "lookups": 48612}
+{"id": 618, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 619, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "+", "3", "SQUARE", "8"], "size": 11, "lookups": 48612}
+{"id": 620, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "n", "+", "3", "SQUARE", "n", "9"], "size": 9, "lookups": 60}
+{"id": 621, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 622, "c": 3, "expr": ["+", "*", "3", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "4"], "size": 13, "lookups": 48612}
+{"id": 623, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 624, "c": 4, "expr": ["*", "n", "*", "+", "n", "4", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 64796}
+{"id": 625, "c": 1, "expr": ["*", "n", "+", "SQUARE", "n", "*", "5", "+", "n", "4"], "size": 10, "lookups": 16244}
+{"id": 626, "c": 3, "expr": ["*", "n", "+", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "5", "n"], "size": 11, "lookups": 48612}
+{"id": 627, "c": 3, "expr": ["*", "+", "n", "n", "+", "8", "*", "n", "+", "6", "*", "n", "4"], "size": 13, "lookups": 48612}
+{"id": 628, "c": 6, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "+", "n", "7", "*", "n", "+", "n", "2"], "size": 14, "lookups": 97164}
+{"id": 629, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 630, "c": 2, "expr": ["+", "*", "n", "+", "4", "9", "*", "SQUARE", "n", "+", "n", "+", "n", "7"], "size": 14, "lookups": 32428}
+{"id": 631, "c": 2, "expr": ["*", "n", "+", "7", "*", "n", "9"], "size": 7, "lookups": 60}
+{"id": 632, "c": 4, "expr": ["+", "*", "n", "+", "6", "SQUARE", "4", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "5", "6"], "size": 16, "lookups": 64796}
+{"id": 633, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 634, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 635, "c": 12, "expr": ["*", "+", "n", "SQUARE", "n", "*", "+", "n", "2", "+", "5", "*", "n", "3"], "size": 14, "lookups": 194268}
+{"id": 636, "c": 2, "expr": ["+", "+", "n", "SQUARE", "n", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "4"], "size": 14, "lookups": 32428}
+{"id": 637, "c": 2, "expr": ["*", "n", "+", "5", "*", "n", "3"], "size": 7, "lookups": 60}
+{"id": 638, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 639, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 640, "c": 4, "expr": ["+", "*", "n", "*", "4", "5", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "5", "8"], "size": 15, "lookups": 64796}
+{"id": 641, "c": 3, "expr": ["+", "*", "5", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "5", "5"], "size": 13, "lookups": 48612}
+{"id": 642, "c": 1, "expr": ["+", "n", "SQUARE", "n"], "size": 4, "lookups": 60}
+{"id": 643, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 644, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 645, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 646, "c": 3, "expr": ["+", "SQUARE", "*", "n", "3", "*", "n", "+", "8", "SQUARE", "+", "n", "6"], "size": 13, "lookups": 48612}
+{"id": 647, "c": 1, "expr": ["*", "n", "+", "6", "*", "n", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 648, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 649, "c": 4, "expr": ["+", "+", "n", "n", "*", "SQUARE", "n", "+", "2", "SQUARE", "+", "n", "3"], "size": 13, "lookups": 64796}
+{"id": 650, "c": 1, "expr": ["*", "4", "+", "n", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 651, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 652, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 653, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 654, "c": 3, "expr": ["+", "*", "n", "+", "7", "SQUARE", "6", "*", "5", "*", "SQUARE", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 655, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 656, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 657, "c": 6, "expr": ["*", "+", "n", "7", "+", "n", "*", "n", "*", "2", "+", "n", "9"], "size": 13, "lookups": 97164}
+{"id": 658, "c": 2, "expr": ["+", "n", "*", "n", "*", "5", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 659, "c": 1, "expr": ["*", "n", "+", "8", "SQUARE", "+", "n", "1"], "size": 8, "lookups": 60}
+{"id": 660, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "4", "+", "n", "7"], "size": 14, "lookups": 64796}
+{"id": 661, "c": 2, "expr": ["*", "n", "+", "n", "3"], "size": 5, "lookups": 60}
+{"id": 662, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "SQUARE", "4"], "size": 9, "lookups": 60}
+{"id": 663, "c": 3, "expr": ["+", "SQUARE", "*", "n", "3", "*", "n", "+", "5", "SQUARE", "+", "n", "6"], "size": 13, "lookups": 48612}
+{"id": 664, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 665, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 666, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 667, "c": 3, "expr": ["*", "n", "*", "2", "INV_ADD", "SQUARE", "+", "n", "3", "7"], "size": 10, "lookups": 48612}
+{"id": 668, "c": 3, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "+", "n", "6", "+", "n", "SQUARE", "*", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 669, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 670, "c": 18, "expr": ["*", "*", "n", "+", "n", "2", "INV_ADD", "SQUARE", "+", "7", "*", "n", "3", "SQUARE", "4"], "size": 15, "lookups": 291372}
+{"id": 671, "c": 1, "expr": ["*", "n", "+", "9", "*", "n", "6"], "size": 7, "lookups": 60}
+{"id": 672, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "6", "+", "n", "*", "SQUARE", "n", "+", "n", "9"], "size": 15, "lookups": 97164}
+{"id": 673, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "4", "+", "9", "*", "n", "8"], "size": 12, "lookups": 97164}
+{"id": 674, "c": 6, "expr": ["*", "+", "n", "+", "n", "5", "*", "n", "+", "n", "+", "8", "9"], "size": 13, "lookups": 97164}
+{"id": 675, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 676, "c": 6, "expr": ["*", "+", "n", "5", "+", "n", "SQUARE", "+", "n", "n"], "size": 10, "lookups": 97164}
+{"id": 677, "c": 4, "expr": ["*", "n", "+", "4", "*", "n", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 64796}
+{"id": 678, "c": 2, "expr": ["+", "n", "*", "SQUARE", "n", "+", "n", "+", "n", "9"], "size": 10, "lookups": 32428}
+{"id": 679, "c": 3, "expr": ["*", "n", "+", "6", "INV_ADD", "SQUARE", "+", "n", "6", "SQUARE", "5"], "size": 11, "lookups": 48612}
+{"id": 680, "c": 1, "expr": ["*", "6", "+", "n", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 681, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "SQUARE", "5"], "size": 9, "lookups": 60}
+{"id": 682, "c": 12, "expr": ["*", "*", "n", "+", "n", "4", "*", "+", "n", "5", "+", "7", "*", "n", "3"], "size": 15, "lookups": 194268}
+{"id": 683, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 684, "c": 1, "expr": ["*", "n", "+", "8", "INV_ADD", "SQUARE", "+", "n", "2", "n"], "size": 10, "lookups": 16244}
+{"id": 685, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "n", "+", "6", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 48612}
+{"id": 686, "c": 3, "expr": ["+", "*", "n", "SQUARE", "INV_ADD", "n", "1", "*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "n"], "size": 15, "lookups": 48612}
+{"id": 687, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 688, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 689, "c": 2, "expr": ["*", "n", "+", "7", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 690, "c": 4, "expr": ["INV_ADD", "*", "SQUARE", "+", "n", "3", "+", "4", "SQUARE", "n", "SQUARE", "6"], "size": 12, "lookups": 64796}
+{"id": 691, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 692, "c": 4, "expr": ["*", "+", "n", "+", "2", "9", "*", "n", "INV_ADD", "SQUARE", "+", "n", "2", "n"], "size": 14, "lookups": 64796}
+{"id": 693, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 694, "c": 2, "expr": ["*", "n", "+", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "3"], "size": 11, "lookups": 32428}
+{"id": 695, "c": 6, "expr": ["+", "*", "3", "SQUARE", "*", "n", "3", "*", "n", "+", "SQUARE", "7", "*", "8", "SQUARE", "n"], "size": 16, "lookups": 97164}
+{"id": 696, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 697, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 698, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 699, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 700, "c": 3, "expr": ["*", "n", "*", "5", "+", "8", "*", "n", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 701, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 702, "c": 6, "expr": ["*", "n", "*", "+", "n", "5", "+", "n", "+", "n", "5"], "size": 11, "lookups": 97164}
+{"id": 703, "c": 3, "expr": ["*", "n", "*", "+", "n", "5", "+", "n", "+", "n", "5"], "size": 11, "lookups": 48612}
+{"id": 704, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 705, "c": 6, "expr": ["+", "*", "7", "INV_ADD", "SQUARE", "n", "n", "*", "n", "*", "2", "SQUARE", "+", "n", "5"], "size": 15, "lookups": 97164}
+{"id": 706, "c": 1, "expr": ["*", "n", "+", "6", "SQUARE", "+", "n", "2"], "size": 8, "lookups": 60}
+{"id": 707, "c": 1, "expr": ["*", "n", "+", "n", "+", "n", "7"], "size": 7, "lookups": 60}
+{"id": 708, "c": 1, "expr": ["*", "n", "+", "5", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 16244}
+{"id": 709, "c": 6, "expr": ["*", "n", "+", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "7"], "size": 11, "lookups": 97164}
+{"id": 710, "c": 3, "expr": ["+", "*", "SQUARE", "n", "+", "n", "5", "*", "n", "+", "3", "SQUARE", "+", "n", "8"], "size": 15, "lookups": 48612}
+{"id": 711, "c": 3, "expr": ["+", "*", "n", "+", "2", "SQUARE", "n", "*", "3", "*", "SQUARE", "n", "+", "n", "5"], "size": 15, "lookups": 48612}
+{"id": 712, "c": 2, "expr": ["*", "n", "+", "7", "*", "n", "+", "n", "+", "n", "7"], "size": 11, "lookups": 32428}
+{"id": 713, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "2", "*", "n", "+", "n", "3", "4"], "size": 10, "lookups": 64796}
+{"id": 714, "c": 2, "expr": ["INV_ADD", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "4", "+", "n", "SQUARE", "n"], "size": 14, "lookups": 32428}
+{"id": 715, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 716, "c": 2, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "7", "SQUARE", "+", "n", "2"], "size": 13, "lookups": 32428}
+{"id": 717, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "1", "INV_ADD", "SQUARE", "+", "n", "5", "n"], "size": 13, "lookups": 64796}
+{"id": 718, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 719, "c": 3, "expr": ["*", "n", "*", "2", "+", "8", "SQUARE", "+", "n", "6"], "size": 10, "lookups": 48612}
+{"id": 720, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 721, "c": 12, "expr": ["INV_ADD", "*", "n", "*", "5", "SQUARE", "+", "n", "9", "*", "n", "+", "7", "SQUARE", "n"], "size": 15, "lookups": 194268}
+{"id": 722, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 723, "c": 6, "expr": ["+", "+", "n", "*", "7", "SQUARE", "n", "*", "n", "SQUARE", "+", "n", "+", "n", "8"], "size": 15, "lookups": 97164}
+{"id": 724, "c": 3, "expr": ["*", "n", "+", "2", "*", "n", "+", "n", "*", "2", "6"], "size": 11, "lookups": 48612}
+{"id": 725, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 726, "c": 3, "expr": ["*", "n", "+", "5", "SQUARE", "+", "n", "6"], "size": 8, "lookups": 60}
+{"id": 727, "c": 4, "expr": ["*", "+", "n", "3", "*", "n", "+", "8", "*", "n", "+", "n", "7"], "size": 13, "lookups": 64796}
+{"id": 728, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 729, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 730, "c": 3, "expr": ["+", "SQUARE", "*", "n", "3", "*", "n", "+", "8", "SQUARE", "+", "n", "3"], "size": 13, "lookups": 48612}
+{"id": 731, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "5", "*", "n", "*", "SQUARE", "4", "+", "n", "3"], "size": 15, "lookups": 64796}
+{"id": 732, "c": 3, "expr": ["*", "n", "+", "5", "+", "9", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 733, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 734, "c": 3, "expr": ["*", "n", "+", "2", "+", "9", "SQUARE", "+", "n", "9"], "size": 10, "lookups": 48612}
+{"id": 735, "c": 1, "expr": ["+", "n", "*", "n", "*", "5", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 736, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 737, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 738, "c": 4, "expr": ["+", "*", "n", "+", "n", "2", "*", "SQUARE", "n", "+", "9", "SQUARE", "+", "n", "3"], "size": 15, "lookups": 64796}
+{"id": 739, "c": 2, "expr": ["*", "n", "+", "2", "+", "9", "*", "n", "7"], "size": 9, "lookups": 60}
+{"id": 740, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 741, "c": 3, "expr": ["*", "+", "n", "n", "+", "4", "+", "SQUARE", "n", "SQUARE", "+", "n", "3"], "size": 13, "lookups": 48612}
+{"id": 742, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "*", "4", "7"], "size": 10, "lookups": 48612}
+{"id": 743, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 744, "c": 6, "expr": ["+", "*", "n", "+", "n", "SQUARE", "4", "*", "n", "SQUARE", "+", "n", "+", "n", "5"], "size": 15, "lookups": 97164}
+{"id": 745, "c": 3, "expr": ["*", "n", "+", "n", "+", "SQUARE", "4", "SQUARE", "+", "n", "1"], "size": 11, "lookups": 48612}
+{"id": 746, "c": 1, "expr": ["INV_ADD", "*", "5", "SQUARE", "n", "n"], "size": 6, "lookups": 60}
+{"id": 747, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 748, "c": 3, "expr": ["+", "*", "n", "+", "4", "SQUARE", "5", "*", "SQUARE", "n", "+", "6", "*", "n", "4"], "size": 15, "lookups": 48612}
+{"id": 749, "c": 3, "expr": ["+", "SQUARE", "*", "n", "3", "*", "n", "*", "4", "+", "5", "SQUARE", "n"], "size": 13, "lookups": 48612}
+{"id": 750, "c": 4, "expr": ["INV_ADD", "*", "SQUARE", "n", "+", "6", "SQUARE", "+", "n", "1", "+", "n", "n"], "size": 13, "lookups": 64796}
+{"id": 751, "c": 2, "expr": ["INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "1", "1"], "size": 9, "lookups": 60}
+{"id": 752, "c": 12, "expr": ["*", "*", "n", "+", "n", "4", "+", "7", "*", "n", "+", "2", "*", "n", "3"], "size": 15, "lookups": 194268}
+{"id": 753, "c": 2, "expr": ["+", "n", "*", "SQUARE", "n", "+", "n", "+", "n", "5"], "size": 10, "lookups": 32428}
+{"id": 754, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 755, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 756, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "5", "INV_ADD", "SQUARE", "+", "n", "5", "n"], "size": 13, "lookups": 64796}
+{"id": 757, "c": 3, "expr": ["+", "SQUARE", "*", "n", "3", "*", "n", "+", "2", "SQUARE", "+", "n", "3"], "size": 13, "lookups": 48612}
+{"id": 758, "c": 6, "expr": ["+", "INV_ADD", "*", "7", "SQUARE", "n", "n", "*", "n", "*", "2", "SQUARE", "+", "n", "8"], "size": 15, "lookups": 97164}
+{"id": 759, "c": 6, "expr": ["INV_ADD", "*", "n", "SQUARE", "*", "2", "+", "n", "6", "+", "n", "*", "3", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 760, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "5", "*", "n", "*", "2", "+", "9", "*", "n", "7"], "size": 16, "lookups": 64796}
+{"id": 761, "c": 1, "expr": ["*", "n", "+", "7", "SQUARE", "+", "n", "1"], "size": 8, "lookups": 60}
+{"id": 762, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "8", "*", "n", "+", "9", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 48612}
+{"id": 763, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "2", "*", "n", "+", "n", "5", "+", "4", "SQUARE", "*", "n", "4"], "size": 15, "lookups": 64796}
+{"id": 764, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "+", "n", "INV_ADD", "*", "n", "9", "6"], "size": 15, "lookups": 64796}
+{"id": 765, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 766, "c": 2, "expr": ["*", "n", "+", "5", "*", "n", "+", "n", "+", "n", "5"], "size": 11, "lookups": 32428}
+{"id": 767, "c": 6, "expr": ["INV_ADD", "*", "n", "SQUARE", "*", "2", "+", "n", "7", "INV_ADD", "*", "5", "SQUARE", "n", "n"], "size": 15, "lookups": 97164}
+{"id": 768, "c": 2, "expr": ["*", "n", "+", "9", "*", "n", "+", "n", "+", "n", "5"], "size": 11, "lookups": 32428}
+{"id": 769, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 770, "c": 4, "expr": ["*", "n", "+", "SQUARE", "4", "*", "n", "SQUARE", "+", "n", "5"], "size": 11, "lookups": 64796}
+{"id": 771, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 772, "c": 1, "expr": ["*", "SQUARE", "n", "+", "n", "4"], "size": 6, "lookups": 60}
+{"id": 773, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 774, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "9", "*", "n", "+", "6", "+", "SQUARE", "n", "SQUARE", "4"], "size": 16, "lookups": 48612}
+{"id": 775, "c": 1, "expr": ["*", "+", "n", "2", "+", "n", "SQUARE", "n"], "size": 8, "lookups": 60}
+{"id": 776, "c": 6, "expr": ["+", "*", "7", "INV_ADD", "SQUARE", "n", "n", "*", "n", "*", "2", "SQUARE", "+", "n", "8"], "size": 15, "lookups": 97164}
+{"id": 777, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 778, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "1", "*", "n", "+", "n", "SQUARE", "+", "n", "6"], "size": 15, "lookups": 97164}
+{"id": 779, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 780, "c": 6, "expr": ["+", "+", "n", "*", "3", "SQUARE", "n", "*", "n", "*", "2", "+", "9", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 781, "c": 3, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "+", "4", "9"], "size": 12, "lookups": 48612}
+{"id": 782, "c": 3, "expr": ["*", "n", "*", "2", "+", "5", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 783, "c": 3, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "*", "2", "6", "*", "n", "+", "9", "SQUARE", "5"], "size": 15, "lookups": 48612}
+{"id": 784, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 785, "c": 2, "expr": ["+", "n", "*", "5", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 786, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "1"], "size": 8, "lookups": 60}
+{"id": 787, "c": 2, "expr": ["*", "n", "+", "5", "*", "n", "7"], "size": 7, "lookups": 60}
+{"id": 788, "c": 6, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "5", "*", "n", "3", "*", "SQUARE", "n", "+", "n", "3"], "size": 15, "lookups": 97164}
+{"id": 789, "c": 3, "expr": ["+", "n", "*", "2", "*", "SQUARE", "n", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 790, "c": 6, "expr": ["+", "*", "n", "+", "4", "SQUARE", "5", "*", "n", "SQUARE", "+", "3", "*", "n", "4"], "size": 15, "lookups": 97164}
+{"id": 791, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 792, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 793, "c": 3, "expr": ["+", "*", "6", "SQUARE", "n", "*", "n", "*", "4", "+", "5", "SQUARE", "n"], "size": 13, "lookups": 48612}
+{"id": 794, "c": 6, "expr": ["*", "+", "n", "+", "8", "9", "*", "n", "+", "n", "+", "n", "+", "2", "9"], "size": 15, "lookups": 97164}
+{"id": 795, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 796, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "4", "*", "n", "+", "n", "9"], "size": 12, "lookups": 64796}
+{"id": 797, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 798, "c": 2, "expr": ["*", "n", "+", "2", "*", "9", "+", "n", "1"], "size": 9, "lookups": 60}
+{"id": 799, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 800, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "5", "*", "n", "*", "6", "+", "5", "*", "n", "3"], "size": 16, "lookups": 64796}
+{"id": 801, "c": 2, "expr": ["*", "n", "+", "SQUARE", "5", "*", "n", "9"], "size": 8, "lookups": 60}
+{"id": 802, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 803, "c": 4, "expr": ["+", "*", "8", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "+", "1", "SQUARE", "n", "1"], "size": 14, "lookups": 64796}
+{"id": 804, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "1", "*", "4", "+", "n", "7"], "size": 12, "lookups": 97164}
+{"id": 805, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "6", "SQUARE", "+", "n", "2"], "size": 13, "lookups": 64796}
+{"id": 806, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 807, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 808, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 809, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "3", "*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "2"], "size": 15, "lookups": 48612}
+{"id": 810, "c": 3, "expr": ["*", "n", "+", "3", "INV_ADD", "SQUARE", "+", "n", "9", "SQUARE", "7"], "size": 11, "lookups": 48612}
+{"id": 811, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 812, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 813, "c": 3, "expr": ["INV_ADD", "*", "4", "*", "SQUARE", "n", "+", "n", "3", "n"], "size": 10, "lookups": 48612}
+{"id": 814, "c": 1, "expr": ["*", "n", "*", "4", "+", "n", "4"], "size": 7, "lookups": 60}
+{"id": 815, "c": 3, "expr": ["*", "n", "+", "7", "*", "n", "+", "9", "*", "n", "5"], "size": 11, "lookups": 48612}
+{"id": 816, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 817, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "2", "INV_ADD", "*", "5", "SQUARE", "n", "n"], "size": 14, "lookups": 64796}
+{"id": 818, "c": 1, "expr": ["*", "n", "+", "5", "*", "n", "6"], "size": 7, "lookups": 60}
+{"id": 819, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 820, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "6", "*", "n", "+", "n", "3", "SQUARE", "6"], "size": 11, "lookups": 64796}
+{"id": 821, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "n", "*", "7", "INV_ADD", "*", "3", "SQUARE", "n", "n"], "size": 15, "lookups": 97164}
+{"id": 822, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 823, "c": 3, "expr": ["+", "*", "n", "SQUARE", "4", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 13, "lookups": 48612}
+{"id": 824, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 825, "c": 2, "expr": ["*", "n", "*", "3", "+", "n", "7"], "size": 7, "lookups": 60}
+{"id": 826, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 827, "c": 1, "expr": ["*", "n", "+", "5", "SQUARE", "+", "n", "1"], "size": 8, "lookups": 60}
+{"id": 828, "c": 4, "expr": ["+", "*", "n", "*", "2", "7", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "3", "2"], "size": 15, "lookups": 64796}
+{"id": 829, "c": 1, "expr": ["*", "n", "+", "3", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 16244}
+{"id": 830, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "*", "5", "8"], "size": 10, "lookups": 48612}
+{"id": 831, "c": 3, "expr": ["*", "n", "+", "7", "*", "n", "+", "n", "+", "n", "6"], "size": 11, "lookups": 48612}
+{"id": 832, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "+", "n", "6", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 97164}
+{"id": 833, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 834, "c": 2, "expr": ["*", "n", "+", "n", "+", "2", "9"], "size": 7, "lookups": 60}
+{"id": 835, "c": 2, "expr": ["*", "n", "+", "7", "*", "n", "+", "2", "9"], "size": 9, "lookups": 60}
+{"id": 836, "c": 2, "expr": ["*", "+", "2", "9", "+", "n", "SQUARE", "n"], "size": 8, "lookups": 60}
+{"id": 837, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 838, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "n", "+", "6", "SQUARE", "n", "SQUARE", "6"], "size": 10, "lookups": 64796}
+{"id": 839, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "6", "SQUARE", "+", "n", "4"], "size": 13, "lookups": 64796}
+{"id": 840, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 841, "c": 3, "expr": ["*", "n", "INV_ADD", "*", "n", "*", "2", "+", "n", "6", "5"], "size": 11, "lookups": 48612}
+{"id": 842, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 843, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 844, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 845, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "+", "n", "*", "9", "+", "n", "2"], "size": 16, "lookups": 64796}
+{"id": 846, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "3", "7"], "size": 8, "lookups": 60}
+{"id": 847, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 848, "c": 3, "expr": ["+", "n", "*", "n", "+", "SQUARE", "5", "SQUARE", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 849, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 850, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "*", "4", "+", "n", "7"], "size": 13, "lookups": 64796}
+{"id": 851, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 852, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 853, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 854, "c": 1, "expr": ["*", "n", "+", "n", "+", "n", "5"], "size": 7, "lookups": 60}
+{"id": 855, "c": 6, "expr": ["*", "+", "n", "+", "4", "9", "+", "n", "*", "2", "SQUARE", "n"], "size": 12, "lookups": 97164}
+{"id": 856, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 857, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "5", "*", "n", "+", "n", "5", "SQUARE", "5"], "size": 11, "lookups": 64796}
+{"id": 858, "c": 2, "expr": ["*", "n", "*", "9", "+", "n", "3"], "size": 7, "lookups": 60}
+{"id": 859, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 860, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "1", "*", "4", "+", "n", "4"], "size": 12, "lookups": 97164}
+{"id": 861, "c": 2, "expr": ["*", "n", "+", "7", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 32428}
+{"id": 862, "c": 3, "expr": ["INV_ADD", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "9", "*", "n", "*", "2", "7"], "size": 15, "lookups": 48612}
+{"id": 863, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 864, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "+", "4", "9"], "size": 10, "lookups": 48612}
+{"id": 865, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "7"], "size": 10, "lookups": 97164}
+{"id": 866, "c": 4, "expr": ["*", "+", "n", "2", "*", "n", "+", "3", "SQUARE", "+", "n", "2"], "size": 12, "lookups": 64796}
+{"id": 867, "c": 2, "expr": ["+", "n", "*", "n", "*", "3", "+", "n", "4"], "size": 9, "lookups": 60}
+{"id": 868, "c": 4, "expr": ["+", "*", "n", "*", "3", "8", "SQUARE", "*", "n", "+", "n", "3"], "size": 12, "lookups": 64796}
+{"id": 869, "c": 2, "expr": ["*", "n", "+", "5", "*", "n", "9"], "size": 7, "lookups": 60}
+{"id": 870, "c": 3, "expr": ["*", "n", "+", "5", "*", "n", "+", "n", "*", "2", "6"], "size": 11, "lookups": 48612}
+{"id": 871, "c": 1, "expr": ["*", "n", "+", "n", "+", "n", "3"], "size": 7, "lookups": 60}
+{"id": 872, "c": 2, "expr": ["*", "n", "+", "n", "7"], "size": 5, "lookups": 60}
+{"id": 873, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 874, "c": 3, "expr": ["*", "+", "n", "n", "+", "2", "+", "9", "SQUARE", "+", "n", "6"], "size": 12, "lookups": 48612}
+{"id": 875, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 876, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 877, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 878, "c": 3, "expr": ["+", "+", "n", "*", "3", "SQUARE", "n", "*", "n", "*", "2", "+", "9", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 879, "c": 6, "expr": ["+", "*", "n", "+", "7", "SQUARE", "6", "*", "SQUARE", "n", "+", "n", "+", "n", "9"], "size": 15, "lookups": 97164}
+{"id": 880, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "+", "1", "9"], "size": 10, "lookups": 48612}
+{"id": 881, "c": 6, "expr": ["+", "+", "n", "SQUARE", "n", "*", "2", "*", "SQUARE", "n", "+", "n", "SQUARE", "4"], "size": 14, "lookups": 97164}
+{"id": 882, "c": 3, "expr": ["*", "n", "*", "2", "INV_ADD", "SQUARE", "+", "n", "3", "4"], "size": 10, "lookups": 48612}
+{"id": 883, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 884, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "2", "*", "n", "+", "n", "5", "4"], "size": 10, "lookups": 64796}
+{"id": 885, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 886, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 887, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 888, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "4"], "size": 8, "lookups": 60}
+{"id": 889, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 890, "c": 2, "expr": ["*", "n", "*", "5", "+", "n", "3"], "size": 7, "lookups": 60}
+{"id": 891, "c": 2, "expr": ["+", "*", "n", "*", "3", "7", "*", "SQUARE", "n", "+", "n", "+", "n", "5"], "size": 14, "lookups": 32428}
+{"id": 892, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 893, "c": 4, "expr": ["*", "*", "n", "+", "n", "5", "+", "n", "+", "SQUARE", "n", "*", "4", "5"], "size": 14, "lookups": 64796}
+{"id": 894, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 895, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 896, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 897, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "7", "*", "n", "+", "n", "3", "+", "SQUARE", "7", "*", "n", "4"], "size": 15, "lookups": 64796}
+{"id": 898, "c": 3, "expr": ["*", "+", "n", "n", "+", "1", "INV_ADD", "SQUARE", "+", "n", "5", "n"], "size": 12, "lookups": 48612}
+{"id": 899, "c": 3, "expr": ["*", "+", "n", "SQUARE", "n", "+", "5", "*", "n", "4"], "size": 10, "lookups": 48612}
+{"id": 900, "c": 2, "expr": ["INV_ADD", "INV_ADD", "SQUARE", "INV_ADD", "SQUARE", "+", "n", "2", "2", "4", "*", "n", "3"], "size": 13, "lookups": 32428}
+{"id": 901, "c": 1, "expr": ["*", "n", "+", "2", "SQUARE", "+", "n", "1"], "size": 8, "lookups": 60}
+{"id": 902, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 903, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 904, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 905, "c": 6, "expr": ["+", "*", "n", "+", "n", "SQUARE", "7", "*", "n", "SQUARE", "+", "n", "+", "n", "2"], "size": 15, "lookups": 97164}
+{"id": 906, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 907, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 908, "c": 2, "expr": ["+", "n", "*", "n", "*", "+", "n", "2", "+", "2", "9"], "size": 11, "lookups": 32428}
+{"id": 909, "c": 6, "expr": ["+", "INV_ADD", "*", "5", "SQUARE", "n", "n", "*", "n", "*", "2", "SQUARE", "+", "n", "7"], "size": 15, "lookups": 97164}
+{"id": 910, "c": 3, "expr": ["+", "*", "n", "+", "9", "SQUARE", "5", "*", "5", "*", "SQUARE", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 911, "c": 6, "expr": ["INV_ADD", "*", "n", "*", "2", "SQUARE", "+", "n", "8", "*", "n", "INV_ADD", "SQUARE", "7", "n"], "size": 15, "lookups": 97164}
+{"id": 912, "c": 2, "expr": ["*", "n", "+", "4", "*", "n", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 32428}
+{"id": 913, "c": 3, "expr": ["*", "n", "+", "SQUARE", "4", "INV_ADD", "SQUARE", "+", "n", "2", "n"], "size": 11, "lookups": 48612}
+{"id": 914, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 915, "c": 3, "expr": ["*", "n", "*", "4", "+", "8", "*", "n", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 916, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 917, "c": 3, "expr": ["+", "*", "n", "+", "n", "8", "*", "n", "*", "2", "SQUARE", "+", "n", "5"], "size": 14, "lookups": 48612}
+{"id": 918, "c": 4, "expr": ["+", "*", "n", "8", "INV_ADD", "SQUARE", "+", "n", "+", "2", "SQUARE", "n", "4"], "size": 13, "lookups": 64796}
+{"id": 919, "c": 3, "expr": ["*", "n", "+", "5", "SQUARE", "+", "n", "9"], "size": 8, "lookups": 60}
+{"id": 920, "c": 1, "expr": ["*", "n", "*", "5", "+", "n", "3"], "size": 7, "lookups": 60}
+{"id": 921, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 922, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 923, "c": 3, "expr": ["*", "n", "INV_ADD", "*", "n", "+", "n", "+", "n", "9", "2"], "size": 11, "lookups": 48612}
+{"id": 924, "c": 4, "expr": ["+", "*", "n", "4", "*", "SQUARE", "n", "+", "8", "SQUARE", "+", "n", "3"], "size": 13, "lookups": 64796}
+{"id": 925, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 926, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 927, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 928, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 929, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "5", "*", "n", "*", "8", "+", "n", "6"], "size": 14, "lookups": 64796}
+{"id": 930, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 931, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "5", "INV_ADD", "SQUARE", "+", "3", "*", "n", "4", "9"], "size": 15, "lookups": 64796}
+{"id": 932, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 933, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 934, "c": 1, "expr": ["*", "n", "+", "9", "SQUARE", "+", "n", "1"], "size": 8, "lookups": 60}
+{"id": 935, "c": 6, "expr": ["INV_ADD", "*", "4", "*", "SQUARE", "n", "+", "n", "4", "+", "n", "SQUARE", "n"], "size": 13, "lookups": 97164}
+{"id": 936, "c": 1, "expr": ["*", "n", "+", "n", "+", "n", "6"], "size": 7, "lookups": 60}
+{"id": 937, "c": 3, "expr": ["+", "*", "6", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "4"], "size": 13, "lookups": 48612}
+{"id": 938, "c": 3, "expr": ["*", "n", "+", "9", "INV_ADD", "SQUARE", "+", "n", "9", "SQUARE", "8"], "size": 11, "lookups": 48612}
+{"id": 939, "c": 4, "expr": ["+", "*", "SQUARE", "5", "INV_ADD", "n", "1", "INV_ADD", "SQUARE", "+", "n", "+", "5", "SQUARE", "n", "n"], "size": 16, "lookups": 64796}
+{"id": 940, "c": 3, "expr": ["*", "n", "*", "+", "n", "4", "+", "n", "*", "4", "5"], "size": 11, "lookups": 48612}
+{"id": 941, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 942, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 943, "c": 3, "expr": ["+", "*", "3", "SQUARE", "n", "*", "n", "+", "2", "SQUARE", "+", "n", "6"], "size": 13, "lookups": 48612}
+{"id": 944, "c": 6, "expr": ["+", "*", "n", "SQUARE", "5", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 13, "lookups": 97164}
+{"id": 945, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 946, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 947, "c": 3, "expr": ["*", "n", "+", "7", "+", "SQUARE", "n", "SQUARE", "+", "n", "6"], "size": 11, "lookups": 48612}
+{"id": 948, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "3", "1"], "size": 8, "lookups": 60}
+{"id": 949, "c": 1, "expr": ["*", "n", "+", "n", "+", "n", "4"], "size": 7, "lookups": 60}
+{"id": 950, "c": 3, "expr": ["*", "n", "+", "8", "*", "n", "+", "9", "*", "n", "4"], "size": 11, "lookups": 48612}
+{"id": 951, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 952, "c": 12, "expr": ["*", "+", "SQUARE", "5", "*", "n", "3", "*", "+", "n", "2", "+", "n", "SQUARE", "n"], "size": 15, "lookups": 194268}
+{"id": 953, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 954, "c": 3, "expr": ["+", "*", "n", "INV_ADD", "SQUARE", "4", "n", "*", "n", "SQUARE", "+", "n", "+", "n", "4"], "size": 15, "lookups": 48612}
+{"id": 955, "c": 4, "expr": ["*", "+", "n", "5", "*", "n", "+", "n", "+", "2", "SQUARE", "n"], "size": 12, "lookups": 64796}
+{"id": 956, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 957, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 958, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 959, "c": 1, "expr": ["*", "n", "+", "3", "*", "n", "6"], "size": 7, "lookups": 60}
+{"id": 960, "c": 3, "expr": ["*", "n", "+", "8", "*", "n", "+", "n", "*", "2", "9"], "size": 11, "lookups": 48612}
+{"id": 961, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 962, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 963, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "7", "*", "n", "*", "4", "+", "n", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 964, "c": 3, "expr": ["+", "+", "n", "SQUARE", "*", "n", "3", "*", "n", "*", "4", "+", "7", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 965, "c": 3, "expr": ["*", "n", "+", "n", "INV_ADD", "SQUARE", "+", "n", "7", "8"], "size": 10, "lookups": 48612}
+{"id": 966, "c": 12, "expr": ["*", "+", "4", "*", "n", "3", "*", "n", "+", "8", "SQUARE", "+", "n", "3"], "size": 14, "lookups": 194268}
+{"id": 967, "c": 1, "expr": ["+", "n", "*", "2", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 968, "c": 6, "expr": ["+", "*", "n", "INV_ADD", "SQUARE", "5", "n", "*", "n", "SQUARE", "+", "n", "+", "n", "4"], "size": 15, "lookups": 97164}
+{"id": 969, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 970, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 971, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 972, "c": 1, "expr": ["*", "n", "+", "6", "SQUARE", "+", "n", "1"], "size": 8, "lookups": 60}
+{"id": 973, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "7"], "size": 8, "lookups": 60}
+{"id": 974, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 975, "c": 3, "expr": ["*", "n", "*", "2", "INV_ADD", "SQUARE", "+", "n", "3", "1"], "size": 10, "lookups": 48612}
+{"id": 976, "c": 2, "expr": ["*", "n", "+", "n", "+", "4", "9"], "size": 7, "lookups": 60}
+{"id": 977, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 978, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 979, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 980, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 981, "c": 2, "expr": ["*", "n", "+", "3", "*", "7", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 982, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 983, "c": 2, "expr": ["*", "n", "+", "6", "*", "9", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 984, "c": 1, "expr": ["*", "n", "+", "4", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 16244}
+{"id": 985, "c": 18, "expr": ["+", "*", "n", "+", "8", "SQUARE", "7", "*", "SQUARE", "n", "+", "SQUARE", "9", "*", "n", "6"], "size": 16, "lookups": 291372}
+{"id": 986, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "7", "*", "n", "+", "n", "3", "SQUARE", "7"], "size": 11, "lookups": 64796}
+{"id": 987, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "4", "+", "n", "8"], "size": 14, "lookups": 64796}
+{"id": 988, "c": 6, "expr": ["+", "+", "n", "SQUARE", "n", "*", "2", "*", "SQUARE", "n", "+", "n", "7"], "size": 13, "lookups": 97164}
+{"id": 989, "c": 1, "expr": ["*", "3", "SQUARE", "n"], "size": 4, "lookups": 60}
+{"id": 990, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 991, "c": 3, "expr": ["+", "*", "n", "*", "2", "7", "*", "SQUARE", "n", "+", "9", "*", "n", "4"], "size": 14, "lookups": 48612}
+{"id": 992, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 993, "c": 1, "expr": ["*", "n", "+", "4", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 994, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "+", "n", "3", "7"], "size": 10, "lookups": 48612}
+{"id": 995, "c": 3, "expr": ["+", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "5", "n"], "size": 10, "lookups": 48612}
+{"id": 996, "c": 3, "expr": ["+", "*", "7", "SQUARE", "n", "+", "n", "*", "n", "SQUARE", "+", "n", "7"], "size": 13, "lookups": 48612}
+{"id": 997, "c": 3, "expr": ["*", "n", "+", "n", "INV_ADD", "SQUARE", "+", "n", "4", "5"], "size": 10, "lookups": 48612}
+{"id": 998, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 999, "c": 1, "expr": ["*", "n", "+", "2", "*", "n", "6"], "size": 7, "lookups": 60}
+{"id": 1000, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1001, "c": 3, "expr": ["*", "+", "n", "8", "+", "n", "SQUARE", "n"], "size": 8, "lookups": 60}
+{"id": 1002, "c": 6, "expr": ["+", "+", "n", "*", "3", "SQUARE", "n", "*", "n", "*", "2", "SQUARE", "+", "n", "9"], "size": 15, "lookups": 97164}
+{"id": 1003, "c": 3, "expr": ["+", "*", "n", "SQUARE", "5", "*", "2", "*", "SQUARE", "n", "+", "n", "3"], "size": 13, "lookups": 48612}
+{"id": 1004, "c": 3, "expr": ["+", "*", "SQUARE", "n", "+", "n", "5", "*", "n", "SQUARE", "+", "n", "+", "2", "9"], "size": 15, "lookups": 48612}
+{"id": 1005, "c": 3, "expr": ["*", "2", "*", "+", "n", "2", "+", "n", "SQUARE", "n"], "size": 10, "lookups": 48612}
+{"id": 1006, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1007, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1008, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "2", "*", "n", "+", "7", "*", "n", "3"], "size": 14, "lookups": 97164}
+{"id": 1009, "c": 1, "expr": ["*", "n", "+", "n", "*", "3", "+", "n", "5"], "size": 9, "lookups": 60}
+{"id": 1010, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "2", "SQUARE", "4"], "size": 10, "lookups": 64796}
+{"id": 1011, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1012, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1013, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1014, "c": 1, "expr": ["+", "n", "SQUARE", "+", "n", "n"], "size": 6, "lookups": 60}
+{"id": 1015, "c": 2, "expr": ["*", "n", "+", "2", "*", "7", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 1016, "c": 1, "expr": ["*", "n", "+", "2", "*", "n", "4"], "size": 7, "lookups": 60}
+{"id": 1017, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1018, "c": 6, "expr": ["*", "+", "n", "7", "*", "n", "+", "n", "+", "n", "+", "4", "9"], "size": 13, "lookups": 97164}
+{"id": 1019, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1020, "c": 3, "expr": ["*", "n", "+", "8", "SQUARE", "+", "n", "6"], "size": 8, "lookups": 60}
+{"id": 1021, "c": 4, "expr": ["+", "*", "n", "+", "6", "SQUARE", "4", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "3", "2"], "size": 16, "lookups": 64796}
+{"id": 1022, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1023, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1024, "c": 2, "expr": ["+", "n", "*", "3", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 1025, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "1", "*", "n", "+", "n", "SQUARE", "+", "n", "6"], "size": 15, "lookups": 48612}
+{"id": 1026, "c": 3, "expr": ["*", "n", "*", "+", "n", "2", "+", "n", "+", "4", "9"], "size": 11, "lookups": 48612}
+{"id": 1027, "c": 2, "expr": ["+", "*", "n", "+", "n", "3", "*", "n", "*", "2", "SQUARE", "+", "n", "2"], "size": 14, "lookups": 32428}
+{"id": 1028, "c": 1, "expr": ["*", "n", "+", "2", "SQUARE", "+", "n", "2"], "size": 8, "lookups": 60}
+{"id": 1029, "c": 3, "expr": ["*", "n", "+", "4", "+", "SQUARE", "n", "SQUARE", "+", "n", "6"], "size": 11, "lookups": 48612}
+{"id": 1030, "c": 3, "expr": ["*", "n", "+", "7", "+", "SQUARE", "4", "SQUARE", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 1031, "c": 1, "expr": ["*", "n", "+", "2", "*", "6", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 1032, "c": 3, "expr": ["*", "n", "+", "5", "SQUARE", "+", "n", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 1033, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1034, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1035, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "6", "*", "n", "INV_ADD", "*", "7", "SQUARE", "n", "2"], "size": 15, "lookups": 48612}
+{"id": 1036, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1037, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1038, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1039, "c": 1, "expr": ["*", "n", "+", "n", "5"], "size": 5, "lookups": 60}
+{"id": 1040, "c": 4, "expr": ["INV_ADD", "*", "SQUARE", "n", "+", "8", "SQUARE", "+", "n", "3", "*", "n", "4"], "size": 13, "lookups": 64796}
+{"id": 1041, "c": 2, "expr": ["*", "n", "+", "2", "*", "3", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 1042, "c": 6, "expr": ["*", "+", "n", "+", "2", "9", "*", "n", "+", "n", "+", "n", "+", "2", "9"], "size": 15, "lookups": 97164}
+{"id": 1043, "c": 2, "expr": ["*", "n", "+", "n", "*", "5", "+", "n", "+", "n", "3"], "size": 11, "lookups": 32428}
+{"id": 1044, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1045, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1046, "c": 2, "expr": ["*", "n", "+", "9", "*", "+", "n", "2", "+", "2", "9"], "size": 11, "lookups": 32428}
+{"id": 1047, "c": 6, "expr": ["+", "*", "n", "+", "n", "7", "*", "2", "*", "SQUARE", "n", "+", "n", "SQUARE", "4"], "size": 15, "lookups": 97164}
+{"id": 1048, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1049, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1050, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1051, "c": 6, "expr": ["*", "+", "n", "5", "*", "n", "+", "n", "+", "n", "+", "2", "9"], "size": 13, "lookups": 97164}
+{"id": 1052, "c": 4, "expr": ["SQUARE", "+", "n", "SQUARE", "n"], "size": 5, "lookups": 60}
+{"id": 1053, "c": 12, "expr": ["*", "+", "n", "SQUARE", "n", "*", "+", "n", "5", "+", "8", "*", "n", "3"], "size": 14, "lookups": 194268}
+{"id": 1054, "c": 2, "expr": ["*", "5", "+", "n", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 1055, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "8", "+", "n", "4"], "size": 14, "lookups": 64796}
+{"id": 1056, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1057, "c": 3, "expr": ["*", "n", "+", "5", "+", "9", "*", "n", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 1058, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1059, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1060, "c": 6, "expr": ["+", "*", "SQUARE", "n", "+", "n", "9", "*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "5"], "size": 15, "lookups": 97164}
+{"id": 1061, "c": 1, "expr": ["*", "n", "+", "SQUARE", "4", "SQUARE", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 1062, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1063, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1064, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1065, "c": 2, "expr": ["*", "n", "+", "n", "5"], "size": 5, "lookups": 60}
+{"id": 1066, "c": 6, "expr": ["INV_ADD", "*", "n", "SQUARE", "*", "2", "+", "n", "5", "INV_ADD", "SQUARE", "n", "n"], "size": 13, "lookups": 97164}
+{"id": 1067, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "SQUARE", "5"], "size": 9, "lookups": 60}
+{"id": 1068, "c": 1, "expr": ["*", "n", "+", "n", "*", "2", "+", "n", "5"], "size": 9, "lookups": 60}
+{"id": 1069, "c": 2, "expr": ["+", "*", "n", "+", "n", "3", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "4"], "size": 15, "lookups": 32428}
+{"id": 1070, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1071, "c": 3, "expr": ["*", "n", "+", "2", "INV_ADD", "SQUARE", "+", "n", "9", "SQUARE", "6"], "size": 11, "lookups": 48612}
+{"id": 1072, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "7"], "size": 8, "lookups": 60}
+{"id": 1073, "c": 2, "expr": ["*", "n", "+", "SQUARE", "5", "*", "n", "+", "2", "9"], "size": 10, "lookups": 32428}
+{"id": 1074, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1075, "c": 1, "expr": ["SQUARE", "+", "n", "n"], "size": 4, "lookups": 60}
+{"id": 1076, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1077, "c": 3, "expr": ["*", "n", "+", "7", "*", "2", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 1078, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1079, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1080, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1081, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "4", "*", "n", "*", "4", "+", "n", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 1082, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1083, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1084, "c": 2, "expr": ["+", "*", "n", "SQUARE", "+", "n", "6", "*", "n", "+", "9", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 32428}
+{"id": 1085, "c": 1, "expr": ["+", "n", "*", "n", "SQUARE", "+", "n", "2"], "size": 8, "lookups": 60}
+{"id": 1086, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1087, "c": 2, "expr": ["+", "+", "n", "*", "3", "SQUARE", "n", "*", "n", "*", "2", "+", "9", "SQUARE", "n"], "size": 15, "lookups": 32428}
+{"id": 1088, "c": 1, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "2", "2"], "size": 8, "lookups": 60}
+{"id": 1089, "c": 3, "expr": ["+", "*", "n", "+", "6", "SQUARE", "4", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 1090, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1091, "c": 1, "expr": ["*", "n", "+", "9", "INV_ADD", "SQUARE", "+", "n", "3", "n"], "size": 10, "lookups": 16244}
+{"id": 1092, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1093, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1094, "c": 3, "expr": ["*", "n", "+", "5", "*", "n", "+", "6", "*", "n", "4"], "size": 11, "lookups": 48612}
+{"id": 1095, "c": 2, "expr": ["+", "*", "n", "+", "n", "5", "*", "n", "*", "2", "SQUARE", "+", "n", "2"], "size": 14, "lookups": 32428}
+{"id": 1096, "c": 1, "expr": ["*", "n", "+", "n", "7"], "size": 5, "lookups": 60}
+{"id": 1097, "c": 6, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "+", "n", "6", "+", "n", "SQUARE", "*", "n", "3"], "size": 15, "lookups": 97164}
+{"id": 1098, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "7", "*", "n", "+", "n", "3", "+", "SQUARE", "7", "*", "n", "8"], "size": 15, "lookups": 64796}
+{"id": 1099, "c": 1, "expr": ["*", "n", "+", "2", "*", "n", "3"], "size": 7, "lookups": 60}
+{"id": 1100, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "*", "2", "*", "6", "+", "n", "2"], "size": 15, "lookups": 64796}
+{"id": 1101, "c": 6, "expr": ["*", "+", "n", "+", "n", "5", "*", "n", "+", "n", "+", "2", "9"], "size": 13, "lookups": 97164}
+{"id": 1102, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1103, "c": 3, "expr": ["*", "n", "*", "4", "+", "5", "*", "n", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 1104, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1105, "c": 3, "expr": ["*", "n", "+", "5", "*", "n", "+", "n", "9"], "size": 9, "lookups": 60}
+{"id": 1106, "c": 1, "expr": ["*", "5", "SQUARE", "n"], "size": 4, "lookups": 60}
+{"id": 1107, "c": 6, "expr": ["*", "+", "n", "5", "*", "n", "+", "n", "+", "n", "+", "8", "9"], "size": 13, "lookups": 97164}
+{"id": 1108, "c": 6, "expr": ["+", "*", "n", "INV_ADD", "SQUARE", "7", "2", "*", "SQUARE", "n", "+", "9", "*", "n", "4"], "size": 15, "lookups": 97164}
+{"id": 1109, "c": 3, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "+", "n", "5", "INV_ADD", "*", "5", "SQUARE", "n", "n"], "size": 15, "lookups": 48612}
+{"id": 1110, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "2", "+", "n", "*", "7", "SQUARE", "n"], "size": 15, "lookups": 64796}
+{"id": 1111, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1112, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1113, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1114, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1115, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1116, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "+", "1", "SQUARE", "6"], "size": 11, "lookups": 48612}
+{"id": 1117, "c": 4, "expr": ["*", "+", "n", "7", "*", "n", "INV_ADD", "SQUARE", "+", "n", "2", "n"], "size": 12, "lookups": 64796}
+{"id": 1118, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1119, "c": 1, "expr": ["*", "n", "*", "4", "+", "n", "3"], "size": 7, "lookups": 60}
+{"id": 1120, "c": 2, "expr": ["+", "*", "n", "+", "8", "9", "*", "SQUARE", "n", "+", "n", "+", "n", "5"], "size": 14, "lookups": 32428}
+{"id": 1121, "c": 3, "expr": ["*", "n", "*", "+", "n", "2", "+", "7", "*", "n", "4"], "size": 11, "lookups": 48612}
+{"id": 1122, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "+", "2", "*", "6", "+", "n", "4"], "size": 16, "lookups": 64796}
+{"id": 1123, "c": 3, "expr": ["*", "n", "+", "n", "+", "4", "SQUARE", "+", "n", "7"], "size": 10, "lookups": 48612}
+{"id": 1124, "c": 3, "expr": ["*", "n", "+", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "4"], "size": 11, "lookups": 48612}
+{"id": 1125, "c": 6, "expr": ["+", "*", "n", "SQUARE", "INV_ADD", "n", "1", "*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "n"], "size": 15, "lookups": 97164}
+{"id": 1126, "c": 1, "expr": ["*", "n", "+", "5", "*", "n", "3"], "size": 7, "lookups": 60}
+{"id": 1127, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1128, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1129, "c": 6, "expr": ["INV_ADD", "*", "n", "*", "8", "SQUARE", "+", "n", "2", "+", "n", "*", "5", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 1130, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1131, "c": 4, "expr": ["+", "*", "n", "*", "2", "6", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "5", "8"], "size": 15, "lookups": 64796}
+{"id": 1132, "c": 3, "expr": ["+", "*", "n", "+", "6", "SQUARE", "4", "*", "5", "*", "SQUARE", "n", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 1133, "c": 36, "expr": ["*", "*", "n", "+", "n", "4", "+", "8", "SQUARE", "+", "5", "*", "n", "3"], "size": 14, "lookups": 582684}
+{"id": 1134, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1135, "c": 2, "expr": ["*", "+", "n", "SQUARE", "n", "+", "5", "*", "n", "+", "n", "5"], "size": 12, "lookups": 32428}
+{"id": 1136, "c": 4, "expr": ["+", "*", "n", "4", "INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "1", "1"], "size": 13, "lookups": 64796}
+{"id": 1137, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1138, "c": 3, "expr": ["+", "*", "3", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "7"], "size": 13, "lookups": 48612}
+{"id": 1139, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1140, "c": 2, "expr": ["*", "n", "+", "9", "*", "n", "7"], "size": 7, "lookups": 60}
+{"id": 1141, "c": 1, "expr": ["*", "n", "+", "n", "SQUARE", "+", "n", "1"], "size": 8, "lookups": 60}
+{"id": 1142, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1143, "c": 3, "expr": ["+", "*", "n", "SQUARE", "4", "*", "5", "*", "SQUARE", "n", "+", "n", "3"], "size": 13, "lookups": 48612}
+{"id": 1144, "c": 1, "expr": ["*", "n", "+", "3", "SQUARE", "+", "n", "2"], "size": 8, "lookups": 60}
+{"id": 1145, "c": 6, "expr": ["+", "INV_ADD", "SQUARE", "n", "n", "*", "n", "*", "2", "SQUARE", "+", "n", "8"], "size": 13, "lookups": 97164}
+{"id": 1146, "c": 3, "expr": ["*", "n", "+", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "9", "5"], "size": 11, "lookups": 48612}
+{"id": 1147, "c": 3, "expr": ["*", "n", "*", "+", "n", "2", "+", "n", "7"], "size": 9, "lookups": 60}
+{"id": 1148, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1149, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1150, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "3", "+", "n", "*", "n", "SQUARE", "+", "n", "9"], "size": 15, "lookups": 48612}
+{"id": 1151, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1152, "c": 1, "expr": ["INV_ADD", "*", "3", "SQUARE", "n", "n"], "size": 6, "lookups": 60}
+{"id": 1153, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1154, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1155, "c": 3, "expr": ["+", "*", "n", "+", "n", "3", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "4"], "size": 15, "lookups": 48612}
+{"id": 1156, "c": 1, "expr": ["*", "n", "+", "2", "*", "3", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 1157, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1158, "c": 6, "expr": ["+", "*", "n", "INV_ADD", "SQUARE", "5", "n", "*", "n", "SQUARE", "*", "2", "+", "n", "5"], "size": 15, "lookups": 97164}
+{"id": 1159, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1160, "c": 3, "expr": ["+", "*", "n", "SQUARE", "4", "*", "SQUARE", "n", "+", "9", "*", "n", "5"], "size": 13, "lookups": 48612}
+{"id": 1161, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1162, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1163, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "3", "4"], "size": 8, "lookups": 60}
+{"id": 1164, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "n"], "size": 15, "lookups": 97164}
+{"id": 1165, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1166, "c": 3, "expr": ["+", "*", "n", "+", "2", "9", "*", "SQUARE", "n", "+", "6", "*", "n", "4"], "size": 14, "lookups": 48612}
+{"id": 1167, "c": 4, "expr": ["INV_ADD", "SQUARE", "*", "n", "+", "n", "5", "*", "n", "*", "2", "INV_ADD", "*", "n", "6", "4"], "size": 16, "lookups": 64796}
+{"id": 1168, "c": 12, "expr": ["*", "+", "8", "*", "n", "3", "*", "n", "+", "8", "SQUARE", "+", "n", "3"], "size": 14, "lookups": 194268}
+{"id": 1169, "c": 2, "expr": ["+", "*", "n", "*", "3", "9", "*", "SQUARE", "n", "+", "n", "+", "n", "9"], "size": 14, "lookups": 32428}
+{"id": 1170, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1171, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1172, "c": 6, "expr": ["+", "*", "n", "+", "7", "SQUARE", "n", "*", "SQUARE", "n", "+", "n", "*", "3", "9"], "size": 15, "lookups": 97164}
+{"id": 1173, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1174, "c": 3, "expr": ["*", "n", "+", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "6", "5"], "size": 11, "lookups": 48612}
+{"id": 1175, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "n", "*", "5", "+", "n", "*", "3", "SQUARE", "n"], "size": 15, "lookups": 48612}
+{"id": 1176, "c": 1, "expr": ["*", "n", "+", "n", "+", "n", "+", "4", "9"], "size": 9, "lookups": 60}
+{"id": 1177, "c": 6, "expr": ["INV_ADD", "*", "9", "*", "SQUARE", "n", "+", "n", "3", "*", "n", "+", "5", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 1178, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1179, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "SQUARE", "n", "+", "n", "+", "2", "9"], "size": 15, "lookups": 97164}
+{"id": 1180, "c": 2, "expr": ["*", "n", "INV_ADD", "*", "n", "+", "n", "+", "n", "9", "3"], "size": 11, "lookups": 32428}
+{"id": 1181, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1182, "c": 1, "expr": ["*", "n", "+", "n", "4"], "size": 5, "lookups": 60}
+{"id": 1183, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "n", "+", "9", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 48612}
+{"id": 1184, "c": 1, "expr": ["*", "2", "+", "n", "SQUARE", "n"], "size": 6, "lookups": 60}
+{"id": 1185, "c": 3, "expr": ["*", "n", "*", "2", "+", "5", "SQUARE", "+", "n", "6"], "size": 10, "lookups": 48612}
+{"id": 1186, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1187, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1188, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1189, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "5", "*", "n", "+", "n", "5", "+", "SQUARE", "5", "*", "n", "4"], "size": 15, "lookups": 64796}
+{"id": 1190, "c": 2, "expr": ["*", "n", "+", "4", "*", "9", "+", "n", "1"], "size": 9, "lookups": 60}
+{"id": 1191, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1192, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1193, "c": 6, "expr": ["+", "*", "SQUARE", "n", "+", "n", "5", "*", "n", "SQUARE", "+", "n", "+", "2", "9"], "size": 15, "lookups": 97164}
+{"id": 1194, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "+", "n", "3", "1"], "size": 10, "lookups": 48612}
+{"id": 1195, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "n", "+", "6", "SQUARE", "n", "*", "4", "+", "n", "9"], "size": 13, "lookups": 64796}
+{"id": 1196, "c": 4, "expr": ["*", "*", "n", "+", "n", "3", "+", "n", "+", "5", "SQUARE", "+", "n", "3"], "size": 14, "lookups": 64796}
+{"id": 1197, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "*", "+", "n", "2", "+", "7", "*", "n", "3"], "size": 14, "lookups": 97164}
+{"id": 1198, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "+", "3", "SQUARE", "7"], "size": 11, "lookups": 48612}
+{"id": 1199, "c": 3, "expr": ["+", "+", "n", "*", "n", "9", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "9"], "size": 15, "lookups": 48612}
+{"id": 1200, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "3", "*", "n", "+", "n", "3", "9"], "size": 10, "lookups": 64796}
+{"id": 1201, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1202, "c": 1, "expr": ["+", "n", "*", "n", "SQUARE", "+", "n", "1"], "size": 8, "lookups": 60}
+{"id": 1203, "c": 3, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "*", "2", "6", "*", "n", "*", "4", "7"], "size": 14, "lookups": 48612}
+{"id": 1204, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1205, "c": 3, "expr": ["+", "*", "3", "SQUARE", "n", "*", "n", "*", "2", "+", "5", "SQUARE", "n"], "size": 13, "lookups": 48612}
+{"id": 1206, "c": 1, "expr": ["*", "n", "+", "8", "*", "n", "3"], "size": 7, "lookups": 60}
+{"id": 1207, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "5", "INV_ADD", "SQUARE", "+", "n", "3", "n"], "size": 13, "lookups": 64796}
+{"id": 1208, "c": 4, "expr": ["+", "*", "n", "*", "4", "8", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "5", "4"], "size": 15, "lookups": 64796}
+{"id": 1209, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1210, "c": 2, "expr": ["*", "n", "+", "5", "*", "9", "+", "n", "2"], "size": 9, "lookups": 60}
+{"id": 1211, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1212, "c": 6, "expr": ["INV_ADD", "*", "n", "*", "2", "SQUARE", "+", "n", "8", "*", "n", "INV_ADD", "SQUARE", "5", "n"], "size": 15, "lookups": 97164}
+{"id": 1213, "c": 2, "expr": ["*", "n", "+", "SQUARE", "5", "*", "n", "7"], "size": 8, "lookups": 60}
+{"id": 1214, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1215, "c": 4, "expr": ["+", "*", "n", "SQUARE", "4", "INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "1", "1"], "size": 14, "lookups": 64796}
+{"id": 1216, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1217, "c": 3, "expr": ["*", "n", "*", "+", "n", "4", "+", "n", "5"], "size": 9, "lookups": 60}
+{"id": 1218, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1219, "c": 3, "expr": ["+", "*", "5", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "8", "5"], "size": 13, "lookups": 48612}
+{"id": 1220, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1221, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1222, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1223, "c": 2, "expr": ["*", "n", "+", "8", "*", "9", "+", "n", "1"], "size": 9, "lookups": 60}
+{"id": 1224, "c": 1, "expr": ["*", "n", "*", "3", "+", "n", "3"], "size": 7, "lookups": 60}
+{"id": 1225, "c": 3, "expr": ["*", "n", "+", "7", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 1226, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1227, "c": 2, "expr": ["*", "n", "+", "7", "*", "n", "+", "n", "+", "n", "5"], "size": 11, "lookups": 32428}
+{"id": 1228, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1229, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "1", "*", "2", "+", "n", "9"], "size": 12, "lookups": 97164}
+{"id": 1230, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "7", "*", "n", "+", "n", "*", "7", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 1231, "c": 3, "expr": ["*", "n", "+", "n", "+", "SQUARE", "5", "SQUARE", "+", "n", "1"], "size": 11, "lookups": 48612}
+{"id": 1232, "c": 4, "expr": ["*", "SQUARE", "n", "+", "3", "+", "9", "SQUARE", "+", "n", "3"], "size": 11, "lookups": 64796}
+{"id": 1233, "c": 6, "expr": ["*", "+", "n", "5", "*", "n", "+", "n", "+", "n", "*", "5", "7"], "size": 13, "lookups": 97164}
+{"id": 1234, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1235, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "6", "*", "n", "+", "n", "5", "*", "SQUARE", "6", "+", "n", "1"], "size": 15, "lookups": 64796}
+{"id": 1236, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1237, "c": 4, "expr": ["+", "*", "n", "*", "4", "5", "INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "1", "1"], "size": 15, "lookups": 64796}
+{"id": 1238, "c": 3, "expr": ["*", "n", "+", "4", "INV_ADD", "SQUARE", "+", "n", "8", "n"], "size": 10, "lookups": 48612}
+{"id": 1239, "c": 3, "expr": ["+", "*", "5", "SQUARE", "n", "+", "n", "*", "n", "SQUARE", "+", "n", "8"], "size": 13, "lookups": 48612}
+{"id": 1240, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "6", "8"], "size": 15, "lookups": 48612}
+{"id": 1241, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1242, "c": 2, "expr": ["*", "n", "*", "7", "+", "n", "3"], "size": 7, "lookups": 60}
+{"id": 1243, "c": 2, "expr": ["*", "n", "INV_ADD", "*", "n", "7", "3"], "size": 7, "lookups": 60}
+{"id": 1244, "c": 1, "expr": ["*", "n", "+", "8", "INV_ADD", "SQUARE", "+", "n", "3", "n"], "size": 10, "lookups": 16244}
+{"id": 1245, "c": 1, "expr": ["*", "n", "INV_ADD", "*", "n", "5", "2"], "size": 7, "lookups": 60}
+{"id": 1246, "c": 2, "expr": ["*", "+", "n", "3", "+", "n", "*", "2", "SQUARE", "n"], "size": 10, "lookups": 32428}
+{"id": 1247, "c": 1, "expr": ["*", "n", "+", "2", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 1248, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1249, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1250, "c": 2, "expr": ["*", "n", "+", "2", "*", "+", "n", "1", "+", "2", "9"], "size": 11, "lookups": 32428}
+{"id": 1251, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1252, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1253, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "6", "*", "n", "+", "5", "*", "9", "+", "n", "6"], "size": 16, "lookups": 48612}
+{"id": 1254, "c": 3, "expr": ["+", "*", "SQUARE", "n", "+", "n", "3", "*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "2"], "size": 15, "lookups": 48612}
+{"id": 1255, "c": 1, "expr": ["*", "n", "+", "7", "*", "n", "+", "n", "3"], "size": 9, "lookups": 60}
+{"id": 1256, "c": 1, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "2", "1"], "size": 8, "lookups": 60}
+{"id": 1257, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1258, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "*", "8", "+", "n", "3"], "size": 13, "lookups": 64796}
+{"id": 1259, "c": 2, "expr": ["*", "+", "n", "SQUARE", "n", "+", "8", "*", "n", "+", "n", "5"], "size": 12, "lookups": 32428}
+{"id": 1260, "c": 12, "expr": ["*", "+", "5", "*", "n", "3", "*", "n", "+", "8", "*", "n", "+", "n", "3"], "size": 15, "lookups": 194268}
+{"id": 1261, "c": 3, "expr": ["+", "*", "n", "+", "3", "SQUARE", "4", "*", "SQUARE", "n", "+", "9", "*", "n", "5"], "size": 15, "lookups": 48612}
+{"id": 1262, "c": 6, "expr": ["INV_ADD", "*", "n", "SQUARE", "+", "n", "+", "n", "6", "+", "n", "*", "3", "SQUARE", "n"], "size": 15, "lookups": 97164}
+{"id": 1263, "c": 3, "expr": ["+", "*", "n", "SQUARE", "7", "*", "2", "*", "SQUARE", "n", "+", "n", "6"], "size": 13, "lookups": 48612}
+{"id": 1264, "c": 3, "expr": ["*", "+", "n", "2", "*", "n", "+", "n", "+", "n", "+", "2", "9"], "size": 13, "lookups": 48612}
+{"id": 1265, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1266, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1267, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1268, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "INV_ADD", "SQUARE", "+", "n", "4", "4"], "size": 13, "lookups": 64796}
+{"id": 1269, "c": 1, "expr": ["INV_ADD", "SQUARE", "+", "n", "n", "n"], "size": 6, "lookups": 60}
+{"id": 1270, "c": 3, "expr": ["+", "+", "n", "*", "n", "SQUARE", "5", "*", "SQUARE", "n", "+", "6", "*", "n", "4"], "size": 15, "lookups": 48612}
+{"id": 1271, "c": 3, "expr": ["+", "n", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "3"], "size": 11, "lookups": 48612}
+{"id": 1272, "c": 1, "expr": ["SQUARE", "n"], "size": 2, "lookups": 60}
+{"id": 1273, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1274, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "2", "INV_ADD", "*", "7", "SQUARE", "n", "n"], "size": 15, "lookups": 64796}
+{"id": 1275, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1276, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1277, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1278, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1279, "c": 6, "expr": ["INV_ADD", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "8", "*", "n", "+", "n", "3"], "size": 15, "lookups": 97164}
+{"id": 1280, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1281, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1282, "c": 1, "expr": ["*", "n", "+", "8", "*", "n", "6"], "size": 7, "lookups": 60}
+{"id": 1283, "c": 3, "expr": ["+", "*", "5", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "8", "8"], "size": 13, "lookups": 48612}
+{"id": 1284, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1285, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1286, "c": 2, "expr": ["*", "n", "*", "3", "+", "5", "*", "n", "3"], "size": 9, "lookups": 60}
+{"id": 1287, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1288, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1289, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1290, "c": 6, "expr": ["+", "*", "n", "+", "8", "9", "*", "n", "SQUARE", "+", "3", "*", "n", "4"], "size": 14, "lookups": 97164}
+{"id": 1291, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1292, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1293, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1294, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1295, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "3", "*", "n", "+", "n", "5", "9"], "size": 10, "lookups": 64796}
+{"id": 1296, "c": 2, "expr": ["INV_ADD", "*", "3", "SQUARE", "n", "n"], "size": 6, "lookups": 60}
+{"id": 1297, "c": 4, "expr": ["INV_ADD", "SQUARE", "*", "n", "+", "n", "5", "*", "2", "*", "6", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 64796}
+{"id": 1298, "c": 4, "expr": ["+", "SQUARE", "+", "n", "SQUARE", "n", "*", "n", "*", "4", "+", "n", "4"], "size": 13, "lookups": 64796}
+{"id": 1299, "c": 4, "expr": ["INV_ADD", "SQUARE", "INV_ADD", "SQUARE", "+", "n", "2", "n", "*", "4", "+", "n", "4"], "size": 13, "lookups": 64796}
+{"id": 1300, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1301, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "6", "*", "n", "+", "n", "3", "+", "SQUARE", "6", "*", "n", "8"], "size": 15, "lookups": 64796}
+{"id": 1302, "c": 6, "expr": ["INV_ADD", "*", "n", "*", "8", "SQUARE", "+", "n", "2", "*", "5", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 97164}
+{"id": 1303, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "2", "+", "5", "*", "n", "7"], "size": 16, "lookups": 64796}
+{"id": 1304, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1305, "c": 3, "expr": ["*", "n", "+", "8", "+", "9", "SQUARE", "+", "n", "3"], "size": 10, "lookups": 48612}
+{"id": 1306, "c": 4, "expr": ["+", "*", "n", "6", "*", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "3", "2"], "size": 13, "lookups": 64796}
+{"id": 1307, "c": 3, "expr": ["*", "n", "+", "2", "*", "n", "+", "n", "*", "3", "5"], "size": 11, "lookups": 48612}
+{"id": 1308, "c": 3, "expr": ["*", "2", "*", "+", "n", "8", "+", "n", "SQUARE", "n"], "size": 10, "lookups": 48612}
+{"id": 1309, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1310, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1311, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "7", "*", "SQUARE", "n", "+", "n", "+", "4", "9"], "size": 15, "lookups": 97164}
+{"id": 1312, "c": 3, "expr": ["*", "+", "n", "2", "+", "n", "SQUARE", "+", "n", "n"], "size": 10, "lookups": 48612}
+{"id": 1313, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1314, "c": 2, "expr": ["+", "*", "n", "+", "4", "9", "*", "SQUARE", "n", "+", "n", "+", "n", "3"], "size": 14, "lookups": 32428}
+{"id": 1315, "c": 6, "expr": ["+", "*", "SQUARE", "n", "+", "n", "7", "*", "n", "INV_ADD", "SQUARE", "+", "n", "7", "6"], "size": 15, "lookups": 97164}
+{"id": 1316, "c": 4, "expr": ["*", "+", "n", "3", "*", "n", "INV_ADD", "SQUARE", "+", "n", "4", "n"], "size": 12, "lookups": 64796}
+{"id": 1317, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1318, "c": 6, "expr": ["+", "*", "n", "+", "n", "6", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "7"], "size": 15, "lookups": 97164}
+{"id": 1319, "c": 3, "expr": ["*", "n", "INV_ADD", "SQUARE", "+", "n", "8", "+", "n", "5"], "size": 10, "lookups": 48612}
+{"id": 1320, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "*", "4", "+", "5", "*", "n", "3"], "size": 16, "lookups": 64796}
+{"id": 1321, "c": 1, "expr": ["*", "n", "+", "8", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 1322, "c": 3, "expr": ["*", "+", "n", "n", "+", "8", "+", "9", "SQUARE", "+", "n", "3"], "size": 12, "lookups": 48612}
+{"id": 1323, "c": 12, "expr": ["*", "+", "n", "SQUARE", "n", "+", "8", "*", "n", "+", "7", "*", "n", "3"], "size": 14, "lookups": 194268}
+{"id": 1324, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1325, "c": 1, "expr": ["*", "n", "+", "6", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 16244}
+{"id": 1326, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1327, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "+", "4", "*", "6", "+", "n", "3"], "size": 16, "lookups": 64796}
+{"id": 1328, "c": 3, "expr": ["+", "*", "8", "SQUARE", "n", "*", "n", "+", "SQUARE", "7", "SQUARE", "+", "n", "8"], "size": 14, "lookups": 48612}
+{"id": 1329, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1330, "c": 6, "expr": ["+", "INV_ADD", "SQUARE", "n", "n", "*", "4", "*", "SQUARE", "n", "+", "n", "5"], "size": 13, "lookups": 97164}
+{"id": 1331, "c": 4, "expr": ["+", "*", "n", "*", "2", "6", "SQUARE", "*", "n", "+", "n", "3"], "size": 12, "lookups": 64796}
+{"id": 1332, "c": 2, "expr": ["*", "n", "+", "2", "*", "3", "+", "n", "5"], "size": 9, "lookups": 60}
+{"id": 1333, "c": 2, "expr": ["*", "n", "+", "9", "*", "n", "+", "n", "+", "n", "3"], "size": 11, "lookups": 32428}
+{"id": 1334, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1335, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1336, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "5", "*", "n", "4"], "size": 10, "lookups": 97164}
+{"id": 1337, "c": 4, "expr": ["+", "*", "8", "SQUARE", "n", "INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "1", "1"], "size": 14, "lookups": 64796}
+{"id": 1338, "c": 3, "expr": ["*", "n", "+", "n", "+", "SQUARE", "5", "SQUARE", "+", "n", "4"], "size": 11, "lookups": 48612}
+{"id": 1339, "c": 2, "expr": ["*", "n", "+", "6", "*", "+", "n", "1", "+", "2", "9"], "size": 11, "lookups": 32428}
+{"id": 1340, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1341, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1342, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "3", "*", "n", "INV_ADD", "SQUARE", "+", "n", "8", "n"], "size": 15, "lookups": 48612}
+{"id": 1343, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1344, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1345, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1346, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1347, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1348, "c": 3, "expr": ["*", "+", "n", "n", "+", "4", "INV_ADD", "SQUARE", "+", "n", "5", "n"], "size": 12, "lookups": 48612}
+{"id": 1349, "c": 6, "expr": ["*", "+", "n", "+", "n", "7", "*", "n", "+", "n", "+", "4", "9"], "size": 13, "lookups": 97164}
+{"id": 1350, "c": 3, "expr": ["+", "+", "n", "*", "n", "9", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "3"], "size": 15, "lookups": 48612}
+{"id": 1351, "c": 12, "expr": ["*", "+", "SQUARE", "4", "*", "n", "3", "*", "n", "INV_ADD", "SQUARE", "+", "n", "3", "4"], "size": 15, "lookups": 194268}
+{"id": 1352, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "2", "INV_ADD", "*", "5", "SQUARE", "n", "n"], "size": 15, "lookups": 64796}
+{"id": 1353, "c": 2, "expr": ["*", "n", "+", "8", "*", "+", "n", "1", "+", "2", "9"], "size": 11, "lookups": 32428}
+{"id": 1354, "c": 4, "expr": ["INV_ADD", "SQUARE", "+", "n", "SQUARE", "+", "n", "3", "SQUARE", "+", "9", "*", "n", "6"], "size": 14, "lookups": 64796}
+{"id": 1355, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1356, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1357, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "n", "+", "n", "INV_ADD", "*", "n", "9", "6"], "size": 16, "lookups": 64796}
+{"id": 1358, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1359, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1360, "c": 1, "expr": ["+", "n", "*", "n", "+", "9", "*", "n", "4"], "size": 9, "lookups": 60}
+{"id": 1361, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1362, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1363, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1364, "c": 2, "expr": ["+", "*", "n", "SQUARE", "+", "n", "4", "*", "n", "+", "3", "INV_ADD", "SQUARE", "n", "n"], "size": 15, "lookups": 32428}
+{"id": 1365, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "INV_ADD", "SQUARE", "+", "n", "4", "6"], "size": 13, "lookups": 64796}
+{"id": 1366, "c": 4, "expr": ["*", "+", "n", "2", "*", "n", "+", "2", "+", "9", "SQUARE", "n"], "size": 12, "lookups": 64796}
+{"id": 1367, "c": 4, "expr": ["+", "*", "n", "4", "*", "SQUARE", "n", "+", "8", "SQUARE", "+", "n", "1"], "size": 13, "lookups": 64796}
+{"id": 1368, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1369, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1370, "c": 1, "expr": ["*", "n", "+", "5", "SQUARE", "+", "n", "2"], "size": 8, "lookups": 60}
+{"id": 1371, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1372, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1373, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "2", "+", "9", "*", "n", "4"], "size": 12, "lookups": 97164}
+{"id": 1374, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1375, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1376, "c": 2, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "7"], "size": 10, "lookups": 32428}
+{"id": 1377, "c": 2, "expr": ["INV_ADD", "*", "n", "+", "SQUARE", "n", "SQUARE", "+", "n", "5", "*", "n", "+", "n", "2"], "size": 15, "lookups": 32428}
+{"id": 1378, "c": 3, "expr": ["*", "n", "+", "4", "+", "SQUARE", "5", "SQUARE", "+", "n", "9"], "size": 11, "lookups": 48612}
+{"id": 1379, "c": 6, "expr": ["+", "*", "n", "SQUARE", "+", "n", "7", "*", "SQUARE", "n", "+", "n", "+", "3", "SQUARE", "4"], "size": 16, "lookups": 97164}
+{"id": 1380, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1381, "c": 3, "expr": ["+", "*", "5", "SQUARE", "n", "*", "n", "INV_ADD", "SQUARE", "+", "n", "5", "2"], "size": 13, "lookups": 48612}
+{"id": 1382, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1383, "c": 3, "expr": ["+", "*", "n", "*", "4", "7", "*", "SQUARE", "n", "+", "n", "+", "n", "9"], "size": 14, "lookups": 48612}
+{"id": 1384, "c": 2, "expr": ["INV_ADD", "*", "5", "SQUARE", "n", "n"], "size": 6, "lookups": 60}
+{"id": 1385, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1386, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1387, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "*", "+", "n", "2", "+", "5", "*", "n", "3"], "size": 14, "lookups": 97164}
+{"id": 1388, "c": 4, "expr": ["+", "*", "n", "4", "INV_ADD", "SQUARE", "+", "n", "+", "3", "SQUARE", "n", "9"], "size": 13, "lookups": 64796}
+{"id": 1389, "c": 1, "expr": ["*", "n", "*", "4", "+", "n", "2"], "size": 7, "lookups": 60}
+{"id": 1390, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1391, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1392, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1393, "c": 4, "expr": ["*", "*", "n", "+", "n", "4", "+", "3", "+", "9", "SQUARE", "+", "n", "1"], "size": 14, "lookups": 64796}
+{"id": 1394, "c": 3, "expr": ["+", "*", "n", "SQUARE", "+", "n", "5", "*", "SQUARE", "n", "+", "2", "*", "n", "4"], "size": 15, "lookups": 48612}
+{"id": 1395, "c": 3, "expr": ["*", "n", "+", "5", "*", "n", "+", "n", "*", "3", "5"], "size": 11, "lookups": 48612}
+{"id": 1396, "c": 1, "expr": ["*", "n", "+", "2", "+", "9", "*", "n", "6"], "size": 9, "lookups": 60}
+{"id": 1397, "c": 3, "expr": ["+", "*", "5", "SQUARE", "n", "*", "n", "+", "7", "SQUARE", "+", "n", "8"], "size": 13, "lookups": 48612}
+{"id": 1398, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1399, "c": 1, "expr": ["*", "n", "+", "9", "*", "n", "5"], "size": 7, "lookups": 60}
+{"id": 1400, "c": 1, "expr": ["*", "n", "+", "*", "3", "7", "*", "n", "+", "n", "5"], "size": 11, "lookups": 16244}
+{"id": 1401, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1402, "c": 4, "expr": ["+", "SQUARE", "*", "n", "+", "n", "3", "*", "2", "*", "5", "+", "n", "SQUARE", "n"], "size": 15, "lookups": 64796}
+{"id": 1403, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1404, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1405, "c": null, "expr": null, "size": null, "lookups": 971100}
+{"id": 1406, "c": 3, "expr": ["+", "*", "SQUARE", "n", "+", "n", "3", "*", "n", "INV_ADD", "SQUARE", "+", "n", "9", "5"], "size": 15, "lookups": 48612}
+{"id": 1407, "c": 4, "expr": ["*", "+", "n", "SQUARE", "n", "+", "8", "*", "n", "+", "n", "5"], "size": 12, "lookups": 64796}
+{"id": 1408, "c": 1, "expr": ["INV_ADD", "*", "6", "SQUARE", "n", "n"], "size": 6, "lookups": 60}
+{"id": 1409, "c": 6, "expr": ["*", "+", "n", "5", "*", "n", "+", "5", "*", "2", "+", "n", "9"], "size": 13, "lookups": 97164}
+{"id": 1410, "c": 6, "expr": ["*", "+", "n", "SQUARE", "n", "+", "n", "+", "n", "+", "4", "9"], "size": 12, "lookups": 97164}

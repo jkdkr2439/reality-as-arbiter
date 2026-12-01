@@ -1,0 +1,10 @@
+data: train 3456 (IN configs 288), test IN 576, test OUT 1296
+A2/A3 transformer grid -> expression (+ anchor sampling k=32)
+  A2 epoch 10: loss 0.1052 (287s)
+  A2 epoch 20: loss 0.1023 (541s)
+  A2 epoch 30: loss 0.0874 (784s)
+  A2 epoch 40: loss 0.0895 (1022s)
+  {"A2_in": {"count": 0.4288194444444444, "layout": 0.109375, "len_ratio": 0.9892731382353612}, "A3_in": {"verified": 0.9305555555555556}, "A2_in_witness": {"cfg": [1, 2, 1], "got": "(1)*(1+1+1)", "want": "(1)*(1+1)+1"}, "A2_out": {"count": 0.2013888888888889, "layout": 0.0, "len_ratio": 1.2375391272807663}, "A3_out": {"verified": 0.0023148148148148147}, "A2_out_witness": {"cfg": [1, 9, 0], "got": "(1+1+1+1+1+1+1)*(1)", "want": "(1)*((1+1+1)*(1+1+1))"}}
+total 3023s
+
+[exited with code 0]

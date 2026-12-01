@@ -1,0 +1,26 @@
+{
+ "log": [
+  "data: train 3456 (IN configs 288), test IN 576, test OUT 1296",
+  "A4 shared row reader + symbolic composer",
+  "  {'A4_in': {'count': np.float64(1.0), 'layout': np.float64(1.0)}, 'A4_out': {'count': np.float64(1.0), 'layout': np.float64(1.0)}, 'learned_row_weights': [1.003999948501587, 1.156999945640564, 0.9039999842643738, 0.9120000004768372, '...'], 'bias': 0.0233}",
+  "total 3s"
+ ],
+ "A4": {
+  "A4_in": {
+   "count": 1.0,
+   "layout": 1.0
+  },
+  "A4_out": {
+   "count": 1.0,
+   "layout": 1.0
+  },
+  "learned_row_weights": [
+   1.003999948501587,
+   1.156999945640564,
+   0.9039999842643738,
+   0.9120000004768372,
+   "..."
+  ],
+  "bias": 0.0233
+ }
+}

@@ -1,0 +1,564 @@
+{
+ "stream": 90,
+ "mismatches_before_structure": 11,
+ "after": 79,
+ "matched_after": 79,
+ "false": 0,
+ "log": [
+  {
+   "i": 0,
+   "rule": "(k+7)*(k*k+8)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (1) for 1 unknowns at n^1"
+  },
+  {
+   "i": 1,
+   "rule": "(k+3)*(k*k+8)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (2) for 1 unknowns at n^1"
+  },
+  {
+   "i": 2,
+   "rule": "(k+2)*(k*k+6)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (3) for 1 unknowns at n^1"
+  },
+  {
+   "i": 3,
+   "rule": "(k+8)*(k*k+2)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (4) for 1 unknowns at n^1"
+  },
+  {
+   "i": 4,
+   "rule": "(k+8)*(k*k+8)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (5) for 1 unknowns at n^1"
+  },
+  {
+   "i": 5,
+   "rule": "(k+4)*(k*k+3)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (6) for 3 unknowns at n^1"
+  },
+  {
+   "i": 6,
+   "rule": "(k+0)*(k*k+9)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (7) for 3 unknowns at n^1"
+  },
+  {
+   "i": 7,
+   "rule": "(k+1)*(k*k+3)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (8) for 6 unknowns at n^1"
+  },
+  {
+   "i": 8,
+   "rule": "(k+2)*(k*k+7)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (9) for 6 unknowns at n^1"
+  },
+  {
+   "i": 9,
+   "rule": "(k+6)*(k*k+4)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "too few instances (10) for 6 unknowns at n^1"
+  },
+  {
+   "i": 10,
+   "rule": "(k+9)*(k*k+4)",
+   "via": "class fit + Lean",
+   "receipt": true,
+   "compression": "ok",
+   "lean_structure": true,
+   "formed": true
+  },
+  {
+   "i": 11,
+   "rule": "(k+3)*(k*k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 12,
+   "rule": "(k+6)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 13,
+   "rule": "(k+8)*(k*k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 14,
+   "rule": "(k+7)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 15,
+   "rule": "(k+0)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 16,
+   "rule": "(k+0)*(k*k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 17,
+   "rule": "(k+3)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 18,
+   "rule": "(k+1)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 19,
+   "rule": "(k+6)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 20,
+   "rule": "(k+4)*(k*k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 21,
+   "rule": "(k+8)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 22,
+   "rule": "(k+4)*(k*k+8)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 23,
+   "rule": "(k+8)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 24,
+   "rule": "(k+1)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 25,
+   "rule": "(k+6)*(k*k+8)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 26,
+   "rule": "(k+7)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 27,
+   "rule": "(k+6)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 28,
+   "rule": "(k+7)*(k*k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 29,
+   "rule": "(k+9)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 30,
+   "rule": "(k+7)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 31,
+   "rule": "(k+9)*(k*k+8)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 32,
+   "rule": "(k+6)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 33,
+   "rule": "(k+5)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 34,
+   "rule": "(k+0)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 35,
+   "rule": "(k+0)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 36,
+   "rule": "(k+4)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 37,
+   "rule": "(k+6)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 38,
+   "rule": "(k+9)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 39,
+   "rule": "(k+5)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 40,
+   "rule": "(k+3)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 41,
+   "rule": "(k+9)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 42,
+   "rule": "(k+1)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 43,
+   "rule": "(k+4)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 44,
+   "rule": "(k+5)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 45,
+   "rule": "(k+3)*(k*k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 46,
+   "rule": "(k+7)*(k*k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 47,
+   "rule": "(k+8)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 48,
+   "rule": "(k+5)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 49,
+   "rule": "(k+3)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 50,
+   "rule": "(k+1)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 51,
+   "rule": "(k+2)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 52,
+   "rule": "(k+1)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 53,
+   "rule": "(k+5)*(k*k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 54,
+   "rule": "(k+7)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 55,
+   "rule": "(k+2)*(k*k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 56,
+   "rule": "(k+5)*(k*k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 57,
+   "rule": "(k+5)*(k*k+2)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 58,
+   "rule": "(k+2)*(k*k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 59,
+   "rule": "(k+7)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 60,
+   "rule": "(k+5)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 61,
+   "rule": "(k+8)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 62,
+   "rule": "(k+8)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 63,
+   "rule": "(k+5)*(k*k+8)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 64,
+   "rule": "(k+1)*(k*k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 65,
+   "rule": "(k+2)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 66,
+   "rule": "(k+4)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 67,
+   "rule": "(k+3)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 68,
+   "rule": "(k+1)*(k*k+6)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 69,
+   "rule": "(k+4)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 70,
+   "rule": "(k+2)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 71,
+   "rule": "(k+0)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 72,
+   "rule": "(k+9)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 73,
+   "rule": "(k+2)*(k*k+8)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 74,
+   "rule": "(k+0)*(k*k+8)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 75,
+   "rule": "(k+9)*(k*k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 76,
+   "rule": "(k+9)*(k*k+7)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 77,
+   "rule": "(k+0)*(k*k+4)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 78,
+   "rule": "(k+6)*(k*k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 79,
+   "rule": "(k+3)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 80,
+   "rule": "(k+4)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 81,
+   "rule": "(k+1)*(k*k+8)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 82,
+   "rule": "(k+2)*(k*k+9)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 83,
+   "rule": "(k+9)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 84,
+   "rule": "(k+4)*(k*k+1)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 85,
+   "rule": "(k+3)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 86,
+   "rule": "(k+0)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 87,
+   "rule": "(k+7)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 88,
+   "rule": "(k+8)*(k*k+3)",
+   "via": "matching",
+   "true": true
+  },
+  {
+   "i": 89,
+   "rule": "(k+6)*(k*k+5)",
+   "via": "matching",
+   "true": true
+  }
+ ],
+ "rate_after": 1.0,
+ "PASS": true
+}

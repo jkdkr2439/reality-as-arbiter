@@ -1,0 +1,408 @@
+{
+ "env": 80,
+ "receipts": 80,
+ "geometric_structures": {
+  "GEOMETRIC 5": 14,
+  "GEOMETRIC 3": 13,
+  "GEOMETRIC 6": 13,
+  "GEOMETRIC 7": 12,
+  "GEOMETRIC 2": 12,
+  "GEOMETRIC 4": 11
+ },
+ "report": {
+  "#*#^(k-#) | GEOMETRIC 5": {
+   "n": 14,
+   "kind": "generic",
+   "result": "stored",
+   "L": 4,
+   "terms": 2,
+   "V": 1,
+   "shape": "default"
+  },
+  "#*#^(k-#) | GEOMETRIC 3": {
+   "n": 13,
+   "kind": "generic",
+   "result": "stored",
+   "L": 2,
+   "terms": 2,
+   "V": 1,
+   "shape": "default"
+  },
+  "#*#^(k-#) | GEOMETRIC 6": {
+   "n": 13,
+   "kind": "generic",
+   "result": "stored",
+   "L": 5,
+   "terms": 2,
+   "V": 1,
+   "shape": "default"
+  },
+  "#*#^(k-#) | GEOMETRIC 7": {
+   "n": 12,
+   "kind": "generic",
+   "result": "stored",
+   "L": 6,
+   "terms": 2,
+   "V": 1,
+   "shape": "default"
+  },
+  "#*#^(k-#) | GEOMETRIC 2": {
+   "n": 12,
+   "kind": "generic",
+   "result": "stored",
+   "L": 1,
+   "terms": 2,
+   "V": 1,
+   "shape": "default"
+  },
+  "#*#^(k-#) | GEOMETRIC 4": {
+   "n": 11,
+   "kind": "generic",
+   "result": "stored",
+   "L": 3,
+   "terms": 2,
+   "V": 1,
+   "shape": "default"
+  },
+  "#^(k-#) | GEOMETRIC 2": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few receipts (1) for 1 unknowns at key (0, 0)"
+  },
+  "#^(k-#) | GEOMETRIC 3": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few receipts (1) for 1 unknowns at key (0, 0)"
+  },
+  "#^(k-#) | GEOMETRIC 4": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few receipts (1) for 1 unknowns at key (0, 0)"
+  },
+  "#^(k-#) | GEOMETRIC 5": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few receipts (1) for 1 unknowns at key (0, 0)"
+  },
+  "#^(k-#) | GEOMETRIC 6": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few receipts (1) for 1 unknowns at key (0, 0)"
+  },
+  "k^# | POLY 3": {
+   "n": 1,
+   "kind": "generic",
+   "result": "too few receipts (1) for 1 unknowns at key (2, 0)"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4+#*k^5 | POLY 5": {
+   "n": 1686,
+   "kind": "poly",
+   "result": "stored",
+   "L": 60,
+   "terms": 17,
+   "V": 5,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4 | POLY 4": {
+   "n": 672,
+   "kind": "poly",
+   "result": "stored",
+   "L": 60,
+   "terms": 13,
+   "V": 4,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2 | POLY 2": {
+   "n": 128,
+   "kind": "poly",
+   "result": "stored",
+   "L": 6,
+   "terms": 6,
+   "V": 3,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3 | POLY 3": {
+   "n": 58,
+   "kind": "poly",
+   "result": "stored",
+   "L": 12,
+   "terms": 9,
+   "V": 3,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 | POLY 7": {
+   "n": 42,
+   "kind": "poly",
+   "result": "stored",
+   "L": 840,
+   "terms": 27,
+   "V": 7,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7+#*k^8 | POLY 8": {
+   "n": 39,
+   "kind": "poly",
+   "result": "stored",
+   "L": 2520,
+   "terms": 33,
+   "V": 8,
+   "shape": "default"
+  },
+  "#+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 | POLY 6": {
+   "n": 39,
+   "kind": "poly",
+   "result": "stored",
+   "L": 420,
+   "terms": 22,
+   "V": 6,
+   "shape": "default"
+  }
+ },
+ "fresh": 40,
+ "solved": 40,
+ "false": 0,
+ "rows": [
+  {
+   "rule": "2*7^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "12*4^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "15*7^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "1*6^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "16*4^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "15*3^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "19*3^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "16*2^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "7*3^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "4*4^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "18*7^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "9*4^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "17*7^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "8*4^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "19*4^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "20*4^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "5*6^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "11*5^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "8*2^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "20*5^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "6*7^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "18*2^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "6*4^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "12*5^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "13*2^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "18*6^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "15*2^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "14*3^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "7*6^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "6*6^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "1*5^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "17*2^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "8*6^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "8*3^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "20*7^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "20*3^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "10*6^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "1*2^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "19*2^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  },
+  {
+   "rule": "18*5^(k-1)",
+   "solved": true,
+   "true": true,
+   "via": "#*#^(k-#)"
+  }
+ ],
+ "rate": 1.0,
+ "PASS": true
+}

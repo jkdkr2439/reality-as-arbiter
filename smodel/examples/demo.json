@@ -1,0 +1,10 @@
+[
+ {"name": "odd gnomons (sum of odd numbers)", "blocks": ["2*k-1"]},
+ {"name": "sum of cubes", "blocks": ["k^3"]},
+ {"name": "two blocks: oblong + line", "blocks": ["k*(k+1)", "3*k+2"]},
+ {"name": "two blocks with a cubic", "blocks": ["k*(k+1)*(k+3)", "4*k*k+1"]},
+ {"name": "unseen family: (k+2)(k^2+3)", "blocks": ["(k+2)*(k*k+3)"]},
+ {"name": "three blocks", "blocks": ["k", "k*k", "5"]},
+ {"name": "doubling (outside the grammar)", "blocks": ["2^(k-1)"]},
+ {"name": "totals only, no formal premise", "counts": [3, 11, 26, 50, 85, 133, 196, 276, 375, 495, 638, 806, 1001, 1225]}
+]

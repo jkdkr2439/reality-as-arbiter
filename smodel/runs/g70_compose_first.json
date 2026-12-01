@@ -1,0 +1,415 @@
+{
+ "env": 108,
+ "env_receipts": 108,
+ "edges": {
+  "family d1=None": "stored",
+  "family d1=1": "stored",
+  "family d1=2": "stored",
+  "family d1=3": "stored",
+  "family d1=None d2=1": "stored",
+  "family d1=None d2=2": "stored"
+ },
+ "fresh": 40,
+ "solved": 37,
+ "false": 0,
+ "lean": 37,
+ "neg_rejected": 37,
+ "rows": [
+  {
+   "rule": "(k+3)*(k+4)*(k+2)*(k+3)*(k+3)+7*5^(k-1)+(4*k+3)*9^(k-1)",
+   "frame": "{5: 1, 9: 2, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge GEOMETRIC B (b=5) + edge B^k\u00b7POLY 1 (b=9)",
+   "seconds": 1.274,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+4)*(k+3)*(k+4)+5*10^(k-1)",
+   "frame": "{10: 1, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge GEOMETRIC B (b=10)",
+   "seconds": 0.008,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+2)*(k+4)*(k+1)*(k+0)*(k+5)*(k+2)*(k+2)+1*11^(k-1)+1*2^(k-1)",
+   "frame": "{11: 1, 2: 1, 1: 8}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 + edge GEOMETRIC B (b=2) + edge GEOMETRIC B (b=11)",
+   "seconds": 0.018,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+5)*(k+0)*(k+1)*(k+5)*(k+1)+(8*k+6)*5^(k-1)+(8*k+3)*2^(k-1)",
+   "frame": "{5: 2, 2: 2, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge B^k\u00b7POLY 1 (b=2) + edge B^k\u00b7POLY 1 (b=5)",
+   "seconds": 0.011,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+5)*(k+4)*(k+0)*(k+5)*(k+3)+7*15^(k-1)",
+   "frame": "{15: 1, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge GEOMETRIC B (b=15)",
+   "seconds": 0.014,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+2)*(k+4)*(k+0)*(k+3)*(k+3)+5*5^(k-1)+1*7^(k-1)",
+   "frame": "{7: 1, 5: 1, 1: 8}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 + edge GEOMETRIC B (b=5) + edge GEOMETRIC B (b=7)",
+   "seconds": 0.015,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+1)*(k+4)*(k+3)*(k+1)*(k+3)*(k+4)*(k+2)+(1*k+1)*7^(k-1)+(7*k+6)*6^(k-1)",
+   "frame": "outside",
+   "solved": false,
+   "true": false,
+   "via": null,
+   "seconds": 0.003
+  },
+  {
+   "rule": "(k+3)*(k+1)*(k+3)*(k+2)*(k+2)*(k+3)*(k+3)+(6*k+7)*4^(k-1)",
+   "frame": "{4: 2, 1: 8}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 + edge B^k\u00b7POLY 1 (b=4)",
+   "seconds": 0.01,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+4)*(k+5)*(k+1)*(k+3)*(k+2)*(k+2)+(5*k+4)*14^(k-1)",
+   "frame": "{14: 2, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge B^k\u00b7POLY 1 (b=14)",
+   "seconds": 0.006,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+0)*(k+1)*(k+4)+4*4^(k-1)",
+   "frame": "{4: 1, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge GEOMETRIC B (b=4)",
+   "seconds": 0.013,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+2)*(k+1)*(k+1)*(k+1)*(k+5)*(k+5)*(k+2)*(k+2)+(5*k+9)*5^(k-1)+9*4^(k-1)",
+   "frame": "{4: 1, 5: 2, 1: 9}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7+#*k^8 + edge GEOMETRIC B (b=4) + edge B^k\u00b7POLY 1 (b=5)",
+   "seconds": 0.009,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+0)*(k+0)*(k+5)*(k+1)+6*15^(k-1)+2*9^(k-1)",
+   "frame": "{15: 1, 9: 1, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge GEOMETRIC B (b=9) + edge GEOMETRIC B (b=15)",
+   "seconds": 0.016,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+0)*(k+4)*(k+3)*(k+3)*(k+1)+1*3^(k-1)",
+   "frame": "{3: 1, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge GEOMETRIC B (b=3)",
+   "seconds": 0.004,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+5)*(k+4)*(k+1)*(k+2)*(k+5)*(k+2)*(k+0)+3*8^(k-1)",
+   "frame": "{8: 1, 1: 8}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 + edge GEOMETRIC B (b=8)",
+   "seconds": 0.009,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+4)*(k+3)*(k+0)*(k+0)*(k+1)*(k+4)*(k+1)+(2*k+2)*7^(k-1)+(2*k+7)*12^(k-1)",
+   "frame": "{12: 2, 7: 2, 1: 8}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 + edge B^k\u00b7POLY 1 (b=7) + edge B^k\u00b7POLY 1 (b=12)",
+   "seconds": 0.03,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+4)*(k+0)*(k+2)*(k+1)*(k+5)*(k+0)+5*9^(k-1)",
+   "frame": "{9: 1, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge GEOMETRIC B (b=9)",
+   "seconds": 0.007,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+0)*(k+5)*(k+5)*(k+3)*(k+5)+6*7^(k-1)",
+   "frame": "{7: 1, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge GEOMETRIC B (b=7)",
+   "seconds": 0.01,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+4)*(k+5)*(k+4)*(k+3)*(k+3)+7*11^(k-1)",
+   "frame": "{11: 1, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge GEOMETRIC B (b=11)",
+   "seconds": 0.007,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+2)*(k+1)+(1*k+6)*7^(k-1)",
+   "frame": "{7: 2, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge B^k\u00b7POLY 1 (b=7)",
+   "seconds": 0.008,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+2)*(k+0)*(k+2)*(k+2)*(k+4)*(k+2)+5*7^(k-1)+(9*k+2)*8^(k-1)",
+   "frame": "{7: 1, 8: 2, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge GEOMETRIC B (b=7) + edge B^k\u00b7POLY 1 (b=8)",
+   "seconds": 0.019,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+2)*(k+4)*(k+1)*(k+0)*(k+3)+(2*k+7)*6^(k-1)",
+   "frame": "{6: 2, 1: 8}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 + edge B^k\u00b7POLY 1 (b=6)",
+   "seconds": 0.02,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+4)*(k+4)*(k+1)*(k+0)+(9*k+0)*2^(k-1)",
+   "frame": "{2: 2, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge B^k\u00b7POLY 1 (b=2)",
+   "seconds": 0.008,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+5)*(k+1)*(k+4)*(k+1)+2*16^(k-1)+(4*k+3)*10^(k-1)",
+   "frame": "{16: 1, 10: 2, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge B^k\u00b7POLY 1 (b=10) + edge GEOMETRIC B (b=16)",
+   "seconds": 0.012,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+0)*(k+3)*(k+0)*(k+5)*(k+4)*(k+5)+8*5^(k-1)",
+   "frame": "{5: 1, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge GEOMETRIC B (b=5)",
+   "seconds": 0.015,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+5)*(k+1)+3*9^(k-1)+4*11^(k-1)",
+   "frame": "{11: 1, 9: 1, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge GEOMETRIC B (b=9) + edge GEOMETRIC B (b=11)",
+   "seconds": 0.005,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+0)*(k+5)*(k+1)*(k+2)*(k+4)+(9*k+6)*11^(k-1)+5*12^(k-1)",
+   "frame": "{12: 1, 11: 2, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge B^k\u00b7POLY 1 (b=11) + edge GEOMETRIC B (b=12)",
+   "seconds": 0.011,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+1)*(k+4)*(k+1)*(k+3)*(k+2)*(k+3)*(k+1)+(8*k+6)*4^(k-1)",
+   "frame": "{4: 2, 1: 8}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7 + edge B^k\u00b7POLY 1 (b=4)",
+   "seconds": 0.021,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+2)*(k+2)*(k+4)*(k+2)*(k+1)*(k+5)*(k+2)*(k+0)+7*15^(k-1)",
+   "frame": "{15: 1, 1: 9}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7+#*k^8 + edge GEOMETRIC B (b=15)",
+   "seconds": 0.015,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+1)*(k+4)*(k+3)*(k+2)+6*14^(k-1)+(7*k+1)*16^(k-1)",
+   "frame": "{14: 1, 16: 2, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge GEOMETRIC B (b=14) + edge B^k\u00b7POLY 1 (b=16)",
+   "seconds": 0.016,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+3)*(k+0)*(k+1)+(8*k+7)*5^(k-1)",
+   "frame": "{5: 2, 1: 5}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4 + edge B^k\u00b7POLY 1 (b=5)",
+   "seconds": 0.013,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+0)*(k+4)*(k+4)+1*7^(k-1)+2*2^(k-1)",
+   "frame": "{7: 1, 2: 1, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge GEOMETRIC B (b=2) + edge GEOMETRIC B (b=7)",
+   "seconds": 0.009,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+1)*(k+5)*(k+4)*(k+0)*(k+5)*(k+4)+4*2^(k-1)",
+   "frame": "{2: 1, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge GEOMETRIC B (b=2)",
+   "seconds": 0.013,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+1)*(k+0)*(k+4)*(k+2)*(k+3)*(k+2)*(k+4)*(k+0)+(4*k+2)*3^(k-1)+(9*k+9)*7^(k-1)",
+   "frame": "outside",
+   "solved": false,
+   "true": false,
+   "via": null,
+   "seconds": 0.003
+  },
+  {
+   "rule": "(k+1)*(k+2)*(k+0)*(k+5)*(k+1)+(5*k+4)*4^(k-1)",
+   "frame": "{4: 2, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge B^k\u00b7POLY 1 (b=4)",
+   "seconds": 0.015,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+5)*(k+0)*(k+3)*(k+0)*(k+3)*(k+5)+(6*k+2)*10^(k-1)",
+   "frame": "{10: 2, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge B^k\u00b7POLY 1 (b=10)",
+   "seconds": 0.006,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+3)*(k+0)*(k+5)*(k+0)*(k+5)+(1*k+7)*10^(k-1)",
+   "frame": "{10: 2, 1: 6}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5 + edge B^k\u00b7POLY 1 (b=10)",
+   "seconds": 0.014,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+4)*(k+5)*(k+2)*(k+2)*(k+4)*(k+4)*(k+4)*(k+0)+(2*k+4)*9^(k-1)+(6*k+8)*15^(k-1)",
+   "frame": "outside",
+   "solved": false,
+   "true": false,
+   "via": null,
+   "seconds": 0.003
+  },
+  {
+   "rule": "(k+2)*(k+3)*(k+0)*(k+0)*(k+4)*(k+0)+6*8^(k-1)",
+   "frame": "{8: 1, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge GEOMETRIC B (b=8)",
+   "seconds": 0.013,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+0)*(k+0)*(k+2)*(k+2)*(k+0)*(k+1)+9*9^(k-1)+(7*k+2)*5^(k-1)",
+   "frame": "{9: 1, 5: 2, 1: 7}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6 + edge B^k\u00b7POLY 1 (b=5) + edge GEOMETRIC B (b=9)",
+   "seconds": 0.012,
+   "lean": true,
+   "lean_negative_rejected": true
+  },
+  {
+   "rule": "(k+4)*(k+1)*(k+3)*(k+5)*(k+5)*(k+1)*(k+5)*(k+2)+(8*k+8)*3^(k-1)+6*4^(k-1)",
+   "frame": "{4: 1, 3: 2, 1: 9}",
+   "solved": true,
+   "true": true,
+   "via": "compose: #+#*k+#*k^2+#*k^3+#*k^4+#*k^5+#*k^6+#*k^7+#*k^8 + edge B^k\u00b7POLY 1 (b=3) + edge GEOMETRIC B (b=4)",
+   "seconds": 0.021,
+   "lean": true,
+   "lean_negative_rejected": true
+  }
+ ],
+ "rate": 0.925,
+ "PASS": true
+}

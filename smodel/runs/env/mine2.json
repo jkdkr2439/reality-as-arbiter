@@ -1,0 +1,17 @@
+{
+ "env2": 2000,
+ "proposer_hits_env2": 0,
+ "env_recheck": {
+  "class_fit": 339,
+  "lean_accepted": 339,
+  "too_long": 0,
+  "new_examples": 339
+ },
+ "env2_closed": {
+  "class_fit": 2000,
+  "lean_accepted": 2000,
+  "too_long": 1,
+  "new_examples": 1999
+ },
+ "rows": 2338
+}

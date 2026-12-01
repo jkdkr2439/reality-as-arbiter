@@ -1,0 +1,18 @@
+{
+ "premises_frozen": true,
+ "model": {
+  "substrate_passed": 6,
+  "lean_verified": 6,
+  "negatives_accepted": 0,
+  "false_verified": [],
+  "evaluations_per_premise": 61
+ },
+ "evolution": {
+  "substrate_passed": 1,
+  "lean_verified": 1,
+  "negatives_accepted": 0,
+  "false_verified": [],
+  "evaluations_per_premise": 23055
+ },
+ "PASS": true
+}

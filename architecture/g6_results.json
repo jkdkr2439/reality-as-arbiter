@@ -1,0 +1,41 @@
+{
+ "invented": [
+  {
+   "name": "F0",
+   "template": "REPS(x, x)",
+   "vars": 1,
+   "saved": 117
+  },
+  {
+   "name": "F1",
+   "template": "REPS(x, J(1, N9))",
+   "vars": 1,
+   "saved": 60
+  },
+  {
+   "name": "F2",
+   "template": "S(REPS(x, y), z)",
+   "vars": 3,
+   "saved": 48
+  },
+  {
+   "name": "F3",
+   "template": "REPS(J(1, N9), x)",
+   "vars": 1,
+   "saved": 21
+  }
+ ],
+ "substrate_ok_IN": true,
+ "substrate_ok_OUT": true,
+ "OUT_uses": 195,
+ "OUT_cost_without": 2110,
+ "OUT_cost_with": 1595,
+ "examples": {
+  "(19, 7, 0)": "REPS(J(1, J(N9, N9)), N7)",
+  "(12, 12, 0)": "F0(J(N3, N9))",
+  "(14, 14, 0)": "F0(J(N5, N9))",
+  "(1, 13, 0)": "REPS(1, J(N4, N9))",
+  "(10, 16, 0)": "F3(J(N7, N9))"
+ },
+ "PASS": true
+}
