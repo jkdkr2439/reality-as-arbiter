@@ -72,6 +72,15 @@ python paper/figures.py && python paper/build.py   # figures and PDF (PDF needs 
 Each phase's experiments are listed with their commands in `smodel/README.md` and `docs/research_log.md`. Result
 files carry the SHA-256 of every Lean file they rely on.
 
+## License
+
+- **Code, model weights and data files** (everything outside `paper/` and `docs/`): [PolyForm Noncommercial 1.0.0](LICENSE).
+  Free for research, teaching, personal and other noncommercial use.
+- **Paper, figures and documentation** (`paper/`, `docs/`): [CC BY-NC 4.0](paper/LICENSE). Share and adapt with
+  attribution, for noncommercial purposes.
+- **Commercial use** of any part requires a separate license from the author: **jkdkr2439@gmail.com**.
+- `ipod/wur_cache.json` is derived from the Wageningen data set (CC BY-NC 4.0); see `data/README.md`.
+
 ## Citation
 
 ```
