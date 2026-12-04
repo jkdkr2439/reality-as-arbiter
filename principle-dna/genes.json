@@ -1,6 +1,6 @@
 {
  "schema": "gene/1: id, source, statement, trigger, invariant, violation_signature, verifier, contrast, world, metric, scope, evidence, reopen",
- "source_file": "D:/Projects/01_Active/pete_test/research/identities/pete-cognition-library/CORE_PRINCIPLES.md",
+ "source_file": "CORE_PRINCIPLES.md (author archive; not distributed)",
  "genes": [
   {
    "id": "CP22",

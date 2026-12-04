@@ -1,0 +1,12 @@
+{
+  "tag": "p19v2_seed80",
+  "status": "PASS",
+  "threshold": 0.95,
+  "denominator": 4117,
+  "verified": 3946,
+  "verified_rate": 0.9584649016273986,
+  "upper_bound": 0.9584649016273986,
+  "unique_statements": 1942,
+  "unknown_statements": 0,
+  "scope": "partial four-round stream; five-round seed80 confirmation remains INCONCLUSIVE"
+}

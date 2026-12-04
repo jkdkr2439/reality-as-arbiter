@@ -1,0 +1,161 @@
+{
+  "event_audits": [
+    {
+      "tag": "p19h0",
+      "status": "PASS",
+      "events": 48861,
+      "solved": 403,
+      "sample": 500,
+      "rounds": 5,
+      "candidates": 37980
+    },
+    {
+      "tag": "p19h1f",
+      "status": "PASS",
+      "events": 53390,
+      "solved": 402,
+      "sample": 500,
+      "rounds": 5,
+      "candidates": 41502
+    },
+    {
+      "tag": "p19h1n",
+      "status": "PASS",
+      "events": 52200,
+      "solved": 403,
+      "sample": 500,
+      "rounds": 5,
+      "candidates": 40430
+    },
+    {
+      "tag": "p19s79",
+      "status": "PASS",
+      "events": 98871,
+      "solved": 805,
+      "sample": 1000,
+      "rounds": 5,
+      "candidates": 76700
+    },
+    {
+      "tag": "p19test",
+      "status": "PASS",
+      "events": 2909,
+      "solved": 31,
+      "sample": 40,
+      "rounds": 3,
+      "candidates": 2210
+    },
+    {
+      "tag": "p19v2_batchpilot",
+      "status": "PASS",
+      "events": 1934,
+      "solved": 32,
+      "sample": 40,
+      "rounds": 3,
+      "candidates": 1641
+    },
+    {
+      "tag": "p19v2_fixed",
+      "status": "PASS",
+      "events": 47137,
+      "solved": 413,
+      "sample": 500,
+      "rounds": 5,
+      "candidates": 38791
+    },
+    {
+      "tag": "p19v2_grown",
+      "status": "PASS",
+      "events": 43991,
+      "solved": 416,
+      "sample": 500,
+      "rounds": 5,
+      "candidates": 35121
+    },
+    {
+      "tag": "p19v2_pilot",
+      "status": "PASS",
+      "events": 1930,
+      "solved": 31,
+      "sample": 40,
+      "rounds": 3,
+      "candidates": 1653
+    },
+    {
+      "tag": "p19v2_queuepilot",
+      "status": "PASS",
+      "events": 1969,
+      "solved": 32,
+      "sample": 40,
+      "rounds": 3,
+      "candidates": 1668
+    },
+    {
+      "tag": "p19v2_unfiltered",
+      "status": "PASS",
+      "events": 44614,
+      "solved": 416,
+      "sample": 500,
+      "rounds": 5,
+      "candidates": 35759
+    }
+  ],
+  "partial_event_audits": [
+    {
+      "tag": "p19h1g",
+      "audit": "PASS",
+      "run_status": "INCONCLUSIVE",
+      "rounds": 4,
+      "last_completed_round_solved": 400,
+      "events": 45052
+    },
+    {
+      "tag": "p19v2_seed80",
+      "audit": "PASS",
+      "run_status": "INCONCLUSIVE",
+      "rounds": 4,
+      "last_completed_round_solved": 405,
+      "events": 38623
+    }
+  ],
+  "g82_recounts": [
+    {
+      "tag": "p19v2_pilot",
+      "recount": "PASS",
+      "gate_status": "FAIL",
+      "verified": 164,
+      "denominator": 178
+    },
+    {
+      "tag": "p19v2_batchpilot",
+      "recount": "PASS",
+      "gate_status": "PASS",
+      "verified": 179,
+      "denominator": 180
+    },
+    {
+      "tag": "p19v2_queuepilot",
+      "recount": "PASS",
+      "gate_status": "PASS",
+      "verified": 189,
+      "denominator": 190
+    },
+    {
+      "tag": "p19v2_grown",
+      "recount": "PASS",
+      "gate_status": "PASS",
+      "verified": 4710,
+      "denominator": 4870
+    },
+    {
+      "tag": "p19v2_seed80",
+      "recount": "PASS",
+      "gate_status": "PASS",
+      "verified": 3946,
+      "denominator": 4117
+    }
+  ],
+  "failures": [],
+  "old_g82_source_sha_matches": true,
+  "status": "PASS"
+}

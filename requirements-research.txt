@@ -1,0 +1,6 @@
+-r requirements.txt
+modal>=1.4
+scikit-learn>=1.4
+scipy>=1.12
+psutil>=5.9
+pyarrow>=14.0

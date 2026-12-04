@@ -1,0 +1,49 @@
+{
+  "review_date": "2026-12-04",
+  "scope": "Publication checkout; historical cloud comparisons and 18-job research regression are not rerun by these checks.",
+  "offline_tests": {
+    "lean_safety": {
+      "passed": 6,
+      "failed": 0
+    },
+    "architecture_contracts": {
+      "passed": 12,
+      "failed": 0
+    },
+    "lean_executable_resolution": {
+      "passed": 3,
+      "failed": 0
+    }
+  },
+  "paper": {
+    "pages": 19,
+    "pdf_bytes": 174679,
+    "markdown_sha256": "b5b6ac6990e066cb84b97f38e7cdba40536274d0db9ac18e3d3e3e5d83afdbde",
+    "pdf_sha256": "cb317b7ad3bdf402430c635159a51c527a61304c8f5e1e4036f20a88e8a0bcea",
+    "text_and_bounds_defects": [],
+    "visual_review": "PASS",
+    "visual_review_scope": "All 19 pages inspected in contact sheets; architecture figures inspected separately, and the final Phase 19 page inspected at full size in PyMuPDF and Poppler renders."
+  },
+  "raster_image_placements_in_paper": 0,
+  "figures": "Editable Python objects and SVG, native vector PDF, PNG previews; no copied reference artwork.",
+  "publication_check": {
+    "status": "PASS",
+    "files_checked": 746,
+    "pdfs_checked": 5,
+    "checks": [
+      "aggregate arithmetic and fixed criteria",
+      "reviewed/published source provenance",
+      "Python/JSON syntax",
+      "selected Markdown links",
+      "privacy/credential patterns including PDF text and metadata"
+    ],
+    "limits": "Pattern scan of the publishable working tree; no Git history rewrite, cloud re-run or theorem replay.",
+    "findings": [],
+    "command": "python tools/check_publication.py"
+  },
+  "limitations": [
+    "Pattern-based privacy scan is not a guarantee that every possible secret is absent.",
+    "Current published tree only; prior Git history is not rewritten.",
+    "Raw event streams and downloaded corpora are excluded; aggregates are not a full replication package."
+  ]
+}

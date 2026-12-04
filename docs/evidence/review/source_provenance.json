@@ -1,0 +1,85 @@
+{
+  "description": "SHA256 of reviewed source and published source. Original hashes are retained; per-file publication changes distinguish executable discovery from newline normalization.",
+  "files": {
+    "olympiad/p19.py": {
+      "reviewed_sha256": "a666a16bc2dd4a60254919871f8b21cb313cd592da1ecb1a4eecb9758f58a7ba",
+      "published_sha256": "8350d71f707afd7bcf7c0395c23716f17df11dcf7b3e1d5eac62df3e0cf78896",
+      "publication_change": "newline normalization only"
+    },
+    "olympiad/structure.py": {
+      "reviewed_sha256": "b18b19b10173179f746c36a0e6c7a8a01c0ab1c88cb619beac5a1bb47e39b5cc",
+      "published_sha256": "c2e789e160773fc38f2543cd4f7b9ca4f15706aa0c5fa540fdbb2d3534611fd3",
+      "publication_change": "newline normalization only"
+    },
+    "olympiad/corpus.py": {
+      "reviewed_sha256": "9cc7bf0cc6867195d331d317fef8e832a42d10e1c005823f658adfe39f0b283e",
+      "published_sha256": "9cc7bf0cc6867195d331d317fef8e832a42d10e1c005823f658adfe39f0b283e",
+      "publication_change": "none"
+    },
+    "olympiad/corpus_numina.py": {
+      "reviewed_sha256": "aa3b46a6e2aff8f1a87ba6a577319e75b61e829b53b04ca3f10905090b24c2e0",
+      "published_sha256": "aa3b46a6e2aff8f1a87ba6a577319e75b61e829b53b04ca3f10905090b24c2e0",
+      "publication_change": "none"
+    },
+    "olympiad/leancheck.py": {
+      "reviewed_sha256": "ee8dc57b64f4ee850b858b8240126063bb621c4f3c4f67045404c58de320718c",
+      "published_sha256": "04c7b4740356c5eca509faee3cf3b93a61aee5aaa35552740a8a4d58dbba789b",
+      "publication_change": "Lean executable discovery via PATH or LEAN_BIN; canonical LF newlines"
+    },
+    "olympiad/lean_guard.py": {
+      "reviewed_sha256": "9ed792b941bb967e8de0467f91727e3f493109181687aad7a85c1e516c23395e",
+      "published_sha256": "1f014d4980568bf7c98500938f0a9e463d64b91c7ce9594f9423a00c02a366d6",
+      "publication_change": "newline normalization only"
+    },
+    "olympiad/modal_lean.py": {
+      "reviewed_sha256": "3cc9a492be51f58d3a425e2e3cab15fc5be750db5159ac7fd5fa4d2b8e2b9a4e",
+      "published_sha256": "692157c14713b6be205f71986e1aa05d4c24fc6643ab37c3fb7291a1075ba61e",
+      "publication_change": "newline normalization only"
+    },
+    "olympiad/modal_driver.py": {
+      "reviewed_sha256": "850e532761aa7eb4a653134238d4056501cc118921cac40924928d90ba115ef8",
+      "published_sha256": "58ec523580aba8ad911f6b811f3a408a3fbb169cdbd6a6e32e4c8e5deb2a85f7",
+      "publication_change": "newline normalization only"
+    },
+    "olympiad/g73.py": {
+      "reviewed_sha256": "f53d9a46f1112826a98b216dbf311efdc6952a34e47d3decce9885bb49b374cf",
+      "published_sha256": "53b7f8b34580c32acc7e94a8c2f1e26fe06d9523c3de74b7f31db52b6623baf9",
+      "publication_change": "Lean executable discovery via PATH or LEAN_BIN; canonical LF newlines"
+    },
+    "olympiad/g75.py": {
+      "reviewed_sha256": "50c83aa543f1b0ec8e99625b221cbf94245575ecc325b51a7d9a2ef72cff3d95",
+      "published_sha256": "9183814ffe829f38cd0eb23b6ce06420ab1a614016ef4e15ef946e245a5c5aa1",
+      "publication_change": "newline normalization only"
+    },
+    "olympiad/g77.py": {
+      "reviewed_sha256": "79d13d3b165564e3623e336163f747cc468fd2ba5d8f6edcc62eb57d02a72c4e",
+      "published_sha256": "2b18bb366d0707705502195e5ed086130b523216362b952fad0eacacdcfcfe16",
+      "publication_change": "newline normalization only"
+    },
+    "olympiad/g78.py": {
+      "reviewed_sha256": "de3116c7ca1246532d48e0a5bd588654883e25a9a368e68be95cb3b33b37b60d",
+      "published_sha256": "9079f6ab9f430df57269d81210d80020c38cfdfca479ae67f9d6642759226a1a",
+      "publication_change": "newline normalization only"
+    },
+    "olympiad/g80.py": {
+      "reviewed_sha256": "bda9ab6d4e8259d0b47a6985b46836015e256a2f85b93adf62285242871ed4c6",
+      "published_sha256": "bda9ab6d4e8259d0b47a6985b46836015e256a2f85b93adf62285242871ed4c6",
+      "publication_change": "none"
+    },
+    "olympiad/test_lean_safety.py": {
+      "reviewed_sha256": "326a029714822966611e84f0a517d25018ed34205e27b976c5e998dad129bd5d",
+      "published_sha256": "326a029714822966611e84f0a517d25018ed34205e27b976c5e998dad129bd5d",
+      "publication_change": "none"
+    },
+    "olympiad/audit_stream.py": {
+      "reviewed_sha256": "bd10faedd4f52ffbd1ca4f4930bf219534e97bf6a64e04f60bc8b7056cf523fe",
+      "published_sha256": "bd10faedd4f52ffbd1ca4f4930bf219534e97bf6a64e04f60bc8b7056cf523fe",
+      "publication_change": "none"
+    },
+    "olympiad/audit_p19.py": {
+      "reviewed_sha256": "4cc144a6c8b2801d95d1476cab980989fdb4c242c1688a72bdd853e08581f531",
+      "published_sha256": "4cc144a6c8b2801d95d1476cab980989fdb4c242c1688a72bdd853e08581f531",
+      "publication_change": "none"
+    }
+  }
+}

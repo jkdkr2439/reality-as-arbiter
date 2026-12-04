@@ -1,0 +1,11 @@
+{
+  "tag": "p19v2_grown",
+  "status": "PASS",
+  "threshold": 0.95,
+  "denominator": 4870,
+  "verified": 4710,
+  "verified_rate": 0.9671457905544147,
+  "upper_bound": 0.9671457905544147,
+  "unique_statements": 2101,
+  "unknown_statements": 0
+}

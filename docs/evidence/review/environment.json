@@ -1,0 +1,39 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.12.0",
+    "numpy": "2.4.6",
+    "sympy": "1.14.0",
+    "reportlab": "4.5.0",
+    "pypdf": "6.11.0",
+    "PyMuPDF": "1.27.2.3",
+    "Pillow": "12.2.0",
+    "psutil": "7.2.2",
+    "modal": "1.4.3"
+  },
+  "test_input_hashes": {
+    "smodel/weights/proposer.pt": {
+      "bytes": 3905687,
+      "sha256": "56633586f87e15aa19ba6156f46a86dbee9958cde3d769190ab3d3a720852b3f"
+    },
+    "smodel/weights/ext_table.pkl": {
+      "bytes": 747847,
+      "sha256": "fb98d631ad7eb09013a94a6220ecd4de9e6b5eb952f637da7d090608f29cfddc"
+    },
+    "architecture/p5_run/proposer_g27_best.pt": {
+      "bytes": 11711643,
+      "sha256": "a915de73bfca85db704188d056e96fbea64b7a7727e5ed7acd510bf569a70c8f"
+    },
+    "architecture/p5_run/enum_table.pkl": {
+      "bytes": 17379165,
+      "sha256": "a8bdfcb9feda8d6b0c827b19c6c4ece9c8b08aee06ada445fd38a9535d11ecfd"
+    },
+    "ipod/wur_cache.json": {
+      "bytes": 176955,
+      "sha256": "2284f35c491e0f2ad91d1033e63e84dbb5997f8f09cb1c7b03404bb67559d846"
+    }
+  },
+  "lean_version": "Lean (version 4.34.0-rc1, x86_64-w64-windows-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+  "lean_sha256": "12f2fa14016363697cdb4506439756bbd1bdff86bbe0e762c31445a11f9f58fa"
+}

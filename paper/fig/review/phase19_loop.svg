@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="960" height="565" preserveAspectRatio="xMinYMin meet" viewBox="0 0 960 565" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="960" height="565"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-565)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="12" y="540" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,1080) scale(1,-1)">(a) A bounded round: propose, check, retain</text>
+			<rect x="160" y="366" width="330" height="150" rx="8" ry="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<rect x="30" y="429" width="50" height="57" rx="1" ry="1" style="stroke: rgb(66%,70%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="26" y="425" width="50" height="57" rx="1" ry="1" style="stroke: rgb(66%,70%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="22" y="421" width="50" height="57" rx="1" ry="1" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,91%,95%); fill-rule: evenodd;"/>
+			<polyline points="31 465, 56 465" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="31 456, 46 456" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="31 447, 52.5 447" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<text x="5.475000000000001" y="393" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,786) scale(1,-1)">Open events</text>
+			<polyline points="81 449, 177 449" style="stroke: rgb(14%,20%,23%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="177 449, 169 452.4, 169 445.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,20%,23%); fill-rule: evenodd;"/>
+			<rect x="177" y="420" width="129" height="59" rx="4" ry="4" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,91%,95%); fill-rule: evenodd;"/>
+			<text x="207.268" y="453.5" style="font-family: Helvetica; font-size: 16px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,907) scale(1,-1)">Retrieve /</text>
+			<text x="205.036" y="432.5" style="font-family: Helvetica; font-size: 16px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,865) scale(1,-1)">instantiate</text>
+			<rect x="335" y="420" width="131" height="59" rx="4" ry="4" style="stroke: rgb(31%,47%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,93%,87%); fill-rule: evenodd;"/>
+			<text x="361.82" y="443.5" style="font-family: Helvetica; font-size: 16px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,887) scale(1,-1)">Route filter</text>
+			<polyline points="306 449, 335 449" style="stroke: rgb(14%,20%,23%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="335 449, 327 452.4, 327 445.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,20%,23%); fill-rule: evenodd;"/>
+			<text x="212.343" y="386" style="font-family: Helvetica; font-size: 14px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,772) scale(1,-1)">Corpus, receipts, learned conditions</text>
+			<rect x="527" y="431" width="48" height="51" rx="1" ry="1" style="stroke: rgb(66%,70%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="523" y="427" width="48" height="51" rx="1" ry="1" style="stroke: rgb(66%,70%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="519" y="423" width="48" height="51" rx="1" ry="1" style="stroke: rgb(65%,50%,19%); stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,92%,80%); fill-rule: evenodd;"/>
+			<polyline points="528 461, 551.64 461" style="stroke: rgb(65%,50%,19%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="528 452, 542.04 452" style="stroke: rgb(65%,50%,19%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="528 443, 548.28 443" style="stroke: rgb(65%,50%,19%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="466 449, 510 449" style="stroke: rgb(14%,20%,23%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="510 449, 502 452.4, 502 445.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,20%,23%); fill-rule: evenodd;"/>
+			<text x="507.065" y="393" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,786) scale(1,-1)">Candidates</text>
+			<rect x="635" y="420" width="133" height="59" rx="4" ry="4" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,87%,85%); fill-rule: evenodd;"/>
+			<text x="651.1715" y="443.5" style="font-family: Helvetica; font-size: 17px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,887) scale(1,-1)">Lean + guard</text>
+			<polyline points="578 449, 635 449" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="635 449, 627 452.4, 627 445.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,35%,31%); fill-rule: evenodd;"/>
+			<rect x="858" y="422" width="48" height="55" rx="1" ry="1" style="stroke: rgb(31%,47%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,93%,87%); fill-rule: evenodd;"/>
+			<polyline points="867 464, 890.64 464" style="stroke: rgb(31%,47%,29%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="867 455, 881.04 455" style="stroke: rgb(31%,47%,29%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<text x="873.831" y="431" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(31%,47%,29%); stroke:none;" transform="translate(0,862) scale(1,-1)">ok</text>
+			<polyline points="768 449, 849 449" style="stroke: rgb(31%,47%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="849 449, 841 452.4, 841 445.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,47%,29%); fill-rule: evenodd;"/>
+			<text x="790.378" y="463" style="font-family: Helvetica; font-size: 14px;fill: rgb(31%,47%,29%); stroke:none;" transform="translate(0,926) scale(1,-1)">accept</text>
+			<text x="854.825" y="394" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,788) scale(1,-1)">Receipts</text>
+			<polyline points="882 477, 882 518, 242 518, 242 479" style="stroke: rgb(47%,38%,56%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<polygon points="242 479, 245.4 487, 238.6 487" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,38%,56%); fill-rule: evenodd;"/>
+			<rect x="470" y="506" width="251" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="493.05899999999997" y="513" style="font-family: Helvetica; font-size: 14px;fill: rgb(47%,38%,56%); stroke:none;" transform="translate(0,1026) scale(1,-1)">optional store rebuild: next round</text>
+			<polyline points="701 420, 701 356, 463 356" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="463 356, 471 352.6, 471 359.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,35%,31%); fill-rule: evenodd;"/>
+			<text x="539.824" y="363" style="font-family: Helvetica; font-size: 14px;fill: rgb(65%,35%,31%); stroke:none;" transform="translate(0,726) scale(1,-1)">proof errors</text>
+			<text x="420.014" y="351" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(65%,35%,31%); stroke:none;" transform="translate(0,702) scale(1,-1)">to (b)</text>
+			<polyline points="768 434, 808 434, 808 354, 857 354" style="stroke: rgb(39%,44%,48%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd; stroke-dasharray: 3, 3;"/>
+			<polygon points="857 354, 849 357.4, 849 350.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(39%,44%,48%); fill-rule: evenodd;"/>
+			<text x="868" y="349" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,698) scale(1,-1)">UNKNOWN</text>
+			<text x="715.1955" y="327" style="font-family: Helvetica; font-size: 13px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,654) scale(1,-1)">resource / backend error</text>
+			<polyline points="12 310, 948 310" style="stroke: rgb(66%,70%,74%); stroke-linecap: butt; stroke-width: 0.8; fill: None; fill-rule: evenodd;"/>
+			<text x="12" y="280" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,560) scale(1,-1)">(b) Repair and composition</text>
+			<rect x="12" y="23" width="564" height="238" rx="8" ry="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<rect x="32" y="176" width="45" height="52" rx="1" ry="1" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,87%,85%); fill-rule: evenodd;"/>
+			<polyline points="41 215, 62.6 215" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="41 206, 53.6 206" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="41 197, 59.45 197" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<text x="16.04" y="150" style="font-family: Helvetica; font-size: 14px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,300) scale(1,-1)">Failed proof</text>
+			<polyline points="77 202, 112 202, 112 232, 146 232" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="146 232, 138 235.4, 138 228.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,35%,31%); fill-rule: evenodd;"/>
+			<polyline points="112 202, 112 139, 146 139" style="stroke: rgb(65%,35%,31%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="146 139, 138 142.4, 138 135.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,35%,31%); fill-rule: evenodd;"/>
+			<circle cx="112" cy="202" r="2.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,35%,31%); fill-rule: evenodd;"/>
+			<rect x="146" y="210" width="137" height="44" rx="4" ry="4" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,91%,95%); fill-rule: evenodd;"/>
+			<text x="165.315" y="226.0" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">Residual goals</text>
+			<rect x="146" y="117" width="137" height="44" rx="4" ry="4" style="stroke: rgb(65%,50%,19%); stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,92%,80%); fill-rule: evenodd;"/>
+			<text x="160.725" y="133.0" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,266) scale(1,-1)">Prefix candidate</text>
+			<polyline points="283 232, 321 232" style="stroke: rgb(14%,20%,23%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="321 232, 313 235.4, 313 228.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,20%,23%); fill-rule: evenodd;"/>
+			<rect x="329" y="213" width="30" height="39" rx="1" ry="1" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,91%,95%); fill-rule: evenodd;"/>
+			<polyline points="338 239, 349.4 239" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="338 230, 343.4 230" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<text x="335.831" y="222" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(29%,44%,58%); stroke:none;" transform="translate(0,444) scale(1,-1)">g1</text>
+			<rect x="373" y="213" width="30" height="39" rx="1" ry="1" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,91%,95%); fill-rule: evenodd;"/>
+			<polyline points="382 239, 393.4 239" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="382 230, 387.4 230" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1.3; fill: None; fill-rule: evenodd;"/>
+			<text x="379.831" y="222" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(29%,44%,58%); stroke:none;" transform="translate(0,444) scale(1,-1)">g2</text>
+			<text x="298.141" y="190" style="font-family: Helvetica; font-size: 14px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,380) scale(1,-1)">Solve as subproblems</text>
+			<polyline points="403 232, 445 232" style="stroke: rgb(31%,47%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="445 232, 437 235.4, 437 228.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,47%,29%); fill-rule: evenodd;"/>
+			<rect x="445" y="210" width="109" height="44" rx="4" ry="4" style="stroke: rgb(31%,47%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,93%,87%); fill-rule: evenodd;"/>
+			<text x="467.4075" y="226.0" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,452) scale(1,-1)">Compose</text>
+			<polyline points="500 210, 500 139, 323 139" style="stroke: rgb(31%,47%,29%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="323 139, 331 135.6, 331 142.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(31%,47%,29%); fill-rule: evenodd;"/>
+			<text x="369.7525" y="166" style="font-family: Helvetica; font-size: 13px;fill: rgb(31%,47%,29%); stroke:none;" transform="translate(0,332) scale(1,-1)">all children accepted</text>
+			<polyline points="283 139, 323 139" style="stroke: rgb(65%,50%,19%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="323 139, 315 142.4, 315 135.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,50%,19%); fill-rule: evenodd;"/>
+			<circle cx="323" cy="139" r="2.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,20%,23%); fill-rule: evenodd;"/>
+			<rect x="147" y="66" width="120" height="34" rx="4" ry="4" style="stroke: rgb(29%,44%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,91%,95%); fill-rule: evenodd;"/>
+			<text x="170.3175" y="77.0" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,154) scale(1,-1)">Next round</text>
+			<polyline points="323 139, 323 83, 267 83" style="stroke: rgb(14%,20%,23%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="267 83, 275 79.6, 275 86.4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,20%,23%); fill-rule: evenodd;"/>
+			<text x="327.695" y="74" style="font-family: Helvetica; font-size: 14px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,148) scale(1,-1)">recheck candidates</text>
+			<text x="124.751" y="34" style="font-family: Helvetica; font-size: 13px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,68) scale(1,-1)">Composition is a new candidate, not automatic acceptance.</text>
+			<text x="606" y="280" style="font-family: Helvetica-Bold; font-size: 19px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,560) scale(1,-1)">(c) Learn a route condition</text>
+			<rect x="606" y="23" width="342" height="238" rx="8" ry="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,96%,98%); fill-rule: evenodd;"/>
+			<text x="626" y="233" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,466) scale(1,-1)">Root outcomes</text>
+			<text x="626" y="212" style="font-family: Helvetica; font-size: 13px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,424) scale(1,-1)">success + proof/check failure</text>
+			<rect x="628" y="139" width="96" height="59" style="stroke: rgb(66%,70%,74%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="634" y="171" width="84" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,93%,87%); fill-rule: evenodd;"/>
+			<text x="652.522" y="177" style="font-family: Helvetica; font-size: 13px;fill: rgb(31%,47%,29%); stroke:none;" transform="translate(0,354) scale(1,-1)">success</text>
+			<rect x="634" y="145" width="84" height="20" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,87%,85%); fill-rule: evenodd;"/>
+			<text x="658.3005" y="150" style="font-family: Helvetica; font-size: 13px;fill: rgb(65%,35%,31%); stroke:none;" transform="translate(0,300) scale(1,-1)">failure</text>
+			<polyline points="724 170, 758 170" style="stroke: rgb(47%,38%,56%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="758 170, 750 173.4, 750 166.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,38%,56%); fill-rule: evenodd;"/>
+			<rect x="758" y="139" width="167" height="59" rx="4" ry="4" style="stroke: rgb(47%,38%,56%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,88%,94%); fill-rule: evenodd;"/>
+			<text x="811.0725" y="172.5" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,345) scale(1,-1)">Contrast:</text>
+			<text x="793.14" y="151.5" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,303) scale(1,-1)">feature x route</text>
+			<polyline points="842 139, 842 108" style="stroke: rgb(47%,38%,56%); stroke-linecap: butt; stroke-width: 1.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="842 108, 845.4 116, 838.6 116" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(47%,38%,56%); fill-rule: evenodd;"/>
+			<rect x="674" y="69" width="250" height="39" rx="4" ry="4" style="stroke: rgb(47%,38%,56%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,88%,94%); fill-rule: evenodd;"/>
+			<text x="722.9275" y="82.5" style="font-family: Helvetica; font-size: 15px;fill: rgb(14%,20%,23%); stroke:none;" transform="translate(0,165) scale(1,-1)">Condition -&gt; route filter</text>
+			<text x="664.533" y="42" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,84) scale(1,-1)">Backend UNKNOWN is excluded.</text>
+			<text x="255.64600000000002" y="7" style="font-family: Helvetica; font-size: 13px;fill: rgb(39%,44%,48%); stroke:none;" transform="translate(0,14) scale(1,-1)">Schematic grouping of gates; execution remains round-based (see Section 7).</text>
+		</g>
+	</g>
+</svg>

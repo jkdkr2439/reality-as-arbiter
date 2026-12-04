@@ -12,3 +12,18 @@ architecture/p5_run/*_last.pt
 smodel/runs/env/*.pt
 paper/Reality_as_Arbiter.html
 .venv/
+
+# Local runtime, downloaded corpora, secrets and publication intermediates
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.modal.toml
+.codex/
+.agents/
+tmp/
+output/
+olympiad/runs/
+olympiad/data/
+olympiad/lean/.lake/

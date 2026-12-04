@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-04",
+  "scope": "Historical review execution on the audited workspace; not a fresh full regression of this publication checkout.",
+  "tests": [
+    {
+      "name": "lean_safety",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.52,
+      "peak_rss_mib": 22.86,
+      "reason": null
+    },
+    {
+      "name": "repair_artifact_audit",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 3.03,
+      "peak_rss_mib": 198.7,
+      "reason": null
+    },
+    {
+      "name": "legacy_01",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 229.73,
+      "peak_rss_mib": 319.83,
+      "reason": null
+    },
+    {
+      "name": "legacy_02",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 94.84,
+      "peak_rss_mib": 335.42,
+      "reason": null
+    },
+    {
+      "name": "legacy_03",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 48.8,
+      "peak_rss_mib": 567.46,
+      "reason": null
+    },
+    {
+      "name": "legacy_04",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 16.36,
+      "peak_rss_mib": 458.48,
+      "reason": null
+    },
+    {
+      "name": "legacy_05",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 95.39,
+      "peak_rss_mib": 498.07,
+      "reason": null
+    },
+    {
+      "name": "legacy_06",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 82.73,
+      "peak_rss_mib": 507.61,
+      "reason": null
+    },
+    {
+      "name": "legacy_07",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 53.31,
+      "peak_rss_mib": 527.15,
+      "reason": null
+    },
+    {
+      "name": "legacy_08",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 2.78,
+      "peak_rss_mib": 214.39,
+      "reason": null
+    },
+    {
+      "name": "legacy_09",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 2.27,
+      "peak_rss_mib": 56.02,
+      "reason": null
+    },
+    {
+      "name": "legacy_10",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 47.48,
+      "peak_rss_mib": 18.0,
+      "reason": null
+    },
+    {
+      "name": "legacy_11",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 49.22,
+      "peak_rss_mib": 17.8,
+      "reason": null
+    },
+    {
+      "name": "legacy_12",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 53.0,
+      "peak_rss_mib": 17.69,
+      "reason": null
+    },
+    {
+      "name": "legacy_13",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 24.62,
+      "peak_rss_mib": 17.71,
+      "reason": null
+    },
+    {
+      "name": "legacy_14",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 65.59,
+      "peak_rss_mib": 17.32,
+      "reason": null
+    },
+    {
+      "name": "legacy_15",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 7.58,
+      "peak_rss_mib": 16.88,
+      "reason": null
+    },
+    {
+      "name": "legacy_16",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 88.72,
+      "peak_rss_mib": 17.74,
+      "reason": null
+    },
+    {
+      "name": "legacy_17",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 8.06,
+      "peak_rss_mib": 295.37,
+      "reason": null
+    },
+    {
+      "name": "legacy_18",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 3.8,
+      "peak_rss_mib": 298.83,
+      "reason": null
+    },
+    {
+      "name": "architecture_contracts",
+      "status": "PASS",
+      "seconds": 1.103
+    },
+    {
+      "name": "historical_event_crosschecks",
+      "status": "PASS"
+    }
+  ],
+  "raw_logs_included": false
+}

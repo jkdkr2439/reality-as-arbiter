@@ -1,89 +1,105 @@
 # Reality as Arbiter
 
-**A grounded input–process–output–data architecture for learning agents and mathematical discovery.**
+**Grounded learning and mathematical discovery, with external verification.**
 
 Kevin T. N. — Epistemologist
 
-Every component is an input–process–output–data (IPOD) node with its own feedback path. Truth is decided only by an
-external reality: a measurable substrate for empirical claims, and the Lean 4 proof kernel for mathematical claims.
-Learned components may propose; they never accept. The architecture was built against a chain of 72 goals whose
-acceptance criteria were written down before any test was run; when a test failed, the route changed and the goal did
-not.
+Learned components propose; an external checker determines acceptance. The implementation contains three related
+research pipelines: IPOD observation tasks, a finite-sum solver with a trained proposer and reusable structures,
+and an untrained retrieval-based Lean proof-search system. They are not one integrated autonomous service.
 
-- Paper: [`paper/Reality_as_Arbiter.pdf`](paper/Reality_as_Arbiter.pdf) · source [`paper/Reality_as_Arbiter.md`](paper/Reality_as_Arbiter.md)
-- Research log (every goal, criterion, failure and route change): [`docs/research_log.md`](docs/research_log.md)
+## Read the research
 
-![Architecture](paper/fig/fig1_architecture.png)
+- **Current architecture and evidence review (4 December 2026):** [PDF](paper/Architecture_and_Evidence.pdf) · [Markdown](paper/Architecture_and_Evidence.md).
+- **Foundational paper, through G72:** [PDF](paper/Reality_as_Arbiter.pdf) · [Markdown](paper/Reality_as_Arbiter.md). This is the earlier research snapshot, not the current Phase 19 result.
+- [Evidence and reproduction limits](docs/evidence/README.md) · [historical research log](docs/research_log.md).
 
-## Results at a glance
+![Implemented pipelines and their acceptance boundaries](paper/fig/review/system_map.png)
 
-| Measurement | Result |
-|---|---|
-| held-out premises (211), library off | 211 VERIFIED, 0 false; every block solved by a stored structure, 0 model samples |
-| unseen family (40), geometric (40), hard (40 + 4 controls) | 40, 40, 40 VERIFIED; controls UNKNOWN; 0 false |
-| fresh blocks, structure matching alone | 200 / 200 (trained proposer alone: 42) |
-| composite layers never seen as a whole (degree 4–8 + 1–2 exponential parts, bases 2–16) | 40 / 40 by composition, each accepted by Lean |
-| super-exponential layers (k^k, 2^(k²)) | named outside the language 10 / 10; no in-language block named |
-| structure store | 87 structures, each one parametric Lean theorem for all slot values |
-| regression (`run_all.py`) | 18 / 18 jobs pass |
+## Current results and limits
 
-## The model
+| Measurement | Observed result | Interpretation |
+|---|---|---|
+| G82, reconstructed residual statements | 4,710 / 4,870 = 96.7146% | PASS against 95%; elaboration validity, not proof of every statement. |
+| G85, growth comparison | 416 / 500 versus 413 / 500 fixed | FAIL: +3 solves, below the required +5. |
+| G86, condition filtering | 35,121 versus 35,759 candidate attempts; both solve 416 / 500 | FAIL: 1.7842% saved, below the required 20%. |
+| New seed 80 | Four of five rounds completed; last completed round 405 / 500 | INCONCLUSIVE. No final five-round score; 34 roots overlap the earlier cohort. |
+| Historical regression rerun for the review | 18 / 18 jobs pass | Software regression scope; does not override failed research criteria. |
+| Offline safety and architecture contracts | 6 + 12 tests pass in the review | Parser, receipt gates, UNKNOWN handling, cache and timeout contracts. |
 
-The proposer inside the process node is a small encoder–decoder Transformer trained from scratch (PyTorch,
-`architecture/p5_model.py`): 969,933 parameters, width 128, 2 encoder and 2 decoder layers, 4 heads. Its input is the
-substrate's layer readings (numeric features, not text); its output is a token sequence for a closed form (a
-coefficient c and an expression e with c·S(n) = e). It is not a language model and is never trusted: every candidate
-is checked on held-out counts, proved in Lean with a negative control, and audited. Since Part X most blocks are solved
-by the structure store (matching by the layer's meaning, then filling slots) before the proposer is called.
+The three complete comparators use the same 500 roots and checking policy. The old transfer artifacts were reused;
+this comparison does not isolate the causal effect of cross-run transfer. Resource errors are UNKNOWN, not
+mathematical counterexamples. Kernel acceptance is relative to the supplied formal statement and its assumptions.
+No claim of novel mathematics or broad generalization is made.
 
-## Layout
+## Earlier finite-sum results
+
+The foundational study reports 211 / 211 held-out premises solved with the block library disabled, 200 / 200 fresh
+blocks solved by structure matching, and 40 / 40 fresh compositions accepted by Lean. These are bounded generated
+families, not unrestricted competition mathematics. The historical structure store contains 87 parametric structures.
+See the foundational paper for controls, failed routes and the scope of each result.
+
+The finite-sum proposer is an encoder-decoder Transformer trained from scratch: 969,933 parameters, width 128,
+two encoder and two decoder layers, four heads. It proposes closed forms from numeric layer readings. The Olympiad
+pipeline uses retrieval, proof templates and checked residuals; it does not train that model on competition proofs.
+
+## Repository layout
 
 | Path | Contents |
 |---|---|
-| `smodel/` | the packaged model: engine, class reader, structure store, boundary diagnosis, selftests; `weights/` (proposer, block library, structure store) |
-| `architecture/` | the goal experiments G1–G38 (decision and display, theorem society, operator invention, trained proposer, structural simulator, decomposition) with their result JSON |
-| `ipod/`, `ipod_g11.py`, `ipod_g12.py`, `substrate.py` | the IPOD node package and its worlds |
-| `principle-dna/`, `r2*.py`, `r3*.py`, `arms.py`, `results/` | early rounds that preceded the goal chain |
-| `paper/` | the paper (Markdown + PDF), `figures.py`, `build.py` |
-| `docs/` | research log, plan and specification |
-| `data/` | where the two public real-data sets go (not redistributed; see `data/README.md`) |
+| `ipod/`, `substrate.py` | Input, process, output and data nodes; observation worlds. |
+| `smodel/` | Finite-sum solver, structure store, weights and selftests. |
+| `architecture/` | Earlier experiments, trained proposer and historical result files. |
+| `olympiad/` | Lean checking, residual reconstruction, retrieval, Phase 19 loop and dependency lock. |
+| `tests/` | Offline architecture contracts; remote calls are mocked. |
+| `paper/` | Current review, foundational paper, figure sources and PDF builders. |
+| `docs/evidence/` | Aggregate results, environments, source hashes and availability notes. |
+| `tools/check_publication.py` | Packaged evidence arithmetic, link, syntax and privacy-pattern checks. |
+| `principle-dna/`, `results/`, `r2*.py`, `r3*.py` | Earlier research rounds and retained measurements. |
 
 ## Reproduce
 
-Requirements: Python 3.12, `pip install -r requirements.txt`, and Lean 4 (tested with `v4.34.0-rc1`; the `grind`
-tactic is used). Point the code at Lean if it is not on `PATH`:
+Use Python 3.12. Install the base dependencies with `python -m pip install -r requirements.txt`.
+For the Olympiad code and offline contract tests, also install `requirements-research.txt`.
+Lean experiments use Lean 4.34.0-rc1; the Olympiad Mathlib revision is pinned in `olympiad/lean/`.
+Place Lean on PATH. Optional overrides are `LEAN_PATH` (finite-sum executable) and `LEAN_BIN` (Olympiad binary directory).
 
-```
-set LEAN_PATH=C:\path\to\lean.exe          # Windows
-export LEAN_PATH=/path/to/lean             # Linux / macOS
-```
-
-Then:
-
-```
-python run_all.py                          # 18 acceptance jobs, about 5 minutes, exits non-zero on any failure
-python -m smodel demo                      # the packaged model on 8 example premises
-python -m smodel solve premises.json       # your own premises (see smodel/README.md)
-python -m smodel.selftest heldout          # 211 held-out premises
-python -m smodel.structure g70 fresh       # composition on 40 fresh composite blocks
-python paper/figures.py && python paper/build.py   # figures and PDF (PDF needs Chrome or Edge)
+```sh
+python -m unittest discover -s olympiad -p test_lean_safety.py -v
+python -m unittest discover -s tests -p test_architecture_contracts.py -v
+python -m smodel demo
 ```
 
-Each phase's experiments are listed with their commands in `smodel/README.md` and `docs/research_log.md`. Result
-files carry the SHA-256 of every Lean file they rely on.
+Run `python run_all.py` in a disposable checkout: it writes result files and may update learned stores.
+The 18-job historical timing depends on machine, cache and scheduling. The review rerun was sequential.
+
+See [Olympiad setup](olympiad/README.md) for corpus preparation and optional cloud execution. This release does not
+bundle downloaded proof corpora or raw Phase 19 event logs; the full cloud comparison cannot be replayed from the
+aggregate JSON alone. An event hash is a provenance identifier, not a replacement for the event stream.
+
+## Build and check the documents
+
+Install `requirements-publication.txt`, then:
+
+```sh
+python paper/build_review.py
+python tools/check_publication.py
+```
+
+The current review builder uses ReportLab and the Cambria fonts supplied with Windows; Consolas is used for code.
+It writes the paper PDF and vector PDF/SVG figures with PNG previews; page previews and validation records go under
+ignored `tmp/`. See the [figure design and editable sources](docs/figure_design.md).
+The foundational paper retains its original build path: `python paper/figures.py` followed by `python paper/build.py`
+(the latter uses Chrome or Edge). Building either document does not launch experiments.
 
 ## License
 
-- **Code, model weights and data files** (everything outside `paper/` and `docs/`): [PolyForm Noncommercial 1.0.0](LICENSE).
-  Free for research, teaching, personal and other noncommercial use.
-- **Paper, figures and documentation** (`paper/`, `docs/`): [CC BY-NC 4.0](paper/LICENSE). Share and adapt with
-  attribution, for noncommercial purposes.
-- **Commercial use** of any part requires a separate license from the author: **jkdkr2439@gmail.com**.
-- `ipod/wur_cache.json` is derived from the Wageningen data set (CC BY-NC 4.0); see `data/README.md`.
+- **Code, model weights and data files** outside `paper/` and `docs/`: [PolyForm Noncommercial 1.0.0](LICENSE).
+- **Paper, figures and documentation** in `paper/` and `docs/`: [CC BY-NC 4.0](paper/LICENSE).
+- Commercial use requires a separate license from the author: **jkdkr2439@gmail.com**.
+- Third-party datasets retain their upstream terms. See [data notes](data/README.md) and [Olympiad setup](olympiad/README.md).
 
 ## Citation
 
-```
-Kevin T. N. Reality as Arbiter: A Grounded Input–Process–Output–Data Architecture for Learning Agents and
-Mathematical Discovery. 2026.
-```
+Kevin T. N. *Reality as Arbiter: A Grounded Input–Process–Output–Data Architecture for Learning Agents and
+Mathematical Discovery.* 2026. Current architecture and evidence review: 4 December 2026.
